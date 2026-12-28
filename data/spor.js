@@ -23,6 +23,23 @@ Futbolcuların giydiği çivili ayakkabı hangisidir?|KRAMPON
 Dünya futbolunu yöneten kuruluş hangisidir?|FİFA
 Avrupa futbolunu yöneten kuruluş hangisidir?|UEFA
 Oyunculara ihtar olarak gösterilen kart hangi renktir?|SARI
+Serbest vuruşta oyuncuların yan yana dizilerek kurduğu duvara ne ad verilir?|BARAJ
+Penaltıda topu kalenin ortasına yumuşakça aşırtma vuruşu, adını hangi Çek oyuncudan alır?|PANENKA
+Aynı şehrin ezeli rakipleri arasındaki maça ne ad verilir?|DERBİ
+Futbolu bırakan yıldızın onuruna düzenlenen veda maçına ne denir?|JÜBİLE
+Ligi son sıralarda bitirenler için "... düştü" denir, nedir?|KÜME
+2010 Dünya Kupası'na vızıltısıyla damga vuran plastik boru hangisidir?|VUVUZELA
+2010 Dünya Kupası'nda maç sonuçlarını "tahmin eden" Paul hangi hayvandı?|AHTAPOT
+1966'da çalınan Dünya Kupası'nı çalılıkta bulan Pickles hangi hayvandı?|KÖPEK
+Rakibin sahasında oynanan maça ne ad verilir?|DEPLASMAN
+Eskiden uzatmada atıldığı anda maçı bitiren gole hangi maden adı verilirdi?|ALTIN
+Ayağın iç kısmıyla köşeye yerleştirilen, sertlikten çok isabete dayalı vuruş hangisidir?|PLASE
+Rakibe topu rahat kullandırmamak için yapılan baskıya ne ad verilir?|PRES
+Maç sonucunun para karşılığı önceden ayarlanmasına ne ad verilir?|ŞİKE
+Maçın orta yuvarlakta topa vurularak başlatılmasına ne ad verilir?|SANTRA
+Kulübede oyuna girmeyi bekleyen futbolcuya ne ad verilir?|YEDEK
+Eleme maçında 90 dakika berabere biterse oynanan ek süreye ne denir?|UZATMA
+Bir rakip oyuncuyu gölge gibi takip ederek tutmaya ne denir?|MARKAJ
 # Futbol Takımları
 Sarı kırmızılı, "Cimbom" lakaplı takım hangisidir?|GALATASARAY
 Sarı lacivertli, "Kanarya" lakaplı takım hangisidir?|FENERBAHÇE
@@ -45,51 +62,104 @@ Maradona'nın adının stadyuma verildiği İtalyan takımı hangisidir?|NAPOLİ
 Sarı lacivertli, 1910'da kurulan köklü başkent takımı hangisidir?|ANKARAGÜCÜ
 Buenos Aires'in Maradona'lı takımı "Boca ..." nasıl tamamlanır?|JUNİORS
 Benfica'nın ezeli rakibi, Ronaldo'yu yetiştiren Lizbon takımı hangisidir?|SPORTİNG
+"Kırmızı Şeytanlar" lakaplı İngiliz takımı "... United" hangisidir?|MANCHESTER
+"Kaf Kaf" tezahüratıyla ünlü, Göztepe'nin ezeli rakibi hangisidir?|KARŞIYAKA
+1989'daki otobüs kazasının anısını yaşatan kırmızı beyazlı Karadeniz takımı hangisidir?|SAMSUNSPOR
+Yeşil siyahlı renkleriyle "Körfez" diye anılan takım hangisidir?|KOCAELİSPOR
+"Alkaralar" lakaplı, kırmızı siyahlı başkent takımı hangisidir?|GENÇLERBİRLİĞİ
+Boca Juniors'un ezeli rakibi "... Plate" hangisidir?|RİVER
+UEFA Avrupa Ligi'ni en çok kazanan Endülüs takımı hangisidir?|SEVİLLA
+Mourinho'nun 2004'te Şampiyonlar Ligi'ni kazandırdığı "Ejderhalar" lakaplı takım hangisidir?|PORTO
+2016'da 5000'e 1 bahis oranıyla İngiltere şampiyonu olan "Tilkiler" hangisidir?|LEİCESTER
+Glasgow'un yeşil beyaz enine çubuklu takımı hangisidir?|CELTİC
+Armasında ikiz bebekleri emziren dişi kurt bulunan, Totti'nin takımı hangisidir?|ROMA
+Mor formasıyla ünlü, Batistuta'nın gol attığı Floransa takımı hangisidir?|FİORENTİNA
+Pele'nin yıldızlaştığı Brezilya takımı hangisidir?|SANTOS
+Yalnızca Bask kökenli oyuncularla oynama geleneği olan "Athletic ..." nasıl tamamlanır?|BİLBAO
+Liverpool şehrinin mavi formalı takımı hangisidir?|EVERTON
+Hollywood yıldızı Ryan Reynolds'ın ortağı olduğu Galler takımı hangisidir?|WREXHAM
+"Sarı Denizaltı" lakaplı İspanyol takımı hangisidir?|VİLLARREAL
+"Saksağanlar" lakaplı, siyah beyaz çubuklu İngiliz takımı "... United" hangisidir?|NEWCASTLE
 # Futbolcular (Soyadı)
-"Taçsız Kral" lakaplı Galatasaraylı Metin'in soyadı nedir?|OKTAY
-2002 Dünya Kupası'nda en hızlı golü atan Hakan'ın soyadı nedir?|ŞÜKÜR
-Arjantinli, sekiz Altın Top sahibi Lionel'in soyadı nedir?|MESSİ
-"Tanrı'nın Eli" golünü atan Diego'nun soyadı nedir?|MARADONA
+1959'da şutuyla Fenerbahçe ağlarını yırtan "Taçsız Kral" kimdir?|OKTAY
+2002'de Güney Kore'ye 11. saniyede gol atıp Dünya Kupası rekoru kıran golcümüz kimdir?|ŞÜKÜR
+Barcelona'yla ilk anlaşması bir kâğıt peçeteye yazılan Arjantinli yıldız kimdir?|MESSİ
+1986'da topa eliyle vurup golü "Tanrı'nın Eli"ne bağlayan Arjantinli kimdir?|MARADONA
 Üç Dünya Kupası kazanan Brezilyalı "Siyah İnci" kimdir?|PELE
 Portekizli "CR7" kimdir?|RONALDO
-2006 finalinde kafa atan Fransız yıldız Zinedine'in soyadı nedir?|ZİDANE
-2002'nin efsane kalecisi Rüştü'nün soyadı nedir?|REÇBER
-Real Madrid ve Arsenal'de oynayan Alman-Türk Mesut'un soyadı nedir?|ÖZİL
-Real Madrid'e transfer olan genç yıldız Arda'nın soyadı nedir?|GÜLER
-2018'de Altın Top kazanan Hırvat Luka'nın soyadı nedir?|MODRİC
-Eşi Victoria olan İngiliz futbol yıldızı David'in soyadı nedir?|BECKHAM
+Kariyerinin son maçında Materazzi'ye kafa atıp kupanın yanından geçerek çıkan Fransız kimdir?|ZİDANE
+2002'de gözlerinin altına sürdüğü siyah boyayla savaşçıya benzeyen kalecimiz kimdir?|REÇBER
+Topu yere sektirip kaleciyi avlayan vuruşuyla ünlü, Arsenal'in Türk kökenli asistçisi kimdir?|ÖZİL
+Euro 2024'te Gürcistan'a uzaktan harika bir gol atan, Real Madridli genç yıldızımız kimdir?|GÜLER
+Savaş yıllarında mülteci kaldığı otelin otoparkında top oynayan, Altın Toplu Hırvat kimdir?|MODRİC
+Falsolu frikikleriyle bir filmin adına bile giren, Baharat Kızı'yla evli İngiliz kimdir?|BECKHAM
 Galatasaray'a 2000'de UEFA Kupası'nı kazandıran teknik direktör Terim'in adı nedir?|FATİH
 Fenerbahçe'nin Brezilyalı efsanesi "Alex de ..." nasıl tamamlanır?|SOUZA
-Galatasaray'ın Rumen "Karpatların Maradonası" Gheorghe'nin soyadı nedir?|HAGİ
-İtalya'nın efsane kalecisi Gianluigi'nin soyadı nedir?|BUFFON
-Fransız hızlı yıldız Kylian'ın soyadı nedir?|MBAPPE
-İsveçli uzun boylu golcü Zlatan'ın soyadı nedir?|İBRAHİMOVİC
-Liverpool'da parlayan Mısırlı yıldız Muhammed'in soyadı nedir?|SALAH
-Norveçli golcü Erling'in soyadı nedir?|HAALAND
+2000 UEFA Kupası finalinde kırmızı kart gören "Karpatların Maradonası" kimdir?|HAGİ
+17 yaşında başladığı kaleciliği ancak 45 yaşında bırakan İtalyan efsane kimdir?|BUFFON
+Ninja Kaplumbağa'ya benzetilen, 2022 finalinde üç gol atıp yine de kaybeden Fransız kimdir?|MBAPPE
+Kendini aslana benzeten, tekvando geçmişiyle akrobatik goller atan İsveçli kimdir?|İBRAHİMOVİC
+Golden sonra secde eden, Liverpool taraftarının "Mısır Kralı" dediği yıldız kimdir?|SALAH
+Gol sevincinde bağdaş kurup meditasyon yapan sarışın Norveçli dev kimdir?|HAALAND
 Fenerbahçe'nin efsane golcüsü, "Ordinaryüs" Lefter'in soyadı nedir?|KÜÇÜKANDONYADİS
-Inter forması giyen milli kaptan Hakan'ın soyadı nedir?|ÇALHANOĞLU
-Juventus forması giyen genç milli oyuncu Kenan'ın soyadı nedir?|YILDIZ
+Milan'dan ezeli rakibi Inter'e geçip eski taraftarını kızdıran milli kaptanımız kimdir?|ÇALHANOĞLU
+Del Piero gibi dil çıkararak gol kutlayan, Juventus'lu genç millimiz kimdir?|YILDIZ
+1995'te kendisine sataşan taraftara uçan tekme atan, yakası kalkık Fransız kimdir?|CANTONA
+2014 Dünya Kupası'nda rakibini ısırıp sonra kendi dişlerini tutan Uruguaylı kimdir?|SUAREZ
+2002'de Senegal'i altın golle evine yollayan, Japonların hayran olduğu İlhan kimdir?|MANSIZ
+Barcelona'dan Real Madrid'e geçen Figo'ya tribünden hangi hayvanın başı atıldı?|DOMUZ
+Fenerbahçe formasıyla Manchester United'a üç gol atan Tuncay kimdir?|ŞANLI
+Biri Bayern'de, biri Schalke'de oynayan ikizler Hamit ve Halil'in ortak soyadı nedir?|ALTINTOP
+Euro 2008'de Çekya'yı 87 ve 89. dakikalardaki golleriyle yıkan Nihat kimdir?|KAHVECİ
+Euro 2024'te Avusturya'ya daha ilk dakikada golü yazan savunmacımız kimdir?|DEMİRAL
+Euro 2024'te Avusturya'nın kafa vuruşunu son saniyede çıkaran kalecimiz kimdir?|GÜNOK
+Gol sevincinde Harry Potter gibi asa sallayan milli futbolcu kimdir?|AKTÜRKOĞLU
+Yüzündeki kırıktan sonra takmaya başladığı siyah maskesi simgeleşen Nijeryalı golcü kimdir?|OSİMHEN
+At kuyruğuyla ünlenen, 1994 finalinde penaltıyı üstten auta yollayan İtalyan kimdir?|BAGGİO
+Wembley'de topu öne uçup topuklarıyla çıkaran "akrep" kaleci kimdir?|HİGUİTA
+2015'te oyuna yedek girip dokuz dakikada beş gol atan Polonyalı kimdir?|LEWANDOWSKİ
+Bebekken Messi'nin yıkadığı fotoğrafı yıllar sonra olay olan Barcelonalı yıldız kimdir?|YAMAL
+Galatasaray'ı Schalke ve Real Madrid'e karşı da sırtlayan Fildişili "Didi" kimdir?|DROGBA
+Dişlek gülümsemesi ve samba neşesiyle Bernabeu'dan bile alkış alan Brezilyalı kimdir?|RONALDİNHO
 # Basketbol ve Voleybol
 Basketbolda topun atıldığı çembere ne ad verilir?|POTA
 Basketbolda topu çemberden sert biçimde içeri bırakmaya ne denir?|SMAÇ
 Kaçan şuttan sonra topu almaya ne ad verilir?|RİBAUNT,RİBAUND
 Amerika'nın basketbol liginin kısa adı nedir?|NBA
-Chicago Bulls efsanesi Michael'ın soyadı nedir?|JORDAN
-"Black Mamba" lakaplı Kobe'nin soyadı nedir?|BRYANT
-"12 Dev Adam"dan Hidayet'in soyadı nedir?|TÜRKOĞLU
-Houston Rockets'ta parlayan milli pivot Alperen'in soyadı nedir?|ŞENGÜN
-"King" lakaplı NBA yıldızı LeBron'un soyadı nedir?|JAMES
+Space Jam filminde Bugs Bunny ile uzaylılara karşı oynayan basketbolcu kimdir?|JORDAN
+Veda maçında tam 60 sayı atan, "Black Mamba" lakaplı Lakers efsanesi kimdir?|BRYANT
+Orlando Magic'le NBA finali oynayan, "Hido" lakaplı milli basketbolcu kimdir?|TÜRKOĞLU
+Oyun tarzı yüzünden Houston'da "Bebek Jokic" denen milli pivotumuz kimdir?|ŞENGÜN
+Maç öncesi havaya pudra savurmasıyla ünlü, "Kral" lakaplı NBA yıldızı kimdir?|JAMES
 A Milli Kadın Voleybol Takımı'nın lakabı "Filenin ..." nasıl tamamlanır?|SULTANLARI
 Voleybolda oyunu başlatan vuruşa ne ad verilir?|SERVİS
 Voleybolda sadece savunma yapan, farklı renk formalı oyuncuya ne denir?|LİBERO
 Voleybolda sahayı ikiye bölen nedir?|FİLE
-Milli voleybolun yıldızı Melissa'nın soyadı nedir?|VARGAS
+Küba'da doğup Filenin Sultanları'na smaçlarıyla şampiyonluk getiren Melissa kimdir?|VARGAS
 Milli voleybolun orta oyuncusu ve kaptanı Eda'nın soyadı nedir?|ERDEM
 Voleybolda rakip vuruşunu file üstünde elle engellemeye ne ad verilir?|BLOK
 Basketbolda takımın en uzun, pota altı oyuncusuna ne ad verilir?|PİVOT
 Voleybolda maçın bölümlerine ne ad verilir?|SET
-Golden State'in şutör yıldızı Stephen'ın soyadı nedir?|CURRY
+Üçlük girince iki elini yanağına koyup rakibi "uykuya yatıran" şutör kimdir?|CURRY
 Basketbolda topu sektirmeden yürümeye verilen hata adı nedir?|STEPS
+İlk basketbol maçında pota yerine hangi meyvenin sepetleri asıldı?|ŞEFTALİ
+Basketbolun ilk günlerinde sepete giren top neyin yardımıyla geri alınırdı?|MERDİVEN
+Michael Jordan smaca uçarken ağzından neyi çıkarmasıyla ünlüydü?|DİL,DİLİNİ
+Basketbolda hücum süresi kaç saniyedir?|YİRMİDÖRT
+Potaya koşup iki adım atarak yapılan yakın basketbol atışı hangisidir?|TURNİKE
+Yay çizgisinin gerisinden atılan basketbol şutuna ne ad verilir?|ÜÇLÜK
+Voleybolda smaçörlere parmak pasıyla top hazırlayan oyuncu hangisidir?|PASÖR
+Voleybolda kolları birleştirip topu önkolla karşılamaya ne denir?|MANŞET
+Smaç basarken potayı yere indiren, "Shaq" lakaplı dev pivot kimdir?|ONEAL
+Şampiyon olunca kutlamadan çok evindeki yarış atlarını özleyen Sırp pivot kimdir?|JOKİC
+Saçının rengi sürekli değişen, sert smaçlarıyla ünlü milli voleybolcu Ebrar kimdir?|KARAKURT
+Soyadı gökyüzünü ısıtan, filede blok ustası milli voleybolcumuz kimdir?|GÜNEŞ
+Gelinlik giyip "kendimle evleniyorum" diyen, renkli saçlı ribaunt ustası kimdir?|RODMAN
+Üst üste 73 maç kazanarak rekor kıran kadın voleybol takımımız hangisidir?|VAKIFBANK
+Basketbolu komik gösteriye çeviren ünlü takım "... Globetrotters" hangisidir?|HARLEM
+Voleybolda topu kurtarmak için yere uçarcasına atlamaya ne ad verilir?|PLONJON
+Boyu 2,20'yi aşan, "uzaylı" diye anılan genç Fransız NBA yıldızı kimdir?|WEMBANYAMA
+Basketbolda oyunu durdurup koçun taktik verdiği araya ne ad verilir?|MOLA
 # Olimpiyat Sporları
 Beş halkalı spor organizasyonuna ne ad verilir?|OLİMPİYAT
 Buz üzerinde sopayla oynanan takım sporu hangisidir?|HOKEY
@@ -115,29 +185,60 @@ Atletizmde dönerek fırlatılan yuvarlak, yassı alet hangisidir?|DİSK
 Yüzme, bisiklet ve koşudan oluşan yarış hangisidir?|TRİATLON
 Kürekle yarışılan, dar ve hafif tekne hangisidir?|KANO
 Olimpiyatların doğduğu ülke hangisidir?|YUNANİSTAN
+Olimpiyatlar öncesinde Olympia'da güneş ışığıyla yakılıp elden ele taşınan nedir?|MEŞALE
+"Cool Runnings" filminde Jamaikalıların yarıştığı buz kızağı sporu hangisidir?|BOBSLEY,BOBSLED
+Paris 2024'te ilk kez yer alan, sokak kültüründen gelen dans hangisidir?|BREAKDANS,BREAKİNG,BREAK
+1900-1920 arasında olimpiyat dalı olan piknik oyunu "... çekme" hangisidir?|HALAT
+Atletizmde tel ucuna bağlı gülleyi döndürerek fırlatma dalı "... atma" hangisidir?|ÇEKİÇ
+Atletlerin esneyen uzun bir sopayla altı metreye uçtuğu dal "...la atlama" hangisidir?|SIRIK
+Dört atletin sopayı elden ele verdiği yarış hangisidir?|BAYRAK
+Masa tenisinin, top sesinden gelen diğer adı nedir?|PİNPON
+Kurdele, çember ve topla yapılan "... cimnastik" hangisidir?|RİTMİK
+1896'da ilk modern olimpiyatlara ev sahipliği yapan şehir hangisidir?|ATİNA
+Antik olimpiyatlar hangi tanrının onuruna düzenlenirdi?|ZEUS
+1968'de çıtayı sırtüstü geçip yüksek atlamayı sonsuza dek değiştiren sporcu kimdir?|FOSBURY
+Olimpiyatlara üç kez ev sahipliği yapan ilk şehir hangisidir?|LONDRA
+Omuzdan itilerek atılan ağır metal top hangisidir?|GÜLLE
+Aynı sporcunun beş ayrı dalda yarıştığı "modern ..." nasıl tamamlanır?|PENTATLON
 # Şampiyon Sporcular (Soyadı)
-"Cep Herkülü" Naim'in soyadı nedir?|SÜLEYMANOĞLU
-Dünyanın en hızlı insanı Jamaikalı Usain'in soyadı nedir?|BOLT
-Kelebek gibi uçup arı gibi sokan boksör Muhammed'in soyadı nedir?|ALİ
-Tokyo 2020'de okçulukta altın kazanan Mete'nin soyadı nedir?|GAZOZ
-Paris 2024'te eli cebinde atış yapan Yusuf'un soyadı nedir?|DİKEÇ
-28 olimpiyat madalyalı yüzücü Michael'ın soyadı nedir?|PHELPS
+Kendi ağırlığının üç katını başının üstüne kaldıran "Cep Herkülü" kimdir?|SÜLEYMANOĞLU
+2008'de ayakkabı bağı çözük hâlde 100 metre dünya rekoru kıran Jamaikalı kimdir?|BOLT
+"Kelebek gibi uçar, arı gibi sokarım" diyerek ringde dans eden Muhammed kimdir?|ALİ
+Baloncuklu bir içecekle adaş olan olimpiyat şampiyonu okçumuz kimdir?|GAZOZ
+Paris 2024'te bir eli cebinde, sıradan gözlüğüyle gümüş alıp dünyaca ünlenen atıcı kimdir?|DİKEÇ
+Boynuna taktığı olimpiyat madalyaları 28'i bulan Amerikalı "balık adam" kimdir?|PHELPS
 "Asrın Güreşçisi" Hamza'nın soyadı nedir?|YERLİKAYA
-22 grand slam sahibi İspanyol tenisçi Rafael'in soyadı nedir?|NADAL
-İsviçreli efsane tenisçi Roger'ın soyadı nedir?|FEDERER
-Yedi F1 şampiyonluğu olan Alman pilot Michael'ın soyadı nedir?|SCHUMACHER,ŞUMAHER
-23 grand slam kazanan Amerikalı kadın tenisçi Serena'nın soyadı nedir?|WİLLİAMS
-Motosiklette Dünya Süpersport şampiyonu Kenan'ın soyadı nedir?|SOFUOĞLU
-Superbike dünya şampiyonu Toprak'ın soyadı nedir?|RAZGATLIOĞLU
-Bilardoda dünya şampiyonu Semih'in soyadı nedir?|SAYGINER
+Su şişelerini santim santim aynı hizaya dizen toprak kort kralı kimdir?|NADAL
+2022'deki veda maçında rakibi Nadal'la el ele ağlayan İsviçreli tenisçi kimdir?|FEDERER
+Ferrari'yi beş yıl üst üste şampiyon yapan "Kırmızı Baron" lakaplı pilot kimdir?|SCHUMACHER,ŞUMAHER
+Hamileyken Avustralya Açık'ı kazanan, ablası da tenisçi olan Amerikalı kimdir?|WİLLİAMS
+Osmangazi Köprüsü'nde motosikletiyle saatte 400 kilometreye ulaşan sporcumuz kimdir?|SOFUOĞLU
+Motosikletini ön tekeri üzerinde durdurma şovuyla ünlü Superbike şampiyonumuz kimdir?|RAZGATLIOĞLU
+Akıl almaz vuruşlarıyla "Mr. Magic" diye anılan bilardo ustamız kimdir?|SAYGINER
 Avrupa ve dünya şampiyonu güreşçimiz Rıza'nın soyadı nedir?|KAYAALP
-Tokyo 2020'de boksta altın kazanan Busenaz'ın soyadı nedir?|SÜRMENELİ
+Soyadı Trabzon'un bıçağıyla ünlü ilçesinden gelen, Tokyo'da altın alan boksör kimdir?|SÜRMENELİ
 Kadınlar güreşinin dünya şampiyonu Yasemin'in soyadı nedir?|ADAR
-Sırp tenis yıldızı Novak'ın soyadı nedir?|DJOKOVİC,COKOVİÇ
+Wimbledon'ı kazanınca kortun çimini yiyen Sırp tenisçi kimdir?|DJOKOVİC,COKOVİÇ
 Dünya rekortmeni serbest dalışçımız Şahika'nın soyadı nedir?|ERCÜMEN
-Rakibinin kulağını ısıran boksör Mike'ın soyadı nedir?|TYSON
-Amerikalı jimnastik yıldızı Simone'un soyadı nedir?|BİLES
-Üç olimpiyat altınlı halterci Halil'in soyadı nedir?|MUTLU
+Evinde kaplan besleyen, maçta rakibinin kulağını ısıran boksör kimdir?|TYSON
+Tokyo'da havada yön duygusunu yitirip çekilen, Paris'te altınlarla dönen jimnastikçi kimdir?|BİLES
+1,50 boyuyla üç olimpiyat altını kaldıran, soyadı "sevinçli" anlamındaki halterci kimdir?|MUTLU
+1936 Berlin'de Hitler'in gözü önünde dört altın kazanan siyahi atlet kimdir?|OWENS
+Tam 10 puan alınca tabelanın şaşırıp "1.00" gösterdiği Rumen cimnastikçi kimdir?|COMANECİ
+1960 Roma'da maratonu yalınayak koşup kazanan Etiyopyalı kimdir?|BİKİLA
+Yağmurda uçar gibi süren, sarı kasklı Brezilyalı F1 efsanesi kimdir?|SENNA
+2017'de 200 metreyi kazanınca Türkiye ve Azerbaycan bayraklarına sarılan atlet kimdir?|GULİYEV
+Soyadları "önden giden" anlamına gelen motosikletçi ikizler Can ve Deniz'in soyadı nedir?|ÖNCÜ
+Yarıştan önce motosikletinin yanına çömelme ritüeliyle ünlü 46 numara kimdir?|ROSSİ
+Pazar günleri hep kırmızı giyen, adı "kaplan" anlamına gelen golfçü kimdir?|WOODS
+1976'da alevlerin içinden çıkıp altı hafta sonra piste dönen Avusturyalı pilot kimdir?|LAUDA
+Korttaki çığlıklarıyla ünlenen, kendi şekerleme markasını kuran Rus tenisçi kimdir?|SHARAPOVA
+Çocukken ayı yavrusuyla güreşen, dövüşleri 29-0 bırakan Dağıstanlı kimdir?|NURMAGOMEDOV
+Buzdolabını kucaklayıp merdivenden çıkardığı anlatılan Rus güreşçi kimdir?|KARELİN
+Maratonu özel bir denemede iki saatin altında bitiren Kenyalı kimdir?|KİPCHOGE
+Yüzünü acıyla buruşturarak koşan, "Çek Lokomotifi" lakaplı atlet kimdir?|ZATOPEK
+Evinin arka bahçesindeki pistte sırıkla atlamayı öğrenip rekorlar kıran İsveçli kimdir?|DUPLANTİS
+2004'te olimpiyat altını kazanan ilk Türk kadın olan halterci Nurcan kimdir?|TAYLAN
 # Satranç ve Masa Oyunları
 Satrançta oyunu bitiren hamle "Şah ..." nasıl tamamlanır?|MAT
 Satrançta en güçlü taş hangisidir?|VEZİR
@@ -159,8 +260,27 @@ Renkli kartlarla oynanan, sonunda adı bağırılan oyun hangisidir?|UNO
 Kâğıt oyunlarında kozların önemli olduğu, ihaleli Türk oyunu hangisidir?|BATAK
 Altı yüzlü, sayıların atıldığı küp hangisidir?|ZAR
 Renkli yüzleri döndürülen bulmaca küpünün mucidi kimdir?|RUBİK
-Satrançta 1985'te dünya şampiyonu olan Garry'nin soyadı nedir?|KASPAROV
+1997'de bir bilgisayara yenilince dünyayı şaşırtan satranç şampiyonu kimdir?|KASPAROV
 Harf tahmin edilen, bilemedikçe çöp adam çizilen oyun "Adam ..." nasıl tamamlanır?|ASMACA
+Satrançta şah ile kalenin aynı anda oynadığı özel hamle hangisidir?|ROK
+Tahta blokları yıkmadan çekip üste koyduğumuz kule oyunu hangisidir?|JENGA
+Beth Harmon'ın satranç dehasını anlatan dizi "Vezir ..." nasıl tamamlanır?|GAMBİTİ
+Kuyulara 48 taş dağıtılarak oynanan geleneksel Türk zekâ oyunu hangisidir?|MANGALA
+Dünya haritasında ordularla kıta fethedilen kutu oyunu hangisidir?|RİSK
+Siyah ve beyaz taşlarla alan çevrilen, Çin kökenli kadim oyun hangisidir?|GO
+2024'te kot pantolon giydiği için turnuvada ceza alan Norveçli satranç yıldızı kimdir?|CARLSEN
+Elleri ve ayakları renkli dairelere koyarken birbirimize dolandığımız oyun hangisidir?|TWİSTER
+İskambil destesinde her kartın yerine geçebilen soytarı kart hangisidir?|JOKER
+Tavlada rakip hiç pul toplayamadan oyunu bitirmeye ne denir?|MARS
+Tavlada iki zarın da altı gelmesine ne ad verilir?|DÜŞEŞ
+Satrançta şah çekilmediği hâlde yapacak hamle kalmamasına ne denir?|PAT
+Blöfü ve ifadesiz suratıyla ünlü kâğıt oyunu hangisidir?|POKER
+Satrancın mucidinin her karede ikiye katlanarak istediği tahıl hangisidir?|BUĞDAY
+Kollarla futbolcuların döndürüldüğü masa oyunu hangisidir?|LANGIRT
+Altı gelince piyon çıkarılan, rakibi eve yollayıp sinirlendiren oyun hangisidir?|KIZMABİRADER
+Yedi geometrik parçayla şekiller kurulan Çin bulmacası hangisidir?|TANGRAM
+Bir zarın karşılıklı iki yüzündeki sayıların toplamı kaçtır?|YEDİ
+İskambilde kırmızı kalp şeklindeki kart grubu hangisidir?|KUPA
 # Geleneksel Oyunlar
 Ebenin gözünü yumup saydığı, diğerlerinin gizlendiği oyun hangisidir?|SAKLAMBAÇ
 Yere çizilen kutularda tek ayakla zıplanan oyun hangisidir?|SEKSEK
@@ -177,10 +297,31 @@ Ortadaki oyuncuların vurulmaya çalışıldığı oyun "Yakan ..." nasıl tamam
 "Yağ satarım, bal satarım" oyununda ebenin elindeki nedir?|MENDİL
 Müzik durunca oturulan, her turda bir eşyanın eksildiği oyun "... kapmaca" hangisidir?|SANDALYE
 Atlıların oğlak kapmak için yarıştığı Kırgız ata sporu hangisidir?|KÖKBÖRÜ
-Beş küçük taşla oynanan oyunun adı nedir?|BEŞTAŞ
+Birini havaya atıp yerdekileri kaparak beş küçük parçayla oynanan oyun hangisidir?|BEŞTAŞ
 Çocukların iki ucundan tutup atladığı oyun aracı nedir?|İP
 Kırkpınar'da güreşçilerin giydiği deri pantolon hangisidir?|KISPET
 Kırkpınar Güreşleri hangi şehirde yapılır?|EDİRNE
+Eğilen arkadaşının üzerinden bacakları açarak atlanan oyun hangisidir?|BİRDİRBİR
+Bir takımın sıra olup eğildiği, diğerinin sırtlarına atladığı oyun hangisidir?|UZUNEŞEK
+Koyunun diz bölgesinden çıkan küçük kemikle oynanan eski oyun hangisidir?|AŞIK
+Yağlı güreşte pehlivanların maçtan önceki gösterili ısınmasına ne denir?|PEŞREV
+Kırkpınar'da pehlivanları manilerle seyirciye tanıtan kişiye ne ad verilir?|CAZGIR
+Ters çevrilmiş fincanların altına saklanıp aranan takı hangisidir?|YÜZÜK
+Hacivat'ın perdedeki gölge arkadaşı kimdir?|KARAGÖZ
+Çocuk oyunu şarkısı "Kutu kutu ..." nasıl tamamlanır?|PENSE
+Ebenin komutuyla ayağa kalkıp çömeldiğimiz oyun "... cüce" hangisidir?|DEVE
+Topu havaya atıp isim bağırdığımız, tutan kişinin diğerlerini durdurduğu oyun hangisidir?|İSTOP
+İki parmakla gösterilen, kâğıdı yenip taşa yenilen el işareti hangisidir?|MAKAS
+İki kişinin paslaştığı topu aradakinin kapmaya çalıştığı oyun "Ortada ..." hangisidir?|SIÇAN
+Eskiden çocukların telle iterek sokakta yuvarladığı oyuncak hangisidir?|ÇEMBER
+Y biçimli dal ve lastikle taş atmaya yarayan araç hangisidir?|SAPAN
+Kırkpınar'da altın kemeri kazanan güreşçiye verilen unvan nedir?|BAŞPEHLİVAN
+Fısıldanan sözün sona komik biçimde değişerek ulaştığı oyun "... kulağa" hangisidir?|KULAKTAN
+Tavuğun "V" biçimli kemiğini kırarak tutuşulan bahis oyunu hangisidir?|LADES
+Ebeden kaçmak için kaldırıma çıktığımız oyun "Yerden ..." nasıl tamamlanır?|YÜKSEK
+"Aç kapıyı ... başı" oyunundaki eski tüccar kimdir?|BEZİRGAN
+Bir ucuna oturunca diğer ucu havaya kalkan park oyuncağı hangisidir?|TAHTEREVALLİ
+Kırkpınar'da güreşe eşlik eden ikiliden zurnanın yanındaki çalgı hangisidir?|DAVUL
 # Video Oyunları
 Prensesi kurtarmaya çalışan bıyıklı tesisatçı kimdir?|MARİO
 Mario'nun yeşil şapkalı kardeşi kimdir?|LUİGİ
@@ -188,7 +329,7 @@ Bloklarla dünya kurulan, Mojang'ın oyunu hangisidir?|MİNECRAFT
 Düşen blokları dizdiğimiz Rus oyunu hangisidir?|TETRİS
 Labirentte noktaları yiyen sarı karakter hangisidir?|PACMAN
 Çok hızlı koşan mavi kirpi kimdir?|SONİC
-Mezar soyguncusu maceracı Lara'nın soyadı nedir?|CROFT
+Örgülü saçı ve çift tabancasıyla mezar mezar gezen arkeolog Lara'nın soyadı nedir?|CROFT
 Uzay gemisindeki sahtekârı bulduğumuz oyun "Among ..." nasıl tamamlanır?|US
 Riot Games'in taktiksel nişancı oyunu hangisidir?|VALORANT
 Binaların inşa edildiği, ünlü danslarıyla bilinen battle royale oyunu hangisidir?|FORTNİTE
@@ -205,6 +346,23 @@ Zelda serisinin yeşil giysili kahramanı kimdir?|LİNK
 Nokia telefonların uzayan hayvanlı efsane oyunu hangisidir?|YILAN
 Topla avlanan canlıların, Pikaçu'nun serisi hangisidir?|POKEMON
 Microsoft'un oyun konsolu hangisidir?|XBOX
+Minecraft'ta sessizce yaklaşıp patlayan yeşil yaratık hangisidir?|CREEPER
+Mario'nun sırtına bindiği, dilini uzatan yeşil dinozor kimdir?|YOSHİ
+Mario'nun kurtarmaya çalıştığı pembe elbiseli prensesin, şeftali anlamındaki adı nedir?|PEACH
+Mario'yu yiyince büyüten şey nedir?|MANTAR
+İki çubuk ve bir topla oynanan, ilk ünlü tenis oyunu hangisidir?|PONG
+Satılmayan E.T. kasetlerini 1983'te çöle gömen oyun şirketi hangisidir?|ATARİ
+2000'lerde Türkiye'nin internet kafelerini dolduran oyun "... Online" hangisidir?|KNİGHT
+GTA Vice City'nin Hawaii gömlekli kahramanı Vercetti'nin adı nedir?|TOMMY
+Scorpion ve Sub-Zero'nun dövüştüğü oyun "... Kombat" hangisidir?|MORTAL
+Bahçemizi ayçiçekleri ve bezelyelerle savunduğumuz oyundaki saldırganlar kimlerdir?|ZOMBİ,ZOMBİLER
+Raylarda müfettişten kaçtığımız mobil oyun "... Surfers" hangisidir?|SUBWAY
+Yapımcısının çok bağımlılık yapıyor diye mağazadan kaldırdığı oyun "... Bird" hangisidir?|FLAPPY
+PUBG'de birinci olana müjdelenen akşam yemeği hangi hayvandandır?|TAVUK
+The Last of Us'ta salgına bağışık olan genç kız kimdir?|ELLİE
+Kolları ve bacakları olmayan, elleri havada duran oyun kahramanı kimdir?|RAYMAN
+Resident Evil'da virüsü üreten şemsiye logolu şirket hangisidir?|UMBRELLA
+Fıçı fırlatan goril "... Kong" kimdir?|DONKEY
 # Motor Sporları ve Doğa Sporları
 Dünyanın en prestijli tek kişilik araba yarışı serisi "... 1" nedir?|FORMULA
 Toprak ve karlı yollarda yapılan otomobil yarışı hangisidir?|RALLİ
@@ -226,7 +384,24 @@ Kayaksız, tek tahta üzerinde karda kayma sporu hangisidir?|SNOWBOARD
 Yer altındaki doğal boşlukları keşfetme sporuna ne ad verilir?|MAĞARACILIK
 Tekerlekli küçük tahta üzerinde yapılan spor hangisidir?|KAYKAY
 Şehirde engelleri atlayarak koşulan spor hangisidir?|PARKUR
-F1'de yedi kez şampiyon olan İngiliz pilot Lewis'in soyadı nedir?|HAMİLTON
+Köpeği Roscoe'yu yarışlara getirmesiyle bilinen, yedi kez şampiyon İngiliz pilot kimdir?|HAMİLTON
 F1'de Red Bull ile şampiyon olan Hollandalı Max'ın soyadı nedir?|VERSTAPPEN
 Küçük motorlu, yere yakın, üstü açık yarış arabası hangisidir?|GOKART,KART,KARTİNG
+F1'in yatlar ve lüks oteller arasından geçen ünlü sokak yarışı nerede yapılır?|MONAKO
+F1 araçlarında pilotun başını koruyan, adını melek halkasından alan parça hangisidir?|HALO
+F1 podyumunda sallanıp püskürtülen içecek hangisidir?|ŞAMPANYA
+Adını Senegal'in başkentinden alan zorlu çöl rallisi hangisidir?|DAKAR
+Çamurlu parkurda tepelerden atlanarak yapılan motosiklet yarışı hangisidir?|MOTOKROS
+Everest'te dağcılara yük taşıyıp yol gösteren halk hangisidir?|ŞERPA
+Yarışa ilk sıradan başlayan pilotun elde ettiği "... pozisyonu" hangisidir?|POLE
+Kaya tırmanışında ipi emniyete bağlayan, mandallı metal halka hangisidir?|KARABİNA
+İzmir'in rüzgâr sörfüyle ünlü taş evli beldesi hangisidir?|ALAÇATI
+Derinden hızlı çıkan dalgıcın basınç yüzünden geçirdiği hastalığa ne ad verilir?|VURGUN
+Everest'e tırmanan ilk Türk dağcı Mahruki'nin adı nedir?|NASUH
+Kayseri'nin kayak merkezi de olan sönmüş yanardağı hangisidir?|ERCİYES
+Uçaktan veya kayalıktan yarasa gibi süzülmeyi sağlayan kanatlı giysi hangisidir?|WİNGSUİT
+Hamilton'ın 2020'de yedinci şampiyonluğunu ilan ettiği yarış hangi şehirdeydi?|İSTANBUL
+Fethiye'den Antalya'ya uzanan ünlü yürüyüş rotası "... Yolu" hangisidir?|LİKYA
+Indianapolis 500 yarışını kazanan pilotun geleneksel olarak içtiği şey nedir?|SÜT
+F1'de kaza olunca öne geçip yarışı yavaşlatan "... aracı" hangisidir?|GÜVENLİK
 `);

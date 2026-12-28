@@ -26,6 +26,20 @@ Yer altında tüneller açan, neredeyse kör hayvan hangisidir?|KÖSTEBEK
 Kulağının ucundaki tüylerle tanınan yaban kedisi hangisidir?|VAŞAK
 At ile eşeğin yavrusu olan hayvan hangisidir?|KATIR
 Kötü kokusuyla düşmanını kaçıran siyah beyaz hayvan hangisidir?|KOKARCA
+Göğsünü yumruklayarak gövde gösterisi yapan en iri maymun hangisidir?|GORİL
+Ördek gagalı, yumurtlayan ve ilk görüldüğünde şaka sanılan Avustralya hayvanı hangisidir?|ORNİTORENK
+Uyurken sürüklenip ayrılmamak için el ele tutuşabilen hayvan "deniz ..." hangisidir?|SAMURU
+Küp biçiminde dışkı bırakan Avustralyalı keseli hayvan hangisidir?|VOMBAT
+Uzun, burgulu dişi yüzünden "denizlerin tek boynuzlusu" denen kutup hayvanı hangisidir?|NARVAL
+Masalda uyuyakaldığı için kaplumbağaya yenilen hayvan hangisidir?|TAVŞAN
+Eskişehir'in ortasından geçen çayla adaş olan, yüzü siyah beyaz çizgili hayvan hangisidir?|PORSUK
+Hindistan'da kutsal sayılan, caddelerde özgürce dolaşan hayvan hangisidir?|İNEK
+Ergenekon Destanı'nda Türklere yol gösteren hayvan hangisidir?|KURT
+Tüyü kesilse bile derisinde çizgileri görülen dev kedi hangisidir?|KAPLAN
+Derisinden kırmızımsı, güneşten koruyan bir sıvı salgılayan iri Afrika otçulu hangisidir?|SUAYGIRI
+Çubuk kullanarak termit avlayan, insana en yakın akrabalardan olan maymun hangisidir?|ŞEMPANZE
+Arka ayakları üzerinde nöbet tutan, Aslan Kral'daki Timon'un türü hangisidir?|MİRKET
+Gözlerinin çevresindeki siyah maskeyle hırsıza benzetilen çöp karıştırıcı hangisidir?|RAKUN
 # Kuşlar
 Bebekleri getirdiği söylenen uzun bacaklı kuş hangisidir?|LEYLEK
 İnsan sesini taklit eden renkli kuş hangisidir?|PAPAĞAN
@@ -51,6 +65,21 @@ Avcılıkta kullanılan, dünyanın en hızlı uçan yırtıcı kuşu hangisidir
 Başında tacı olan, çavuş kuşu da denen kuş hangisidir?|İBİBİK,HÜTHÜT
 Şehirlerde en sık görülen küçük kahverengi kuş hangisidir?|SERÇE
 Türkülerde "telli" diye anılan uzun bacaklı zarif kuş hangisidir?|TURNA
+Masaldaki "çirkin ördek yavrusu"nun büyüyünce hangi kuş olduğu anlaşılır?|KUĞU
+Mauritius'ta yaşayan, denizcilerin gelişinden sonra soyu tükenen uçamayan kuş hangisidir?|DODO
+Avustralya ordusunun 1932'de tüfeklerle savaş açıp baş edemediği kuş hangisidir?|EMU
+Kanat açıklığı en geniş olan, okyanusta çok uzun süre süzülen kuş hangisidir?|ALBATROS
+Bir meyveyle adaş olan, Yeni Zelanda'nın uçamayan simgesi hangisidir?|KİVİ
+Gövdesine göre dev gibi, rengârenk bir gagası olan Güney Amerika kuşu hangisidir?|TUKAN
+Binlercesi bir araya gelip gökyüzünde dalgalanan şekiller çizen siyah kuş hangisidir?|SIĞIRCIK
+İngilizce adı "Turkey" olan kümes hayvanı hangisidir?|HİNDİ
+Nasreddin Hoca'nın bir bacağını yiyip "bunlar tek ayaklı" dediği kümes hayvanı hangisidir?|KAZ
+Minik benekli yumurtaları kahvaltılarda yenen küçük kuş hangisidir?|BILDIRCIN
+Türkülerde "kınalı" diye anılan, sekerek yürüyen kuş hangisidir?|KEKLİK
+Çizgi film kahramanı Donald ve Daffy'nin türü hangisidir?|ÖRDEK
+Küllerinden yeniden doğduğu anlatılan efsane kuşu "Zümrüdü..." nasıl tamamlanır?|ANKA
+ABD'nin armasında da yer alan, keskin gözleriyle ünlü yırtıcı kuş hangisidir?|KARTAL
+Doğu Karadeniz'de bıldırcın avı için elde taşınan küçük yırtıcı kuş hangisidir?|ATMACA
 # Deniz Canlıları
 Sekiz kollu deniz canlısı hangisidir?|AHTAPOT
 Zekâsıyla ünlü sevimli deniz memelisi hangisidir?|YUNUS
@@ -63,11 +92,11 @@ Nehre yumurtlamak için akıntıya karşı yüzen pembe etli balık hangisidir?|
 İçinde inci oluşan kabuklu canlı hangisidir?|İSTİRİDYE
 Uzun dişli, bıyıklı kutup memelisi hangisidir?|MORS
 Tehlikede şişip dikenlerini çıkaran zehirli canlı "... balığı" hangisidir?|BALON
-Boğaz'ın lüfer yavrusuna verilen ad nedir?|ÇİNEKOP
+Lüferin sarıkanattan küçük boyuna Boğaz'da ne ad verilir?|ÇİNEKOP
 Ülkemiz kıyılarında da yaşayan, nesli tehlikedeki deniz memelisi "Akdeniz ..." nasıl tamamlanır?|FOKU
 Siyah beyaz renkli, "katil balina" da denen canlı hangisidir?|ORKA
 Uzun mızrak gibi burnu olan balık hangisidir? "... balığı"|KILIÇ
-Muğla'daki İztuzu Plajı'na yumurtlayan deniz kaplumbağasının türü nedir? "Caretta ..."|CARETTA
+Muğla'da İztuzu Plajı'na yumurtlayan ünlü deniz kaplumbağası hangisidir?|CARETTA
 Kırmızı kabuklu, büyük kıskaçlı lüks deniz ürünü hangisidir?|ISTAKOZ
 Büyük, bıyıklı tatlı su balığı hangisidir?|YAYIN
 Renkli resifler oluşturan deniz canlıları hangisidir?|MERCAN
@@ -75,6 +104,21 @@ Pirinçle doldurularak dolması yapılan kabuklu deniz canlısı hangisidir?|Mİ
 Fırında veya ızgarada pişen, Ege'nin yassı gümüşi kültür balığı hangisidir?|ÇİPURA
 Denizin dibinde yaşayan, "deniz ..." denen beş kollu canlı nedir?|YILDIZI
 Amazon'un keskin dişli küçük yırtıcı balığı hangisidir?|PİRANA
+Kayıp Nemo'nun türü olan turuncu beyaz çizgili canlı "... balığı" hangisidir?|PALYAÇO
+Tehlike anında koyu renkli sıvı püskürtüp kaçan canlı "... balığı" hangisidir?|MÜREKKEP
+Yassı gövdeli, kuyruğunda iğnesi olan ve kuma gömülen balık hangisidir?|VATOZ
+Halka halka kesilip tarator sosla yenen kafadan bacaklı hangisidir?|KALAMAR
+Büyüyünce "torik" adını alan, meşenin meyvesiyle adaş balık hangisidir?|PALAMUT
+Kalbinin başında olduğu söylenen, güveci ve kokteyli sevilen kabuklu hangisidir?|KARİDES
+Sargasso Denizi'nde doğup nehirlere kadar gelen canlı "... balığı" hangisidir?|YILAN
+Bodrumlu dalgıçların denizden çıkardığı, banyoda kullanılan canlı hangisidir?|SÜNGER
+Derinlerde başındaki ışıkla avını kendine çeken canlı "... balığı" hangisidir?|FENER
+Sudan fırlayıp yüzgeçleri üzerinde metrelerce süzülen "... balık" hangisidir?|UÇAN
+SüngerBob'un tek gözlü düşmanıyla adaş olan, suda sürüklenen minik canlılar hangisidir?|PLANKTON
+Dev balinaların tonlarcasını yuttuğu, karidese benzeyen minik canlı hangisidir?|KRİL
+Kayalıklarda çıplak ayakla basınca dikenleri batan "deniz ..." hangisidir?|KESTANESİ
+Galata Köprüsü'nde oltayla sıkça çekilen küçük, gümüşi balık hangisidir?|İSTAVRİT
+İnce uzun gagalı, kılçıkları yeşil olan balık hangisidir?|ZARGANA
 # Böcekler ve Eklembacaklılar
 Bal yapan böcek hangisidir?|ARI
 Ağ ören sekiz bacaklı canlı hangisidir?|ÖRÜMCEK
@@ -90,7 +134,7 @@ Uzun arka bacaklarıyla sıçrayan yeşil böcek hangisidir?|ÇEKİRGE
 Su kenarlarında uçan, dört saydam kanatlı böcek hangisidir?|YUSUFÇUK
 Ahşabı kemirerek evlere zarar veren böcek hangisidir?|TERMİT
 Kedi ve köpeklerin tüylerinde yaşayan sıçrayıcı böcek hangisidir?|PİRE
-Yüzden fazla bacağı olduğu söylenen canlı hangisidir?|KIRKAYAK,ÇIYAN
+Adına bakılırsa tam kırk bacağı olan, toprakta kıvrılan canlı hangisidir?|KIRKAYAK
 Dut yaprağı yiyip kumaş ipliği üreten canlı "... böceği" hangisidir?|İPEK
 Kırım Kongo hastalığını bulaştıran, kan emen canlı hangisidir?|KENE
 Saçlara yerleşip kaşıntı yapan küçük parazit hangisidir?|BİT
@@ -98,6 +142,23 @@ Kışlık yünlüleri delen küçük kelebek türü hangisidir?|GÜVE
 Mutfaklarda görülen, dayanıklılığıyla ünlü canlı "... böceği" hangisidir?|HAMAM
 Böceklerin başında bulunan duyu organına ne ad verilir?|ANTEN
 Arıların yaşadığı yuvaya ne ad verilir?|KOVAN
+Yaz geceleri kanatlarını birbirine sürterek öten canlı "... böceği" hangisidir?|CIRCIR
+La Fontaine masalında karınca çalışırken şarkı söyleyen "... böceği" hangisidir?|AĞUSTOS
+Evcil hayvan olarak da beslenen iri, kıllı örümcek hangisidir?|TARANTULA
+Eşini yemesiyle ünlenen, karnında kırmızı kum saati deseni olan örümcek hangisidir?|KARADUL
+Çiğnediği odundan kâğıt gibi yuva yapan, defalarca sokabilen sarı siyah böcek hangisidir?|EŞEKARISI
+Eski Mısır'da muskası yapılan, gübre topu yuvarlayan kutsal böcek hangisidir?|SKARABE
+Baharın son ayında ortaya çıkan iri, kahverengi "... böceği" hangisidir?|MAYIS
+Kovandaki yumurtaları bırakan tek dişi arıya hangi unvan verilir?|KRALİÇE
+Böceğin yumurtadan çıktıktan sonraki kurtçuk hâline ne ad verilir?|LARVA
+Arıların arka bacaklarındaki sepetçiklerde taşıdığı çiçek tozuna ne denir?|POLEN
+Uygun saklanınca binlerce yıl bozulmadan kalabilen arı ürünü hangisidir?|BAL
+Arılar çiçeklerin yerini kovandaki arkadaşlarına ne yaparak anlatır?|DANS
+Yetişkin bir böceğin kaç bacağı vardır?|ALTI
+Yatak dikişlerinde saklanıp gece kan emen küçük böcek hangisidir?|TAHTAKURUSU
+Başındaki boynuzuyla tanınan iri canlı "... böceği" hangisidir?|GERGEDAN
+Eski kraliçeyle birlikte kovandan ayrılıp dala konan arı topluluğuna ne ad verilir?|OĞUL
+Tırtılın içinde başkalaşım geçirdiği kılıfa ne ad verilir?|KOZA
 # Sürüngenler ve Dinozorlar
 Evini sırtında taşıyan yavaş hayvan hangisidir?|KAPLUMBAĞA
 Bacaksız, sürünerek ilerleyen hayvan hangisidir?|YILAN
@@ -113,12 +174,30 @@ Yüzünde üç boynuzu olan dinozor hangisidir?|TRİCERATOPS
 Dinozorların soyunu tükettiği düşünülen gök cismine ne ad verilir?|GÖKTAŞI,ASTEROİT
 Amazon'da yaşayan, dünyanın en ağır yılanı hangisidir?|ANAKONDA
 Yılanların belirli zamanlarda değiştirdiği şey nedir?|DERİ
-Dinozorların yaşadığı, ünlü bir filme de adını veren çağ hangisidir?|JURA
+Dinozorların yaşadığı, ünlü bir film serisine de adını veren jeolojik dönem hangisidir?|JURA
 Evcil hayvan olarak beslenen, yeşil iri kertenkele hangisidir?|İGUANA
 Türkiye'de de yaşayan, en tehlikeli zehirli yılan hangisidir?|ENGEREK
 Duvarlarda yürüyebilen küçük kertenkele hangisidir?|GEKO
 Sürüngenlerin çoğalmak için bıraktığı kabuklu şey nedir?|YUMURTA
 Sırtında dik levhalar bulunan otçul dinozor hangisidir?|STEGOSAURUS,STEGOZOR
+Jurassic Park'ta çocukları mutfakta kovalayan, sürü hâlinde avlanan dinozor hangisidir?|VELOCİRAPTOR,VELOSİRAPTOR
+Jurassic Park'ta dinozor kanı emmiş sivrisinek hangi fosilleşmiş reçinenin içindedir?|KEHRİBAR
+Bilim insanlarına göre dinozorların günümüzde yaşayan torunları hangi hayvanlardır?|KUŞLAR,KUŞ
+Çok eski canlıların taşlaşmış kalıntılarına ne ad verilir?|FOSİL
+Dev kaplumbağalarıyla ünlü, Darwin'e ilham veren Pasifik takımadaları hangisidir?|GALAPAGOS
+Yılan serumu üretmek için yılanlardan sağılan madde hangisidir?|ZEHİR
+Yılanlar havadaki kokuyu hangi çatallı organlarıyla toplar?|DİL
+Timsah yavrularının dişi mi erkek mi olacağını yuvanın hangi özelliği belirler?|SICAKLIK
+Dinozorların sonunu getiren gök cisminin düştüğü Yucatan hangi ülkededir?|MEKSİKA
+Üç boynuzlu Triceratops, beslenme biçimine göre hangi gruptandı?|OTÇUL,OTOBUR
+Dinozorlarla aynı dönemde yaşayan, deri kanatlı uçan sürüngen hangisidir?|PTERODAKTİL,PTEROSAUR,PTERANODON
+Afrika'nın çok hızlı ve ölümcül yılanı "Kara ..." nasıl tamamlanır?|MAMBA
+Tarsus ve Mardin efsanelerinde yarısı kadın, yarısı yılan olan varlık kimdir?|ŞAHMERAN
+Sahte üzüntü gösterenlerin döktüğü söylenen şey "timsah ..." nasıl tamamlanır?|GÖZYAŞLARI,GÖZYAŞI
+Pizza seven Leonardo, Raphael, Donatello ve Michelangelo "... Kaplumbağalar" kimlerdir?|NİNJA
+"Kaplumbağa Terbiyecisi" tablosunun ressamı "Osman ... Bey" kimdir?|HAMDİ
+Suyun üzerinde koşabildiği için "İsa kertenkelesi" de denen hayvan hangisidir?|BASİLİSK
+Bukalemunun birbirinden bağımsız hareket ettirebildiği organı hangisidir?|GÖZ,GÖZLERİ
 # Hayvan Yavruları ve Aileleri
 Köpeğin yavrusuna ne ad verilir?|ENİK
 Koyunun yavrusuna ne ad verilir?|KUZU
@@ -143,6 +222,22 @@ Koyun ve keçilerden oluşan topluluğa ne ad verilir?|SÜRÜ
 Doğurmamış genç inek için kullanılan ad hangisidir?|DÜVE
 Kurtların çıkardığı uzun sese ne ad verilir?|ULUMA
 Atın çıkardığı sese ne ad verilir?|KİŞNEME
+Kaz ve ördek yavrusuna ne ad verilir?|PALAZ
+Bir yaşındaki koyuna, kuzuluktan çıkınca ne ad verilir?|TOKLU
+Koyun ve kuzuların çıkardığı sese ne ad verilir?|MELEME
+Eşeğin çıkardığı gürültülü sese ne ad verilir?|ANIRMA
+Aslanın kilometrelerce öteden duyulan sesine ne ad verilir?|KÜKREME
+Köpeğin yabancı görünce çıkardığı sese ne ad verilir?|HAVLAMA
+Kedinin mutluyken çıkardığı titreşimli sese ne ad verilir?|MIRLAMA
+Tavuğun civciv çıkarmak için yumurtaların üzerinde yatmasına ne denir?|KULUÇKA
+Penguen ve karıncaların kalabalık topluluğuna ne ad verilir?|KOLONİ
+Denizatlarında yavruları karnındaki kesede hangi cinsiyet taşır?|ERKEK
+Tavşan yavrusunun halk ağzındaki adı nedir?|GÖCEN
+Tavuğun yumurtladıktan sonra çıkardığı sese ne ad verilir?|GIDAKLAMA
+Yılanın ve kızgın kedinin çıkardığı sese ne ad verilir?|TISLAMA
+Atasözüne göre dişi kuşun yaptığı şey nedir?|YUVA
+Arı ve sineklerin uçarken çıkardığı sese ne ad verilir?|VIZILTI
+Buzağının annesine ne ad verilir?|İNEK
 # Kedi ve Köpek Irkları
 Sivas'ın dünyaca ünlü çoban köpeği hangisidir?|KANGAL
 Bir gözü mavi, bir gözü kehribar olabilen Türk kedisinin adı "... kedisi"dir. Hangi il?|VAN
@@ -165,6 +260,24 @@ Altın sarısı tüylü, sevimli köpek cinsinin ilk kelimesi nedir? "... Retrie
 Beyaz uzun tüyleriyle ünlü, başkentimizin adını taşıyan kedi cinsi hangisidir?|ANKARA
 Polislerin sıkça kullandığı "Alman ..." köpeği nasıl tamamlanır?|KURDU
 Aksaray'ın iri çoban köpeği hangisidir?|MALAKLI
+Eskiden kasap arabası çeken, siyah ve kahverengi tüylü güçlü Alman köpeği hangisidir?|ROTTWEİLER
+Bir vergi tahsildarının kendini korumak için geliştirdiği Alman köpeği hangisidir?|DOBERMAN
+Tilki yüzlü, ponpon gibi kabarık tüylü minik köpek cinsi hangisidir?|POMERANİAN
+Adı ringde dövüşen sporcuyu çağrıştıran, basık burunlu Alman köpeği hangisidir?|BOXER,BOKSER
+Rehber köpekliğiyle ünlü, adı Kanada'da bir yarımadayla aynı olan cins hangisidir?|LABRADOR
+Dev boyuyla ünlü, bir ABD eyaletinin adını taşıyan kedi cinsi "... Coon" hangisidir?|MAİNE
+Leopar gibi benekli tüyleriyle evde vahşi bir hava estiren kedi cinsi hangisidir?|BENGAL
+Alnında "M" harfi görülen, gri çizgili sokak kedisine ne ad verilir?|TEKİR
+Turuncu tüylü sokak kedisine halk arasında ne ad verilir?|SARMAN
+Kırışık yüzlü, patlak gözlü, kıvrık kuyruklu Çin kökenli küçük köpek hangisidir?|PUG
+Maske filmindeki Milo'nun cinsi "Jack Russell ..." nasıl tamamlanır?|TERRİER,TERİYER
+Çizgi film kahramanı Scooby-Doo'nun dev cinsi hangisidir?|DANUA
+Gülümsüyormuş gibi duran, bembeyaz kabarık tüylü Sibirya köpeği hangisidir?|SAMOYED
+Alplerde karda kaybolanları kurtarmasıyla ünlü dev köpek "Saint ..." nasıl tamamlanır?|BERNARD
+Man Adası'ndan gelen, doğuştan kuyruksuz olabilen kedi cinsi hangisidir?|MANX
+Paspas gibi kordon kordon tüyleri olan beyaz Macar köpeği hangisidir?|KOMONDOR
+Yörünge yolculuğuyla ünlenen Sovyet köpeğinin adını da taşıyan Rus cinsi hangisidir?|LAİKA
+Eskişehir Sivrihisar yöresinin bembeyaz çoban köpeği hangisidir?|AKBAŞ
 # Çiçekler
 Osmanlı'da bir devre adını veren çiçek hangisidir?|LALE
 Isparta'nın simgesi olan dikenli çiçek hangisidir?|GÜL
@@ -189,6 +302,22 @@ Bodrum'un evlerini saran pembe-mor sarmaşık hangisidir?|BEGONVİL
 Mor salkım çiçekleriyle baharda açan, kokulu bahçe ağaççığı hangisidir?|LEYLAK
 Japonya'nın simgesi olan ağaç çiçeği "Sakura" hangi meyvenin ağacıdır?|KİRAZ
 Akdeniz yollarını süsleyen, zehirli pembe çiçekli çalı hangisidir?|ZAKKUM
+Alexandre Dumas'nın romanı "...lı Kadın" adını hangi çiçekten alır?|KAMELYA
+Yaprakları kalbe benzeyen, adı koyu pembe bir rengi de anlatan çiçek hangisidir?|SİKLAMEN
+Büyükada'da kış sonunda açan, sarı minik ponponlara benzeyen çiçek hangisidir?|MİMOZA
+Zeki Müren'in ünlü şarkısında seslendiği, iri beyaz çiçekli ağaç hangisidir?|MANOLYA
+Japon imparatorluk ailesinin simgesi olan çiçek hangisidir?|KRİZANTEM,KASIMPATI
+Çocukların ucundaki tatlı özü emdiği, çit saran kokulu çiçek hangisidir?|HANIMELİ
+Harry Potter'ın huysuz teyzesiyle adaş, huni biçimli balkon çiçeği hangisidir?|PETUNYA
+Çamurlu sudan tertemiz çıktığı için Budizm'de saflığı simgeleyen çiçek hangisidir?|LOTUS
+Beşiktaş ile Şişli arasındaki bir semtle adaş, nergise benzeyen çiçek hangisidir?|FULYA
+Van Gogh'un hastane bahçesinde resmettiği, gökkuşağı tanrıçasıyla adaş çiçek hangisidir?|İRİS
+Çin'de zenginliği simgeleyen, iri ve kat kat yapraklı çiçek hangisidir?|ŞAKAYIK
+"Neşeli Günler" müzikalinde adına şarkı söylenen beyaz Alp çiçeği hangisidir?|EDELWEİSS
+Adıyla akılda kalmayı dileyen minik mavi çiçek hangisidir?|UNUTMABENİ
+Hakkâri dağlarında yetişen, boynu bükük çiçek "... lale" hangisidir?|TERS
+Çürük et gibi kokan, dünyanın en büyük tek çiçeği hangisidir?|RAFFLESİA
+Karlar erirken açan, Ankara'da adına mahalle kurulu bahar çiçeği hangisidir?|ÇİĞDEM
 # Ağaçlar ve Bitkiler
 Yılbaşında süslenen ağaç türü hangisidir?|ÇAM
 Meyvesi palamut olan ağaç hangisidir?|MEŞE
@@ -213,6 +342,22 @@ Sert kerestesi mobilyacılıkta kullanılan, geniş yapraklı orman ağacı hang
 Koalaların beslendiği ağaç hangisidir?|OKALİPTÜS
 Ağaçların yaşını gösteren gövde içindeki daireye ne denir?|HALKA
 Minyatür ağaç yetiştirme sanatının Japonca adı nedir?|BONSAİ
+Beyaz gövdesiyle Rus ormanlarını süsleyen ağaç hangisidir?|HUŞ
+Lübnan bayrağının ortasındaki ağaç hangisidir?|SEDİR
+Gölgesinde uyuyanın hasta olacağına inanılan, yemişi beyne benzeyen ağaç hangisidir?|CEVİZ
+Eski Mısırlıların üzerine yazı yazmak için kullandığı Nil bitkisi hangisidir?|PAPİRÜS
+Küçük Prens'in gezegenini parçalamasından korktuğu dev gövdeli ağaç hangisidir?|BAOBAB
+Gövdesi çizilerek lastik ham maddesi elde edilen ağaç hangisidir?|KAUÇUK
+Yaprağı Kanada bayrağında bulunan ağaç hangisidir?|AKÇAAĞAÇ
+Çam gövdesinden sızan yapışkan, kokulu maddeye ne ad verilir?|REÇİNE
+Köyceğiz ve Marmaris çevresinde yetişen, yağı parfüme giren nadir ağaç hangisidir?|SIĞLA
+Noel'de altında duranların öpüştüğü bitki "... otu" hangisidir?|ÖKSE
+Yapraklarını kapan gibi kapatıp böcek yiyen "... sinekkapanı" hangi gezegenle adaştır?|VENÜS
+Yapraklara yeşil rengini veren maddenin adı nedir?|KLOROFİL
+Buda'nın altında aydınlandığı anlatılan ağaç hangi meyvenin akrabasıdır?|İNCİR
+Çiçek açmadan sporla çoğalan, dinozorlardan bile eski bitki "... otu" hangisidir?|EĞRELTİ
+Mısır mumyalarının sarıldığı bezlerin yapıldığı lifli bitki hangisidir?|KETEN
+Kozalakları aşağı sarkan, kerestesinden keman yapılan Karadeniz ağacı hangisidir?|LADİN
 # Meyveler
 İçi kırmızı, dışı yeşil, yazın vazgeçilmezi olan dev meyve hangisidir?|KARPUZ
 İçi yüzlerce kırmızı taneyle dolu, taç biçimli uçlu meyve hangisidir?|NAR
@@ -238,6 +383,21 @@ Ankara'nın ünlü, sapı uzun meyvesi hangisidir?|ARMUT
 Muşmulanın halk arasındaki diğer adı nedir?|DÖNGEL
 Kirazın ekşi akrabası olan kırmızı meyve hangisidir?|VİŞNE
 Sarı kabuklu, hoş kokulu, Kırkağaç'ın ünlü yaz meyvesi hangisidir?|KAVUN
+Çocukların çift saplısını kulağına küpe yaptığı meyve hangisidir?|KİRAZ
+Bazı ilaçların etkisini artırdığı için hastaların uyarıldığı narenciye hangisidir?|GREYFURT
+Hindistan'ın millî meyvesi hangisidir?|MANGO
+Earl Grey çayına kokusunu veren narenciye hangisidir?|BERGAMOT
+Adana sokaklarını süsleyen, reçeli yapılan acı portakal türü hangisidir?|TURUNÇ
+Frambuazın Türkçe adı nedir?|AHUDUDU
+Dikenli çalılardan toplanan, olgunlaşınca kararan yabani meyve hangisidir?|BÖĞÜRTLEN
+Kötü kokusu yüzünden bazı Asya otellerine sokulması yasak dikenli meyve hangisidir?|DURİAN
+Kan kustuğu hâlde "... şerbeti içtim" diyenin sözünü ettiği meyve hangisidir?|KIZILCIK
+Maltaeriği de denen, baharda çıkan iri çekirdekli sarı meyve hangisidir?|YENİDÜNYA
+Greyfurdun atası olan, en iri narenciye hangisidir?|POMELO
+Japonların "kaki" dediği turuncu meyve "... hurması" hangi şehrimizin adını taşır?|TRABZON
+Pembe pullu kabuğu yüzünden efsanevi yaratığın adını alan "... meyvesi" hangisidir?|EJDER,EJDERHA
+İçi un gibi olan, ağacının çiçeği mis kokan küçük meyve hangisidir?|İĞDE
+Pembe pürtüklü kabuğu soyulunca saydam beyaz eti çıkan Çin meyvesi hangisidir?|LİÇİ
 # Sebzeler
 Tavşanın sevdiği turuncu sebze hangisidir?|HAVUÇ
 Doğrarken gözleri yaşartan sebze hangisidir?|SOĞAN
@@ -263,6 +423,21 @@ Balığın yanında yenen, acımsı yeşil yaprak hangisidir?|ROKA
 Salataların temel yeşil yaprağı hangisidir?|MARUL
 Pilaki yapılan, kuru hâli millî yemek sayılan hangisidir?|FASULYE
 İlkbaharın yeşil, kabuklu iri taneli sebzesi hangisidir?|BAKLA
+Masalda gerçek prensesi ortaya çıkarmak için yatağın altına konan tane hangisidir?|BEZELYE
+Kökü portakallı zeytinyağlı, sapı diyet atıştırmalığı olan kokulu sebze hangisidir?|KEREVİZ
+Adı, üzerine serçelerin tüneyemeyeceğini söyleyen filiz sebze hangisidir?|KUŞKONMAZ
+Sapasağlam kişileri "... gibi" diye benzettiğimiz sebze hangisidir?|TURP
+Etli yaprakları yoğurtla karıştırılıp yenen yaz sebzesi hangisidir?|SEMİZOTU
+Her işe burnunu sokanlara "her şeye ... olma" denir; bu yeşillik hangisidir?|MAYDANOZ
+Ortasındaki siyah lekeyle göze benzeyen baklagil hangisidir?|BÖRÜLCE
+Üst koldaki kasla adaş olan, yaprağından sarma yapılan sebze hangisidir?|PAZI
+Patatese benzeyen yumrusu olan, adında bir meyve geçen sebze hangisidir?|YERELMASI
+Hamburgerin arasına konan minik turşuluk salatalık hangisidir?|KORNİŞON
+Kavrulunca leblebi olan baklagil hangisidir?|NOHUT
+Gizlice sevgili olanların deyime göre fırına verdiği baklagil hangisidir?|MERCİMEK
+Atasözüne göre, bunu yetiştirene satılmaması gereken yeşillik hangisidir?|TERE
+Salatalığa benzeyen tüylü sebze; Antep'te kurutulup dolması da yapılır. Nedir?|ACUR
+Ege'de kuzu etiyle pişen, dikenleri ayıklanan yabani ot hangisidir?|ŞEVKETİBOSTAN
 # Baharatlar
 Dünyanın en pahalı baharatı hangisidir?|SAFRAN
 Sütlacın üzerine serpilen kahverengi baharat hangisidir?|TARÇIN
@@ -285,6 +460,25 @@ Pizza ve makarnada kullanılan mis kokulu yeşil yaprak hangisidir?|FESLEĞEN,RE
 Et yemeklerinde kullanılan, iğne yapraklı kokulu bitki hangisidir?|BİBERİYE
 Rakıya kokusunu veren baharat hangisidir?|ANASON
 Pastırmanın üzerini kaplayan baharatlı harç hangisidir?|ÇEMEN
+Paskalya çöreğine kokusunu veren, yabani kiraz çekirdeğinden elde edilen baharat hangisidir?|MAHLEP
+Sosisli sandviçe sıkılan sarı sosun yapıldığı tohum hangisidir?|HARDAL
+Macarların gulaşa koyduğu kırmızı toz biber hangisidir?|PAPRİKA
+Suşinin yanında gelen, genzi yakan yeşil ezme hangisidir?|VASABİ
+İngilizcedeki "salary" (maaş) sözcüğünün kökeninde yatan sofra maddesi hangisidir?|TUZ
+Çeşme'de ağacından damla damla toplanan, muhallebiye koku veren reçine hangisidir?|SAKIZ
+Yabani orkide yumrusundan elde edilen, kışın sütle kaynatılan toz hangisidir?|SALEP
+Bebeklerin gazına iyi geldiği söylenen çayın tohumu hangisidir?|REZENE
+Balık buğulamaya konup yemekten önce çıkarılan kokulu yaprak hangisidir?|DEFNE
+Dolma içine giren, adı mevsimin tazelenmesini çağrıştıran baharat hangisidir?|YENİBAHAR
+Taze yaprakları genetik nedenle kimi insana sabun tadı veren bitki hangisidir?|KİŞNİŞ
+Afyon'da ezmesi yapılan, çöreklere sürülen küçük tohum hangisidir?|HAŞHAŞ
+Kıyı kasabalarında çayı içilen, boğaz ağrısına iyi geldiği söylenen gri yeşil ot hangisidir?|ADAÇAYI
+Kebapçı masalarındaki kırmızı "... biber" hangisidir?|PUL
+İstanbul Eminönü'ndeki baharat kokulu "... Çarşısı" hangisidir?|MISIR
+Vasco da Gama'nın baharat için Afrika'yı dolaşarak ulaştığı ülke hangisidir?|HİNDİSTAN
+Biberlerin acılığını ölçen ölçek, adını hangi Amerikalı eczacıdan alır?|SCOVİLLE
+Baharat ve şifalı ot satan kişiye ne ad verilir?|AKTAR
+Hatay'da kahvaltıya zeytinyağıyla gelen, kekik benzeri karışım hangisidir?|ZAHTER,ZATER
 # Değerli Taşlar ve Madenler
 Dünyanın en sert minerali hangisidir?|ELMAS
 Yeşil renkli değerli taş hangisidir?|ZÜMRÜT
@@ -307,6 +501,24 @@ Milas'ta çıkarılan, ışıkta renk değiştiren taş hangisidir?|ZULTANİT
 Kapadokya'nın peribacalarını oluşturan yumuşak volkanik kaya hangisidir?|TÜF
 Çoğunlukla siyah renkte kullanılan, akik ailesinden bantlı süs taşı hangisidir?|ONİKS
 Gökkuşağı gibi ışıldayan, Avustralya'nın ünlü taşı hangisidir?|OPAL
+Kral Midas'ın dokunduğu her şeyin dönüştüğü maden hangisidir?|ALTIN
+Efsaneye göre kurt adamı öldüren merminin yapıldığı maden hangisidir?|GÜMÜŞ
+Dünya rezervinin çoğu Türkiye'de olan maden hangisidir?|BOR
+Oda sıcaklığında sıvı olan, eski termometrelerde kullanılan metal hangisidir?|CIVA
+İspanyolların "küçük gümüş" adını verip önce değersiz sandığı metal hangisidir?|PLATİN
+Kol saatlerinde titreşimiyle zamanı ölçmeye yarayan mineral hangisidir?|KUVARS
+Kurşun kalemin içindeki siyah maddenin gerçek adı nedir?|GRAFİT
+Adı Latincede "deniz suyu" anlamına gelen açık mavi taş hangisidir?|AKUAMARİN
+Parlaklığıyla acemileri kandırdığı için "aptal altını" denen mineral hangisidir?|PİRİT
+Sofralarda her gün yediğimiz mineral hangisidir?|TUZ
+Tutankhamun'un gök taşından dövülen hançeri hangi metaldendir?|DEMİR
+Eski Mısır'ın çok sevdiği lacivert taş "... lazuli" hangisidir?|LAPİS
+Topkapı Sarayı'nın 86 karatlık ünlü elması hangi adla bilinir?|KAŞIKÇI
+Sahiplerine uğursuzluk getirdiği söylenen ünlü mavi elmasın adı nedir?|HOPE
+Suda yüzebilen, topuk törpülemede kullanılan gözenekli taş hangisidir?|PONZA
+Telefon ve elektrikli araç pillerinin gözde metali hangisidir?|LİTYUM
+Yemek yiyenler zehirlenmesin diye bakır kapların içine kaplanan metal hangisidir?|KALAY
+Nar tanelerine benzediği için adını oradan alan koyu kırmızı taş hangisidir?|GARNET,GRENA
 # Hava ve Mevsimler
 Yağmurdan sonra gökyüzünde çıkan yedi renkli kemer hangisidir?|GÖKKUŞAĞI
 Kışın gökten düşen beyaz taneler hangisidir?|KAR
@@ -331,4 +543,19 @@ Havadaki su buharı miktarına ne ad verilir?|NEM
 Hava durumunu inceleyen bilim dalı hangisidir?|METEOROLOJİ
 Ege'de yazın esen serin rüzgâr hangisidir?|İMBAT
 Mağara tavanından aşağı uzanan taş oluşuma ne ad verilir?|SARKIT
+Hindistan'a yazın sağanaklar getiren mevsim rüzgârı hangisidir?|MUSON
+Kasımda yaşanan kısa sıcak dönem "... yazı" hangi yiyeceğin adını taşır?|PASTIRMA
+Mart ayındaki "... soğukları" hangi yaşlı kişiyle anılır?|KOCAKARI
+Dağ yamacından gürültüyle kopup inen kar kütlesine ne ad verilir?|ÇIĞ
+Atasözüne göre kapıdan baktırıp kazma kürek yaktıran ay hangisidir?|MART
+Hafife alıp şemsiye açmayanı sırılsıklam eden ince yağmura ne denir?|AHMAKISLATAN
+Katrina ve Harvey gibi insan adları verilen dev okyanus fırtınası hangisidir?|KASIRGA
+Bir kar tanesinin genellikle kaç kolu olur?|ALTI
+Türkiye'de en uzun gündüz hangi ayda yaşanır?|HAZİRAN
+Yağmuru çamura çeviren tozlar Türkiye'ye çoğunlukla hangi çölden gelir?|SAHRA
+Saç kurutma makinesiyle adaş, dağdan inen sıcak ve kuru rüzgâr hangisidir?|FÖN
+Çölden esen, bitkileri kavuran sıcak rüzgâr hangisidir?|SAMYELİ
+Açık ve durgun gecelerde insanın içine işleyen kuru soğuğa ne ad verilir?|AYAZ
+Eskilerin kışın en soğuk günlerine verdiği ad nedir?|ZEMHERİ
+Çayıyla ünlü, Türkiye'nin en çok yağış alan ili hangisidir?|RİZE
 `);
