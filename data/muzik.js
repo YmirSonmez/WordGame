@@ -1,48 +1,92 @@
 BANK.push(String.raw`
 @ Müzik
 # Türk Pop
-"Şımarık" ve "Kuzu Kuzu" şarkılarının megastarı kimdir?|TARKAN
-"Minik Serçe" lakaplı şarkıcı Sezen'in soyadı nedir?|AKSU
-Türk popunun "süperstar"ı Ajda'nın soyadı nedir?|PEKKAN
-2003'te Eurovision'u Türkiye'ye kazandıran Sertab'ın soyadı nedir?|ERENER
-"Karabiberim" şarkısıyla tanınan Serdar'ın soyadı nedir?|ORTAÇ
-"Resimdeki Gözyaşları"nın sanatçısı Cem'in soyadı nedir?|KARACA
-"Arkadaşım Eşek"in sanatçısı Barış'ın soyadı nedir?|MANÇO
-"Bangır Bangır"ın şarkıcısı kimdir?|GÜLŞEN
-"Martılar" ve "Çok Çok" şarkılarının sesi kimdir?|EDİS
-"Cerrahpaşa" ile tanınan "Kuzeyin Oğlu" Volkan'ın soyadı nedir?|KONAK
-Eurovision'da "Düm Tek Tek" ile yarışan şarkıcı kimdir?|HADİSE
-"Dönence" ve "Gülpembe"nin sanatçısının ilk adı nedir?|BARIŞ
-"Fikrimin İnce Gülü" ile bilinen "Sanat Güneşi" Zeki'nin soyadı nedir?|MÜREN
+Tarkan'ın "Hepsi Senin mi?" şarkısında herkesi kıvırtan nakarat "Oynama ..." nasıl sürer?|ŞIKIDIM
+Sezen Aksu'ya bir filme de ad olan hangi küçük kuşun lakabı verildi? "Minik ..."|SERÇE
+Ajda Pekkan'ın terk edildikten sonra değiştiğini ilan ettiği klasik "Bambaşka ..."?|BİRİ
+Sertab Erener, Eurovision birinciliğini 2003'te hangi başkentte kazandı?|RİGA
+Serdar Ortaç, 90'larda sevgilisine hangi baharatın adıyla seslendi?|KARABİBER,KARABİBERİM
+Cem Karaca'nın, ıslanmış bir fotoğrafı düşündüren şarkısı "Resimdeki ..." nasıl tamamlanır?|GÖZYAŞLARI
+Barış Manço köyünden ayrılınca en çok hangi hayvan arkadaşını özler?|EŞEK
+Gülşen'in hitinde komşular uyuyamasın diye müzik nasıl bağırır? İkilemenin tek sözcüğü nedir?|BANGIR
+Edis'in vapurda simit atarken akla gelen kuşlu şarkısı hangisidir?|MARTILAR
+Volkan Konak'ın ağlatan şarkısı "Cerrahpaşa", adını İstanbul'daki nasıl bir kurumdan alır?|HASTANE,HASTANEDEN
+Hadise, 2009 Eurovision'unda "Düm Tek Tek"i hangi renk kostümle söyledi?|KIRMIZI
+Barış Manço şarkısında çocukları erken kaldıran özel gün: "Bugün ..."|BAYRAM
+Taşlı kostümler ve apartman topuklarla sahneye çıkan Zeki Müren'in lakabı "Sanat ..."?|GÜNEŞİ
 "Senden Daha Güzel"i söyleyen rock grubu hangisidir?|DUMAN
-"İmparator" lakaplı şarkıcı İbrahim'in soyadı nedir?|TATLISES
-"Baba" lakaplı arabesk sanatçısı Müslüm'ün soyadı nedir?|GÜRSES
-"Leyla ile Mecnun" ve "Hatasız Kul Olmaz" ile bilinen Orhan'ın soyadı nedir?|GENCEBAY
-"Kek" ve "Pırlanta" şarkılarıyla tanınan Nil'in soyadı nedir?|KARAİBRAHİMGİL
+İbrahim Tatlıses'in meşhur sözü: "Urfa'da ... vardı da biz mi okumadık?"|OXFORD
+Müslüm Gürses'in Teoman'dan alıp kendine yakıştırdığı, kırık dökük şarkı hangisidir?|PARAMPARÇA
+Orhan Gencebay'dan hayat dersi: "Hatasız ... olmaz." Eksik sözcük nedir?|KUL
+Nil Karaibrahimgil'in, adını fırında kabaran bir tatlıdan alan şarkısı hangisidir?|KEK
+Barış Manço şarkısında satıcı bağırınca aşk ilanı yarım kalır: "Domates, biber, ..."|PATLICAN
+Ajda Pekkan, 1980 Eurovision'unda sevgiliye değil hangi yakıta şarkı söyledi?|PETROL
+Tarkan'ın "Şımarık"ı, nakaratındaki hangi sesle dünyayı fethetti?|ÖPÜCÜK
+"Her Gece" klibi boyunca Mirkelam hiç durmadan ne yapar?|KOŞAR,KOŞUYOR
+1983 Eurovision'unda "Opera" şarkımızın aldığı, unutulmayan puan kaçtır?|SIFIR
+1986 Eurovision'unda Klips ve Onlar'ın şarkısı hangi kuyruklu yıldızın adını taşıyordu?|HALLEY
+Eurovision'a ilk katılışımızda, 1975'te Semiha Yankı'nın söylediği şarkı "Seninle Bir ..."?|DAKİKA
+Şebnem Paker, 1997 Eurovision'unda hangi tek sözcüklü şarkıyla üçüncü oldu?|DİNLE
+Yonca Evcimik, 90'larda gazeteye değil sevgilisine ne olduğunu haykırdı?|ABONE
+Yonca Evcimik, ekmeği yemek suyuna batırır gibi "beni nasıl ye" der? İkilemenin tek sözcüğü?|BANDIRA
+Demet Akalın'ın, eski sevgiliyi özetleyen hit şarkısı "Evli, Mutlu, ..." nasıl tamamlanır?|ÇOCUKLU
+Mustafa Sandal'ın kıskandığı rakibin nesi var? "Onun ... var"|ARABASI
+Aleyna Tilki'yi 16 yaşında rekorlara taşıyan şarkı "Cevapsız ..." nasıl tamamlanır?|ÇINLAMA
+Tarkan'ın 2022'de çıkıp ülkeyi umutlandıran, tek sözcüklük şarkısı hangisidir?|GEÇÇEK
+Kayahan'ın karanlıkta kalmış âşığı "Odalarda ..." nasıl tamamlanır?|IŞIKSIZIM
+Sezen Aksu'nun, çocuk yaşta gelin edilen kızı anlattığı şarkı hangisidir?|ÜNZİLE
+90'larda bandı dolanınca kurşun kalemle sardığımız müzik aracı nedir?|KASET
+90'larda gençlerin klip izlemek için başından kalkmadığı müzik kanalı "... TV" hangisidir?|KRAL
+Şarkıcı olmadan önce ameliyatlara giren Ferhat Göçer'in asıl mesleği nedir?|DOKTOR,DOKTORLUK
+80'lerin parıltılı kıyafetlerinde omuzları kocaman gösteren aksesuar nedir?|VATKA
+O Ses Türkiye'de jüri, sesi beğenince düğmeye basıp neyi döndürür?|KOLTUK,KOLTUĞUNU
+90'larda İzel ve Çelik'le üçlü kuran müzisyen kimdir?|ERCAN
+Rafet El Roman'ı ünlü eden şarkı "Macera Dolu ..." nasıl tamamlanır?|AMERİKA
+Demet Sağıroğlu'nun, taş döşeli sokakları hatırlatan 90'lar şarkısı "Arnavut ..."?|KALDIRIMI
+Nil Karaibrahimgil, bir telefon hattı reklamında "... Kız" olarak ünlendi. Nasıl kız?|ÖZGÜR
+Zeki Müren'in evi bugün müze olan, son yıllarını geçirdiği tatil beldesi neresidir?|BODRUM
 # Türk Rock ve Gruplar
-"Papatya" ve "Paramparça"nın şarkıcısı kimdir?|TEOMAN
+Müziği bıraktığını açıklayıp sonra yine sahneye dönen "Papatya"nın hüzünlü sesi kimdir?|TEOMAN
 "Bir" ve "Gündüz Gece" ile bilinen heavy metal grubu hangisidir?|PENTAGRAM
-Cahit Berkay'ın kurucuları arasında olduğu Anadolu rock grubu hangisidir?|MOĞOLLAR
-"Fesuphanallah" ve "Cemalim" ile bilinen "Erkin Baba"nın soyadı nedir?|KORAY
+Adını Cengiz Han'ın halkından alan Anadolu rock grubu hangisidir?|MOĞOLLAR
+Erkin Koray'ın elektriğe bağlayıp rock'a soktuğu halk çalgısı hangisidir?|BAĞLAMA
 "Prensesin Uykusuyum"u söyleyen grup hangisidir?|REDD
-"Durma Yağmur Durma"yı söyleyen grup hangisidir?|GRİPİN
+Adını eczanede satılan bir ağrı kesiciden alan rock grubu hangisidir?|GRİPİN
 "Yıldızların Altında"yı rock tarzında yorumlayan grup hangisidir?|KARGO
-"Pembe Mezarlık"ı söyleyen grup hangisidir?|MODEL
+Model grubunun, şeker rengi ama ürpertici şarkısı "Pembe ..." nasıl tamamlanır?|MEZARLIK
 "İz Bırakanlar Unutulmaz"ı söyleyen grup hangisidir?|VEGA
 "Cambaz" ve "Bir Derdim Var" şarkılarının grubu "Mor ve ..." nasıl tamamlanır?|ÖTESİ
 Rock sanatçısı Haluk Levent'in memleketi olan şehir hangisidir?|ADANA
-"Holigan" ile bilinen, 2004'te Eurovision'a katılan ska-punk grubu hangisidir?|ATHENA
+Athena'nın basketbol millî takımına yazdığı marş "12 Dev ..." nasıl tamamlanır?|ADAM
 Barış Manço'nun grubu "Kurtalan ..." nasıl tamamlanır?|EKSPRES
 "Bir Teselli Ver" ve "Batsın Bu Dünya" hangi müzik türünün eserleridir?|ARABESK
-"Sarı Laleler" ve "Ele Güne Karşı"nın grubu hangisidir?|MFÖ
-"Elfida" ve "Yollarda Bulurum Seni"yi söyleyen Haluk'un soyadı nedir?|LEVENT
-"Fırtınam" ile bilinen, tarzıyla dikkat çeken rockçı Hayko'nun soyadı nedir?|CEPKİN
-"Belki Üstümüzden Bir Kuş Geçer"in grubu "Yüksek ..." nasıl tamamlanır?|SADAKAT
-Şebnem'in "Sil Baştan"la tanınan soyadı nedir?|FERAH
+MFÖ'nün, Van Gogh'u değil Hollanda'nın çiçeğini hatırlatan şarkısı "Sarı ..."?|LALELER
+Haluk Levent'in kurduğu, adı "arkadaş" anlamına gelen yardım derneği hangisidir?|AHBAP
+Ürkütücü sahne makyajıyla tanınan, paraşütle atlamayı seven rockçı "... Cepkin" kimdir?|HAYKO
+Yüksek Sadakat'in kanat sesli şarkısı: "Belki üstümüzden bir ... geçer"|KUŞ
+Şebnem Ferah'ın, silgiyi eline alıp her şeye yeniden başladığı şarkı "Sil ..."?|BAŞTAN
 Şebnem Ferah'ın solo kariyerinden önceki kadın rock grubu hangisidir?|VOLVOX
-"Cevapsız Sorular"la bilinen, 2010 Eurovision ikincisi grup hangisidir?|MANGA
+Eurovision'da sahneye robot kostümlü dansçı çıkaran, adı Japon çizgi romanı olan grup hangisidir?|MANGA
 Teoman'ın "İstanbul'da ..." şarkısı nasıl tamamlanır?|SONBAHAR
-"Yalan" ve "Melek" şarkılarını söyleyen Candan'ın soyadı nedir?|ERÇETİN
+Galatasaray Lisesi mezunu Candan Erçetin, hangi yabancı dilde albüm yaptı?|FRANSIZCA
+"Sözlerimi Geri Alamam"ın kapalı havadan bıkmış grubu "Bulutsuzluk ..." nasıl tamamlanır?|ÖZLEMİ
+Adını söyleyince sayı saymış olduğunuz "Ölürüm Hasretinle" grubu hangisidir?|SEKSENDÖRT
+Adını zehirli ama güzel çiçekli bir bitkiden alan "Ahtapotlar" grubu hangisidir?|ZAKKUM
+Mor ve Ötesi, 2008 Eurovision'unda akıl sağlığını sorgulatan hangi şarkıyla yarıştı?|DELİ
+Dedikoduyu mektupla yapmayan grup: "Yüzyüzeyken ..."|KONUŞURUZ
+Kapısında kuşatma varmış gibi duran grup adı "Büyük Ev ..." nasıl tamamlanır?|ABLUKADA
+Haldun, Onur ve Feridun Hürel aynı grupta çalıyordu. Akrabalıkları nedir?|KARDEŞ,KARDEŞLİK
+Barış Akarsu'nun ünlü şarkısının adı aynı sözcüğün iki kez söylenmesidir. Kurunun karşıtı nedir?|ISLAK
+Cem Karaca'nın, arabasını getiren kıza vurulan işçisi "Tamirci ..." nasıl tamamlanır?|ÇIRAĞI
+"Telli Telli"yi turnalara söyleyen, adı "taze ezgi" gibi duran grup "Yeni ..."?|TÜRKÜ
+Fikret Kızılok'un, cevabı belli sorusu: "Bu kalp seni ... mu?"|UNUTUR
+MFÖ'nün "F"si olan müzisyenin adı nedir?|FUAT
+Barış Manço'nun neredeyse her parmağına taktığı, gösterişli takılar nedir?|YÜZÜK,YÜZÜKLER
+Barış Manço'nun bugün müze olan köşkü Kadıköy'ün hangi semtindedir?|MODA
+MFÖ şarkısında hava raporu: "Bu sabah ... var İstanbul'da"|YAĞMUR
+Barış Manço, sevdiğine kavuşmak için hangi karlı engellerden yol vermesini ister?|DAĞLAR
+Cem Karaca'nın, adında kırtasiye malzemesi geçen şarkısı "... Rap Rap" nasıl başlar?|RAPTİYE
+Selda Bağcan'ın dünyada rapçilerin bile kullandığı sesiyle bağırdığı tepki "Yuh ..."?|YUH
 # Halk Müziği ve Türküler
 Türkülere eşlik eden, saz olarak da bilinen telli çalgı hangisidir?|BAĞLAMA
 "Bozkırın Tezenesi" lakaplı sanatçı Neşet'in soyadı nedir?|ERTAŞ

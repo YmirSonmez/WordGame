@@ -299,7 +299,8 @@ function matches(text, q) {
 function answer() {
   if (game.phase !== 'ask' || game.typed.length < 2) return;
   const q = game.qs[game.at];
-  settle(matches(game.typed, q), game.typed);
+  // AARON gibi çift harfle başlayan kelimede baş harfi atlayan oyuncu da haklı.
+  settle(matches(game.typed, q) || matches(q.letter + game.typed, q) && q.a[1] === q.letter, game.typed);
 }
 function settle(ok, text) {
   const i = game.at, q = game.qs[i];
@@ -469,7 +470,7 @@ function layout(pool, want) {
   return { words: words.map(w => ({ ...w, r: w.r - r0, c: w.c - c0 })), rows: r1 - r0 + 1, cols: c1 - c0 + 1 };
 }
 function makePuzzle(mode) {
-  let list = questions.filter(q => !q.song && q.a.length >= 3 && q.a.length <= PZ_ROWS && (mode.type === 'mixed' || q[mode.type] === mode.name));
+  let list = questions.filter(q => !q.song && q.a[0] !== q.a[1] && q.a.length >= 3 && q.a.length <= PZ_ROWS && (mode.type === 'mixed' || q[mode.type] === mode.name));
   const want = mode.type === 'topic' ? 10 : 12;
   let best = null;
   for (let t = 0; t < 14; t++) {
@@ -671,9 +672,10 @@ document.querySelectorAll('[data-set]').forEach(i => {
   i.checked = settings[i.dataset.set];
   i.onchange = () => { settings[i.dataset.set] = i.checked; store.set('settings', settings); refreshVoiceNote(); };
 });
+$('playHint').hidden = !settings.puzzle;
 document.querySelectorAll('[name=playAs]').forEach(i => {
   i.checked = (i.value === 'puzzle') === settings.puzzle;
-  i.onchange = () => { settings.puzzle = i.value === 'puzzle'; store.set('settings', settings); };
+  i.onchange = () => { settings.puzzle = i.value === 'puzzle'; $('playHint').hidden = !settings.puzzle; store.set('settings', settings); };
 });
 $('search').oninput = renderTopics;
 $('home').addEventListener('click', e => { const b = e.target.closest('[data-play]'); if (!b) return;
