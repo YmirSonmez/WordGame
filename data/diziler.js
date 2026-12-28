@@ -22,6 +22,23 @@ Yılmaz, "Kahır" bölümünde kimden ayrıldığı için yataklara düşer?|TÜ
 Yılmaz'ın kendine yol gösterecek birini aradığı bölüm hangisidir? "Yanlış ..."|MENTOR
 Güzel sanatlar öğrencilerine poz vermeye başlayıp ailesini karşısına alan ihtiyarın adı nedir?|ABİDİN
 Feyyaz Yiğit'le birlikte senaryoyu yazan Aziz'in, miyavlayan bir hayvanı çağrıştıran soyadı nedir?|KEDİ
+Yılmaz ile İlkkan'ın saatlerce boş konuştuğu, garsonuna çile çektirdiği yer neresidir?|KAFE
+İkili, evlerine hangi tadilatı yaptırdığına bin pişman olur? Usta da kafasına göre takılır.|BADANA
+İlkkan'ın babaannesi ölünce geçmişini karıştıran, onları yola düşüren ne ortaya çıkar?|MEKTUP
+Fantastik özel bölümde Yılmaz hangi elementin büyücüsü olur?|ATEŞ
+Fantastik özel bölümde barbar Ersoy'un boyu posu hangi masal ırkındandır?|CÜCE
+Fantastik özel bölümde İlkkan'ın yarısı elftir. Öbür yarısı hangi çirkin savaşçı ırktandır?|ORK
+"Vita Brevis"te üç arkadaş Antik Roma'da hangi görevdedir? Togaları da vardır.|SENATÖR
+"Vücudun en önemli parçası" tartışması, dördüncü sezonda hangi akıl almaz nakle bağlanır?|KAFA
+Üçlü, yılbaşı özel bölümünde torbadan taş çekilen hangi oyunun adıyla karşımıza çıkar?|TOMBALA
+Hangi kış meyvesi, kabuğu soyulup bir yılbaşı özel bölümüne ad olmuştur?|MANDALİNA
+Yılmaz'ın hiçbir şey yapmadan her şeyi yönettiği bölüm hangi mutfak aletinin adını taşır?|MİKRODALGA
+Beşinci sezonu, kulak dibinde vızıldayan hangi canlı açar?|SİNEK
+Dövüş filmlerinden fırlamış bölüm adı nasıl tamamlanır? "Dönen ..."|TEKME
+Vatandaşa mikrofon uzatan herkesin bildiği bölüm adı nasıl tamamlanır? "... Röportajı"|SOKAK
+Kırkından sonra deri ceket aldıran dert, bir bölüme ad olur: "Orta Yaş ..."|KRİZİ
+Altıncı sezonda kumların altında zenginlik arayan bölüm: "Çöl ..."|DEFİNESİ
+Bir bölümde birincilik kürsüsüne hangi sebze çıkar? "Birinci ..."|KABAK
 # Leyla ile Mecnun
 İsmail Abi'nin sahilde yıllarca gelmesini beklediği şey nedir?|GEMİ
 Mecnun'un rüyasından çıkıp evine yerleşen dede hangi lakapla bilinir?|AKSAKALLI
@@ -29,10 +46,10 @@ Mecnun'un rüyasından çıkıp evine yerleşen dede hangi lakapla bilinir?|AKSA
 "Kafam Çorum, içinde ... kavuruyorlar şu an." Boşluğa ne gelir?|LEBLEBİ
 "Çay veren adam hiç ... olur mu?" Boşluğa hangi sözcük gelir?|KÖTÜ
 "Biz ayrıyken şiir gibiyiz, bir araya gelince ... bir cümleden ileri gidemiyoruz." Boşluğa ne gelir?|DEVRİK
-Mecnun'un taksici babasının adı nedir?|İSKENDER
+Taksisinden çok oğlunun aşklarına kafa yoran, adı etli bir kebapta yaşayan baba kimdir?|İSKENDER
 Mahallenin parayı çok seven, nam salmış esnafı Erdal ne iş yapar?|BAKKAL,BAKKALLIK
-Mecnun'un, hırsızlıkla geçinen dostunun adı nedir?|YAVUZ
-Leyla'nın kalbi nakledilen ve Mecnun için adını değiştiren kız kimdir?|ŞİRİN
+Hırsızdır ama mahalleliyi soymaz, kapkara giyinir, yüreği yufkadır. Mecnun'un bu dostu kimdir?|YAVUZ
+Leyla'nın kalbini taşıyan, adı Ferhat'ın sevdiğinden gelen kültürlü kız kimdir?|ŞİRİN
 Leyla'nın akciğeri nakledilen ve kuryelik yapan kız kimdir?|SEDEF
 Bakkal Erdal ile eşi Nurten'in çocuğu dizide hangi yiyecek olarak görünür?|YUMURTA
 Yazılıp çekilmeyen finalde Erdal Bakkal'ın aslında sofradaki hangi eşya olduğu ortaya çıkacaktı?|TUZLUK
@@ -41,6 +58,27 @@ Mecnun her büyük ayrılıktan sonra nereye düşer?|ÇÖL,ÇÖLE,ÇÖLLERE,Ç�
 "Herkese benden ..." İsmail Abi mahalleye ne ısmarlar?|ÇAY
 Leyla ile Mecnun, bebekken hangi geleneğe göre birbirine sözlenir? "Beşik ..."|KERTMESİ
 Kadronun sonradan çektiği, adı izleyicinin duygusunu anlatan dizi hangisidir? "Ben de ..."|ÖZLEDİM
+Leyla ile Mecnun, hastanede yan yana yatırılır, çünkü neyin sayısı azdır?|YATAK,YATAĞIN
+Mecnun'un ilk Leyla'sını elinden alan felaket nedir? "Trafik ..."|KAZASI
+Mecnun, Leyla'yı kaybedince bir yıl boyunca insanlarla ne yapmaz?|KONUŞMAZ,KONUŞMA
+Şirin'e bakınca Mecnun'un içi titrer, çünkü göğsünde Leyla'dan kalan ne vardır?|KALP,KALBİ
+"Ben bu oyunu ...!" Mecnun'un kadere kafa tuttuğu ünlü replik nasıl tamamlanır?|BOZARIM
+Yavuz, bir eve kapıdan girmeyi âdet edinmemiştir. Çoğu zaman nereden dalar?|PENCERE,PENCEREDEN
+Anlatılan finalde Erdal Bakkal tuzluksa karısı Nurten sofradaki hangi eşyadır?|KARABİBERLİK
+Anlatılan finalde Aksakallı Dede, Mecnun'a düzenli uğrayan hangi meslekten biridir?|DOKTOR
+Anlatılan finalde Aksakallı Dede'nin asası, aslında hangi tıbbi alettir?|ŞIRINGA
+Anlatılan finalde hırsız Yavuz, geceleri cama vuran neyin gölgesidir?|AĞAÇ,AĞACIN
+Anlatılan finalde Mecnun, çocukken geçirdiği kaza yüzünden ne olmuştur?|FELÇ,FELÇLİ
+Anlatılan finalde İsmail Abi'nin renkli giyinmesinin sırrı, hangi tür balık olmasıdır?|JAPON
+Aksakallı Dede'nin savaştığı, adını gece çöken kâbustan alan kötü karakter hangisidir?|KARABASAN
+Mecnun'un gözlüklü, hepsinden akıllı ve hiç büyümeyen küçük dostu kimdir?|KAAN
+Aksakallı Dede, evdeki koltuğa yerleşmeden önce Mecnun'a ilk nerede görünür?|RÜYA,RÜYASINDA
+Dizinin oyuncularının kurup konser verdiği grubun adı nasıl biter? "Leyla The ..."|BAND
+Oyuncuların kendi grubuyla söylediği, sevdiği gidenin diline dolanan şarkı hangisidir?|YOKLUĞUNDA
+Mahalleye konuk gelen, Ankaralı ve sinirli başkomiser hangi dizinin kahramanıdır?|BEHZAT
+İsmail Abi'nin gemi beklediği sahil, İstanbul'un hangi balıkçı semtinde çekildi?|KİREÇBURNU
+Çöllere düşen Mecnun, bitkisel hayatta kaç yıl geçirip uyanır?|SEKİZ
+Aksakallı Dede eve yerleşince ona da sofra açmak zorunda kalan, Mecnun'un annesi kimdir?|PAKİZE
 # Avrupa Yakası
 Burhan "At dediğin dümdüz gider, koşar" diyerek hangi oyunun kuralına itiraz eder?|SATRANÇ
 Doktor yanlışlıkla ne olduğunu söyleyince Burhan "Kimdenmiş ki?" diye sorar?|HAMİLE
@@ -52,48 +90,111 @@ Dursun, yaptığı işin sağlamlığını hangi bozuk telaffuzla anlatır?|KARA
 "Allah belanı versin ...!" Hangi isim dizinin en ünlü bedduasını yer?|SERTAÇ
 Kubilay oyunculuğuyla övünürken kendini hangi kadın tiyatrocuya benzetir? "... Jale"|AFİFE
 Sütçüoğlu ailesinin muhallebicisi hangi semttedir?|NİŞANTAŞI
-Ailesiyle piknikte kavga eden tek bölümlük tip olacakken dizinin yıldızı olan karakter kimdir?|GAFFUR
-Şesu diziden ayrılınca yerine yazılan Anadolu rockçısı kimdir?|TANRIVERDİ
+Bir piknik kavgasıyla girip gidecekken çizgili pijamasıyla dizinin yıldızı olan apartman çocuğu kimdir?|GAFFUR
+Saçı, tespihi ve Anadolu rock'ıyla ofise çay taşıyan, Fatoş'un gönlünü çalan kimdir?|TANRIVERDİ
 Volkan'ın annesi İffet'in bir türlü gelin olarak istemediği kız kimdir?|SELİN
 "Ben lafımı ortaya korum" diyen, yöresel şivesiyle ünlü hala kimdir?|DİLBER
 Bölümlerin üst köşesinde sık sık yanlışlıkla görünen çekim aleti nedir?|MİKROFON,BOOM
 Sacit, Burhan'ın "üç gol oldu" sandığı şeyin aslında ne olduğunu söyler? "Aynı golün farklı ..."|AÇILARI
 Aslı'nın çalıştığı iş yerinde ne çıkarılır?|DERGİ
+Gaffur'un modasını geri getiren, vitrinlerde "geldi" diye duyurulan çizgili giysisi nedir?|PİJAMA
+Gaffur kendini beğenip karşısındakine sorar: Şırnak'ta takıma bile ad olan sözü nedir?|NASILIM
+"... falan oldum yani!" Selin'in bir dönem herkesin diline yapışan şaşkınlık sözü nedir?|OHA
+Gaffur'un babası, Sütçüoğlu Apartmanı'nda hangi işi yapar?|KAPICI,KAPICILIK
+Volkan'ın uğruna her saçma projeye atladığı en büyük hayali nedir?|ŞÖHRET
+Volkan bir gün tutuklanıp Trabzon'a yollanır. Kaçtığı şey neymiş?|ASKERLİK,ASKER
+Sütçüoğlu ailesinin geçimini sağlayan, adı dükkânın tabelasındaki sütlü tatlı nedir?|MUHALLEBİ
+Aslı'yı birkaç kez isteyip kendini sözlü sanan, bir türlü pes etmeyen talip kimdir?|TACETTİN
+Makbule ile Sacit, yan daireye hangi baklavalı kebaplı şehirden gelir?|GAZİANTEP
+Dilber Hala apartmana hangi acılı kebabın şehrinden gelir?|ADANA
+Tanrıverdi, dergi ofisinde tepsiyle dolaşıp hangi işi yapar?|ÇAYCI,ÇAYCILIK
+Makbule, Burhan'dan umudu kesince kiminle kaçar, sonra da boşanır?|İZZET
+Burhan'ı evliliğe razı etmek için yıllarca peşinde koşan, gür sesli Antepli kimdir?|MAKBULE
+Binnur Kaya, köylü Dilber'in yanında hangi şımarık, zengin holding kızını da oynar?|ŞAHİKA
+Aslı'nın önce müdürü, sonra kocası, en sonunda da eski kocası olan adam kimdir?|CEM
+Cem, müdürlükten sonra dergide eline ne alıp çalışır? "... makinesi"|FOTOĞRAF
+Yaprak, dergide herkesin kılığını eleştirebileceği hangi alana bakar?|MODA
+Tahsin Bey, karısı İffet'e kısaca nasıl seslenir?|İFO
+Sacit, diziye geri dönerken bavulunu hangi ülkeden toplar gelir?|AMERİKA,AMERİKADAN
+Burhan, dergide hangi işin müdürü olarak ortalığı birbirine katar? "... müdürü"|İDARE,İDARİ
+Volkan'dan sonra gönlünü Kubilay'a kaptırıp onunla evlenen modacı kimdir?|YAPRAK
 # Kurtlar Vadisi
 Süleyman Çakır'ın ölümünden sonra izleyiciler gerçek hayatta onun için ne namazı kıldı?|CENAZE
 "Sonunu düşünen ... olamaz." Boşluğa ne gelir?|KAHRAMAN
 Polat Alemdar'ın yüzü değişmeden önceki adı "Ali ..." nasıl tamamlanır?|CANDAN
 Ali'ye yepyeni bir yüz kazandıran ameliyat türü hangisidir?|ESTETİK
 Kurtlar Konseyi'nin başındaki Mehmet Karahanlı hangi unvanla anılır?|BARON
-Önce Çakır'ın, sonra Polat'ın sağ kolu olan, bıçak gibi bakışlı adam kimdir?|MEMATİ
-Polat'a sadakatiyle bilinen, az konuşan adamı kimdir?|ABDÜLHEY
+Adı ölümü çağrıştırır, lafı kısa keser, Çakır'dan sonra Polat'ın yanından ayrılmaz. Kimdir?|MEMATİ
+Polat'ın gölgesidir, konuşması günde birkaç kelimeyi geçmez. Bu sadık koruma kimdir?|ABDÜLHEY
 Konsey üyesi Necmi'ye hangi aletin adı lakap olmuştur?|TESTERE
 Konsey üyesi Mehmet'in lakabı hangi şans oyunundan gelir?|TOMBALACI,TOMBALA
 Polat'ın sevdiği kadın Elif'in mesleği nedir?|AVUKAT,AVUKATLIK
-Polat'ı vadiye gönderen istihbaratçı "... Akbey" kimdir?|ASLAN
-"Ben Laz ...'yım" diye gürleyen, Çakır'ın kayınpederi kimdir?|ZİYA
-Süleyman Çakır'ı vuran kişi kimdir?|HALİT
+Polat'ı yetiştirip vadiye salan istihbaratçı Akbey'in adı, ormanın kralıyla aynıdır. Nedir?|ASLAN
+Torunu yaşındakilere bile Karadeniz şivesiyle racon kesen, Çakır'ın kayınpederi "Laz ..." kimdir?|ZİYA
+Halk Süleyman Çakır'ın yasını tutarken bütün öfkeyi üstüne çeken tetikçi kimdir?|HALİT
 Kasetlerle şantaj yapan Fethi'ye hangi ünlü psikanalistin adı takılmıştır?|FREUD
 Gökhan Kırdar'ın dizi için yaptığı, "mengene, baskı" anlamına gelen ünlü müzik hangisidir?|CENDERE
 Hüsrev Ağa'nın kâhyası Şehmuz'un canını alan adamın lakabı nedir?|PALA
+"Bu bir ... dizisidir." Dizi ekrana hangi sloganla çıktı?|MAFYA
+Ali Candan, sevdiklerine öldü sanılsın diye hangi olayla ortadan kaldırılır? "Trafik ..."|KAZASI
+Polat, Çakır'la ilk kez Duran Emmi'nin hangi mekânında karşılaşır?|KAHVE,KAHVEDE,KAHVEHANE
+Polat, düşmanı bildiği Baron'un aslında nesi olduğunu öğrenir?|OĞLU,OĞUL
+Konseyin sırlarının saklandığı şifreli kutunun adı nedir?|KRİPTEKS
+Konseyin kasası Nedim'e, dikiş kutusundan çıkmış gibi duran hangi lakap takılmıştır?|İPLİKÇİ
+Seyfo Dayı'nın yeğeni Erhan, dikensiz ama çiçekli hangi lakapla anılır?|GÜLLÜ
+İlk sezonun sahneleri için sete gerçek aletleriyle ne kuruldu?|KUMARHANE
+Laz Ziya, konseye en çok parayı hangi malın ticaretiyle kazandırır?|SİLAH
+"Kurtlar Vadisi: Irak"ta Polat, Türk askerinin başına ne geçirilmesinin hesabını sorar?|ÇUVAL
+Çakır ölünce gazetelere gerçekten hangi tür ilan verildi?|BAŞSAĞLIĞI
+Dizi bitince Polat'ın yıllarca süren yeni macerası hangi adla başladı? "Kurtlar Vadisi ..."|PUSU
+Polat'ı büyüten, her derde tasavvuftan bir hikâye bulan sakallı baba kimdir?|ÖMER
+Baronun sağ kolu olan eski kabadayı, hangi silahın adıyla anılır?|KILIÇ
+Polat'ın dolabında başka giysi yok sanılır. Çatışmaya bile neyle gider? "Takım ..."|ELBİSE
+Mafya babası sanılan Polat'ın gizli tuttuğu asıl mesleği nedir?|İSTİHBARATÇI,İSTİHBARAT
+Çakır'ın ardından ağıtıyla ekranı titreten, Laz Ziya'nın da kızı olan eşi kimdir?|NESRİN
+"Kurtlar Konseyi" üyeleri hangi eşyanın etrafında toplanıp kader belirler?|MASA
+Elif, Polat'a bakarken öldü bildiği hangi eski aşkını hatırlar?|ALİ
+Türkçeyi en iyi kullanan dizi diye Kurtlar Vadisi'ne ödül veren kurumun kısaltması nedir?|TDK
+Polat, Mavi Marmara baskınının ardından çekilen sinema filminde hangi ülkeye gider?|FİLİSTİN
+Polat, finalde dünya baronuyla görüşmek için hangi ülkeye uçar?|AMERİKA,AMERİKAYA
 # Behzat Ç.
 Behzat komiserin dizi boyunca asla açıklanmayan şeyi nedir?|SOYADI,SOYAD
 Ekipte neredeyse hep aynı kıyafeti giyen polisin lakabı nedir?|HAYALET
-Ekibin leş yiyen bir kuşla anılan üyesi kimdir?|AKBABA
-Behzat'ın çabuk parlayan, Eda'ya tutkun ekip arkadaşı kimdir?|HARUN
+Ekibin, cesetlerin başında dolanan leşçil bir kuşun adını taşıyan üyesi hangisidir?|AKBABA
+Behzat'ın ekibinde öfkesi burnunda, Eda deyince yelkenleri suya inen polis kimdir?|HARUN
 "Bir insan ... bırakmışsa, içkiyi bırakmış sayılır." Boşluğa ne gelir?|RAKIYI,RAKI
 "Benim içime tam bir ... sistem hakim. Her kafadan başka bir ses çıkıyor." Boşluğa ne gelir?|PARLAMENTER
-Behzat'ın saçlarını taramaya hiç üşenmediği, yitirdiği kızının adı nedir?|BERNA
+Behzat kimsesiz evinde hâlâ bir kızın saçını tarar. Hayaliyle konuştuğu bu evladı kimdir?|BERNA
 Behzat hangi Ankara takımının koyu taraftarıdır?|GENÇLERBİRLİĞİ
-Behzat'ın inişli çıkışlı bir aşk yaşadığı savcının adı nedir?|ESRA
+Behzat'a hem hukuku hem aşkı öğretmeye çalışan inatçı savcı kimdir?|ESRA
 Kendi dizisi "Saygı"yı da çekilen karanlık iş adamı "... Çözer" kimdir?|ERCÜMENT
 Dizinin müziklerini yapan Ankaralı grup "... Bebek" hangisidir?|PİLLİ
 Ankaralı karakterlerin cümle sonuna eklediği iki harfli ünlem nedir?|LA
 Ekip, Behzat'a adıyla değil hangi sözcükle seslenir?|AMİRİM,AMİR
 "Çünkü sahici bir ..., sahte bir dengeden iyidir." Boşluğa ne gelir?|SARSINTI
-Behzat'ın sonradan ortaya çıkan ve babasına kök söktüren kızı kimdir?|ŞULE
+Bir gün kızı olduğunu söyleyerek çıkagelen, inadı Behzat'a çekmiş genç kız kimdir?|ŞULE
 Behzat ve ekibi Ankara Emniyeti'nde hangi büroda çalışır?|CİNAYET
 Behzat'a göre "unutmak" sözcüğü, mutfaktaki hangi beyaz malzemeden gelir?|UN,UNDAN
+Behzat, kızı Berna'nın ölümünü araştırırken önce hangi ihtimale inanmak zorunda kalır?|İNTİHAR
+Dizinin çıkış romanının adı nasıl tamamlanır? "Her ... İz Bırakır"|TEMAS
+Yıllar sonra gelen devam dizisinin adı nasıl tamamlanır? "... ve Gül"|ÇEKİÇ
+Televizyonda karakterlerin sözünü sık sık yarıda kesen sansür sesi nedir?|BİP
+Behzat aldığı cezalar yüzünden yıllarca hangi rütbede takılı kalmıştır?|BAŞKOMİSER
+Pilli Bebek'in jenerikte çalan, Behzat'ın hiç olamadığı hâli anlatan şarkısı hangisidir?|RAHAT
+Dizide sakin sahneler için gidilen, Ankara'nın ODTÜ arazisindeki gölü hangisidir?|EYMİR
+Harun'un kıskançlıktan deliye döndüğü, ekibin tek kadın polisi kimdir?|EDA
+Behzat'ın, kılığı kravatı düzgün ve kendisine hiç benzemeyen kardeşi kimdir?|ŞEVKET
+Ankara havalarında başkentin adı K'siz nasıl söylenir?|ANGARA
+Ekibin iş çıkışı Hüseyin'in yerinde toplandığı mekân ne tür bir yerdir?|MEYHANE
+Behzat'ın sorguda en sık başvurduğu, müfettişlerin başına sardığı yöntem nedir?|DAYAK
+Behzat, "Soyadın ne?" diyene hep tek bir ne söyler?|HARF,HARFİ
+Ercüment Çözer'in insanlarda bulamayınca cezasını kestiği değer, kendi dizisine de ad oldu. Nedir?|SAYGI
+Ekibin en genç üyesi olan, ayak işleri üstüne yıkılan çaylak kimdir?|CEVDET
+Cinayet kurbanlarını görmek için ekibin sık sık uğradığı buz gibi yer neresidir?|MORG
+Behzat'ın canını sıkan, herkesin "Başgan" dediği güçlü adam kimdir?|MEMDUH
+Behzat Ç., hangi absürt dizinin mahallesine konuk olmuştur? "Leyla ile ..."|MECNUN
+Behzat'ın tribünde renklerine sarıldığı takımın renkleri siyahla hangisidir?|KIRMIZI
+Behzat'ın sonradan yıkılan evi, Ankara'da adı savaştan dönen askeri anlatan hangi mahalledeydi?|GAZİ
 # Ezel
 Ezel, Ramiz Dayı ile nerede tanışır?|HAPİSHANE,HAPİS,HAPİSHANEDE
 Ramiz Dayı, Ezel'e akrabalık bildiren hangi sözcükle seslenir?|YEĞEN,YEĞENİM
@@ -101,17 +202,37 @@ Ramiz Dayı, Ezel'e akrabalık bildiren hangi sözcükle seslenir?|YEĞEN,YEĞEN
 "Oysa herkes öldürür ..." Dizide okunan ünlü dize nasıl tamamlanır?|SEVDİĞİNİ
 Ömer'e ihanet eden Ali Usta'nın, bir aletten gelen lakabı nedir?|KERPETEN
 Ezel yeni yüzüne kavuşmadan önce hangi adı taşıyordu?|ÖMER
-Ömer'in hem çocukluk arkadaşı hem de ihanetin beyni olan kişi kimdir?|CENGİZ
-Ömer'i sevdiği hâlde tuzağa düşüren kadın kimdir?|EYŞAN
+Çocukluk arkadaşına iftira atıp sevdiği kadınla evlenen, dizinin en kurnaz ihanetçisi kimdir?|CENGİZ
+Ömer'e sarılırken onu polise teslim eden, yıllarca da vicdanıyla boğuşan kadın kimdir?|EYŞAN
 Ezel, cezaevinde çıkan hangi felakette ölmüş gibi gösterilir?|YANGIN
 Dizi, Dumas'nın hangi kont romanından izler taşır? "... Kristo Kontu"|MONTE
 "... ağaçlar nasıl çatırdar bilir misin kardeş?" Boşluğa ne gelir?|FIRTINADA
 Ramiz Dayı'nın eski dostu ve en büyük düşmanı "... Birkan" kimdir?|KENAN
 Eyşan'ın hasta kız kardeşinin adı nedir?|BAHAR
-Ramiz'in gençliğinde büyük aşk yaşadığı kadın kimdir?|SELMA
+İki eski dostu, Ramiz ile Kenan'ı ömür boyu düşman eden sevda kimin sevdasıdır?|SELMA
 Hep ikisinden birini seçmemizi isterler ama üçüncü şık var. O da neye atlamaktır?|ATEŞ,ATEŞE
 Ezel düşmanlarının karşısına zengin bir ne olarak çıkar?|KUMARBAZ
-Ramiz'in soyadı nedir?|KARAESKİ
+Ramiz Dayı'nın, içinde hem gece rengi hem yıllanmışlık bulunan soyadı nedir?|KARAESKİ
+Ezel'in kim olduğunu yüzüne bakamadan sezen annesinin hangi organı iş görmez?|GÖZ,GÖZLERİ
+Ömer'in babası Mümtaz Bey ekmeğini hangi meslekten çıkarır?|MARANGOZ,MARANGOZLUK
+Ömer, başına gelenlerden önce çırak olarak nerede çalışır?|TAMİRHANE,TAMİRHANEDE
+Ömer'in işlemediği hâlde üstüne yıkılan büyük suç nedir?|SOYGUN
+Ömer yeni bir yüze ve ada hangi duyguyla bürünür?|İNTİKAM
+Ezel'in rakiplerini masada bitirdiği, blöfün kural olduğu kâğıt oyunu hangisidir?|POKER
+Ramiz Karaeski'yi herkes hangi akrabalık sözcüğüyle anar?|DAYI
+Eyşan'ın Cengiz'le büyüttüğü oğlan Can, gerçekte kimin çocuğudur?|ÖMERİN
+Dizinin cezaevi sahneleri, Ankara'nın bugün müze olan hangi eski hapishanesinde çekildi?|ULUCANLAR
+Ezel, Romanya'da çekilirken Kazıklı Voyvoda'yı akla getiren hangi adı aldı?|VLAD
+Kenan Birkan'ın adamı olan, bir yaz ayının adını taşıyan soğukkanlı katil kimdir?|TEMMUZ
+Ezel'in yanından ayrılmayan, Ramiz Dayı'nın sadık adamı Tevfik'in kısa adı nedir?|TEFO
+Ömer'in, intikamı için kendisinden sakladığı gerçeği geç öğrenen erkek kardeşi kimdir?|MERT
+Eyşan'ı küçükten beri dolandırıcılığa iten baba kimdir?|SERDAR
+Dizinin ekibi bazı bölümleri çekmek için hangi adaya gitti?|KIBRIS
+Ramiz ile Kenan'ın dostluğunu otuz yıl önce bitiren şey neydi?|AŞK
+"Monte Kristo"daki hapishane arkadaşı rahipse, Ezel'e hayatı öğreten hapishane arkadaşı kimdir?|RAMİZ
+Ömer'in sevgilisi, ağabeyi ve can dostu ona aynı gün ne eder?|İHANET
+Yıllarını hapiste geçiren Ramiz Dayı'nın kızı Azad, adını hangi kavramdan alır?|ÖZGÜRLÜK
+Ezel'in Ömer olduğunu bilmeyen ailesi, yıllarca nereye çiçek götürür?|MEZARLIK,MEZAR
 # Çukur
 Çukurlular ait oldukları mahalleyi bedenlerinde nasıl taşır?|DÖVME
 Aliço geçimini sokaklarda ne toplayarak sağlar?|ÇÖP
@@ -120,161 +241,386 @@ Yamaç, mahalleye dönmeden önce geceleri ne yapıyordu?|MÜZİK,MÜZİSYENLİK
 Yamaç ile Sena'nın hızlıca evlendiği, dizinin açıldığı Avrupa şehri hangisidir?|PARİS
 Renkli evleriyle Çukur'a mekân olan gerçek İstanbul semti hangisidir?|BALAT
 Koçovalıların kapısını önce düşman olarak çalan, sonra kardeş çıkan Saadettin'in lakabı nedir?|VARTOLU
-Saadettin'in gerçek adı nedir?|SALİH
-Saadettin'in yanından ayrılmayan sadık adamı kimdir?|MEDET
-Ağabeylerin en öfkelisi, dizinin ortasında hapisten çıkan kardeş kimdir?|CUMALİ
-İdris Baba'nın eşi, ailenin annesi kimdir?|SULTAN
+"Vartolu" nam salmıştır ama ailesi ona doğduğunda konan adla seslenir. Bu ad nedir?|SALİH
+Vartolu "Yetiş!" dese koşan, adı bile yardım çağrısı olan can dostu kimdir?|MEDET
+Hapisten çıkınca önce vuran, sonra soran, haftanın bir gününü adında taşıyan ağabey kimdir?|CUMALİ
+Erkekleri racon kesen evde son sözü söyleyen, adı saraydan çıkma anne kimdir?|SULTAN
 İkinci sezonda mahalleyi ele geçiren çete hangisidir?|KARAKUZULAR
-Ailenin gölgede kalmış, babasının onayını arayan oğlu kimdir?|SELİM
-İdris'in, adı rütbe gibi duran eski dostu kimdir?|PAŞA
+Kravatlı, sessiz ve hep ikinci planda kalan, babasının bir "aferin"ini bekleyen oğul kimdir?|SELİM
+Orduda hiç görev yapmadığı hâlde herkesin rütbeyle çağırdığı, İdris'in eski dostu kimdir?|PAŞA
 Mahallenin yaşlı bilgelerinden, akrabalık sözcüğüyle anılan adam kimdir?|EMMİ
 Selim'in, adı bir hayvanı da anlatan kızı kimdir?|KARACA
-İdris'in ilk bölümde hayatını kaybeden, adı "yiğit" anlamına gelen oğlu kimdir?|KAHRAMAN
+Ölümüyle Yamaç'ı mahalleye geri getiren, adı yiğitlikle eş anlamlı ağabey kimdir?|KAHRAMAN
+Koçovalıların mahallede yapımını, satışını ve kullanımını yasakladığı şey nedir?|UYUŞTURUCU
+Kavga sahnelerini "Heyecanı Yok" gibi parçalarla coşturan rapçi hangisidir?|GAZAPİZM
+Mahallenin haberi, dedikodusu ve planı hangi mekânda pişer?|KAHVE,KAHVEHANE,KAHVEDE
+Paris'te bir gecede evlenip kendini silahlı bir mahallede bulan gelin kimdir?|SENA
+Çukur'da kahveye giderken bile bele takılan şey nedir?|SİLAH
+Yamaç'ın sahnede elinden düşürmediği çalgı hangisidir?|GİTAR
+Vartolu'nun, adı "mutluluk" demek olan büyük aşkı kimdir?|SAADET
+Sokakları gezen, gördüğü her şeyi aklına yazan ve mahalleyi defalarca kurtaran adam kimdir?|ALİÇO
+Aileye en acı darbe içeriden gelir. Selim, düşmana sır taşıyarak ne olur?|HAİN
+Üçüncü sezonda Yamaç'ın karşısına çıkan, soyadı "Kurtuluş" olan düşman kimdir?|AZER
+Dedesi İdris'in yerine göz diken, Selim'in hırslı oğlu kimdir?|AKIN
+Kahraman'ın, babasız kalınca amcalarının üstüne titrediği kızı kimdir?|AKŞIN
+Üçüncü sezonda bazı sahneler hangi soğuk Alman şehrinde çekildi?|BERLİN
+İdris Baba'nın ailesinin, mahallede herkesin ağzında olan soyadı nedir?|KOÇOVALI
+Ağabeyi öldürülünce rock grubunu bırakıp mahalleye dönen en küçük oğul kimdir?|YAMAÇ
+Mahallede saygıyla eli öpülen aile reisine verilen, Yamaç'ın da taşımak zorunda kaldığı unvan nedir?|BABA
+Yamaç'ın yanındaki ikili hep birlikte anılır: Kemal ve ...?|METİN
+Dizinin çekildiği Balat'taki kahvehanenin binasını 2022'de ne vurdu?|YANGIN
+Son sezonda Çukur'un başına bela olan zengin ailenin, erdemi andıran soyadı nedir?|ERDENET
+Vartolu, oğluna yıllarca hesaplaştığı babasının adını verir. Bebeğin adı nedir?|İDRİS
+Baykal Kent'in kızı olup düşman bilinen Yamaç'a gönlünü kaptıran kadın kimdir?|EFSUN
 # Aşk-ı Memnu
 "Behlül ..." Sosyal medyada hâlâ kullanılan iki sözcüklük ünlü söz nasıl tamamlanır?|KAÇAR
-Kızı Bihter'in evleneceği adamda önce kendisinin gözü olan anne kimdir?|FİRDEVS
-Bihter'in evlendiği, kendisinden yaşça büyük zengin adam kimdir?|ADNAN
+Kızının düğününde gülümserken içi yanan, topuklusundan ve planlarından vazgeçmeyen anne kimdir?|FİRDEVS
+Yalısında oymacılıkla uğraşırken burnunun dibindeki ihaneti en son gören koca kimdir?|ADNAN
 Ziyagil ailesinin yaşadığı deniz kenarındaki ev ne tür bir yapıdır?|YALI
-Behlül ile nikâh masasına oturmak üzereyken gerçeği öğrenen genç kız kimdir?|NİHAL
-Nihal'e gizlice âşık olan ve her şeyi gören evin şoförü kimdir?|BEŞİR
+Çocukluğundan beri sevdiği adama kavuştuğu gün dünyası başına yıkılan genç kız kimdir?|NİHAL
+Yalıda her şeyi görür, kimseye söylemez, Nihal'e bakıp iç çeker. Bu şoför kimdir?|BEŞİR
 Evin çocuklarını büyüten Deniz Hanım'a nasıl seslenilir?|MATMAZEL
 Yasak aşkı ortaya çıkan Bihter, finalde hangi silahla kendi hayatına son verir?|TABANCA
-Bihter'in evli ablasının adı nedir?|PEYKER
-Adnan Bey'in küçük oğlu kimdir?|BÜLENT
+Bihter "Hayır" dedikçe kocasıyla düzenini kurup kız kardeşine öğüt veren abla kimdir?|PEYKER
+Büyüklerin fırtınası koparken yalıda oyun peşinde koşan evin küçük beyi kimdir?|BÜLENT
 Yasak aşk ilişkisinin kahramanı Behlül, Adnan Bey'in nesi olarak evde yaşar?|YEĞEN,YEĞENİ
-Firdevs Hanım'ın damadı, Peyker'in kocası kimdir?|NİHAT
-Dizinin uyarlandığı romanı yazan Halit Ziya'nın soyadı nedir?|UŞAKLIGİL
-Adnan ile Behlül'ün soyadı nedir?|ZİYAGİL
+Firdevs Hanım gibi bir kayınvalideye sabreden, Peyker'in kocası kimdir?|NİHAT
+Halit Ziya'nın, romandaki aileninki gibi "-gil" ile biten soyadı nedir?|UŞAKLIGİL
+Adnan Bey'in, yazar Halit Ziya'nın adını da içinde saklayan soyadı nedir?|ZİYAGİL
 Dizinin adındaki Arapça kökenli "memnu" sözcüğü bugün ne demektir?|YASAK
+Adnan Bey'in atölyesine kapanıp elinde oyma bıçağıyla şekil verdiği malzeme nedir?|AHŞAP
+Beşir, bildiği sırrı yüreğinde taşırken öksürüklerle hangi hastalığın pençesine düşer?|VEREM
+Firdevs Hanım ve kızları, sosyete dedikodularında hangi adla anılır? "... Bey Takımı"|MELİH
+Mağrur Firdevs Hanım finale nerede oturarak girer? "Tekerlekli ..."|SANDALYE
+Behlül finalde son sözlerini nerede, toprağa bakarak söyler?|MEZARLIK,MEZAR
+Nihal'in finalde giydiği ama nikâh masasına oturamadığı kıyafet nedir?|GELİNLİK
+Nihal'in küçüklüğünden beri başına oturup içini döktüğü çalgı hangisidir?|PİYANO
+Matmazel Deniz, çocuklara özellikle hangi dili öğretmiştir?|FRANSIZCA
+Behlül, karısıyla aldattığı Adnan Bey'e nasıl seslenir?|AMCA
+Behlül'ün Bihter'den önce gönlünü çalıp aldattığı kız, Bihter'in nesidir?|ABLASI,ABLASIDIR
+Bihter, babasının ölümünden kimi sorumlu tutar?|ANNESİNİ,ANNESİ
+Bihter ile Behlül'ün Riva'da gizlice buluştuğu tarihî ev hangi malzemeden yapılmıştır?|TAŞ
+Behlül, Bihter'den kaçmak için hangi kızla nişanlanır ama işe yaramaz?|ELİF
+Final bölümünün, seyirciyi mendile sarıltan dört harflik adı nedir?|VEDA
+Dizinin müziklerinde en çok, ağlar gibi çıkan hangi yaylı çalgı duyulur?|KEMAN
+Melih Bey ölünce Firdevs Hanım ile kızlarına miras yerine ne kalır?|BORÇ
+2009'da bu dizi yüzünden şikâyet telefonları en çok hangi kuruma yağdı? Kısaltması nedir?|RTÜK
+Çiftlikte yaşayan, çocukların "hala" dediği Adnan Bey'in ablası kimdir?|ARSEN
+Çocukların, denizden çıkan bir takıyla aynı adı taşıyan ölmüş annesi kimdir?|İNCİ
+Ziyagillerin yalısı gerçekte hangi zengin aileye aittir?|KOÇ
+Behlül'ün, eskiden hazine bekçisi demek olan havalı soyadı nedir?|HAZNEDAR
+Melih Bey, karısının ihanetini öğrendiği anda neden ölür? "... krizi"|KALP
+Dizinin romanı, bugün geçen diziden yaklaşık kaç yıl önce yayımlanmıştı?|YÜZ
 # Yaprak Dökümü
 Ali Rıza Bey, emekli olmadan önce hangi görevdeydi?|KAYMAKAM,KAYMAKAMLIK
-İki kız kardeşin de hayatını altüst eden adam kimdir?|OĞUZ
-Ablasının kocasıyla kaçan, güzelliğiyle bilinen kız kardeş kimdir?|NECLA
-Adı Mecnun'un sevdiğiyle aynı olan kız kardeş kimdir?|LEYLA
-Koltuğa kurulup evi birbirine katan, entrikacı gelin kimdir?|FERHUNDE
-Bankada çalışan ve karısı yüzünden zimmete para geçiren oğul kimdir?|ŞEVKET
-Aileden uzaklaşmak için hiç tanımadığı dul bir adamla evlenen büyük kız kimdir?|FİKRET
+Bir konağa giren kurt: İki kız kardeşin de kalbini kırıp ailenin huzurunu yiyen adam kimdir?|OĞUZ
+Üniversiteye diye çıkıp ablasının kocasıyla kaçan, evin en gözü yükseklerde kızı kimdir?|NECLA
+Kardeşinin ihanetiyle yıkılan, adı çöllerin en ünlü aşkından gelen kız kimdir?|LEYLA
+Kapıdan gelin diye girer, kaynanayı mutfağa, kocasını borca sokar. İzleyicinin sinir küpü kimdir?|FERHUNDE
+Karısına "hayır" diyemediği için bankanın kasasına el uzatan tek erkek evlat kimdir?|ŞEVKET
+Adı erkek adı sanılan, evden bunalıp hiç tanımadığı adama varan büyük kız kimdir?|FİKRET
 Fikret, evlenince hangi şehre gelin gider?|ADAPAZARI
-Evin en küçük kızının adı nedir?|AYŞE
-Çocukları için kocasına karşı çıkan anne kimdir?|HAYRİYE
-Ailenin meraklı ama iyi yürekli komşusu "... Hanım" kimdir?|NEYYİR
-Dizinin uyarlandığı romanı yazan Reşat Nuri'nin soyadı nedir?|GÜNTEKİN
-Fikret'in evlendiği, çocuklu dul adam kimdir?|TAHSİN
+Büyüklerin kavgasını kapı aralığından izleyen, evin en küçük kızı kimdir?|AYŞE
+Hem kocasını hem çocuklarını idare edeyim derken ikisinin arasında ezilen anne kimdir?|HAYRİYE
+Konakta ne olsa ilk duyan, kapıyı çalmak için bahanesi hep hazır komşu hanım kimdir?|NEYYİR
+Reşat Nuri'nin, "gün" ile dizideki Tekin ailesini birleştiren soyadı nedir?|GÜNTEKİN
+Fikret'in, üç çocuğu ve huysuz annesiyle birlikte kabul ettiği Adapazarılı koca kimdir?|TAHSİN
 Dizinin adı hangi mevsimi çağrıştırır?|SONBAHAR
+Ali Rıza Bey, haksızlığa göz yumması istenince her seferinde ne yapar?|İSTİFA
+Aile, Necla'nın üniversitesi için eşyasını toplayıp hangi şehre taşınır?|İSTANBUL
+Bütün kavgaların, kaçışların ve gözyaşlarının yaşandığı eski ahşap ev ne tür bir yapıdır?|KONAK
+Şevket, Ferhunde'ye âşık olduğunda önünde koca bir engel vardır. Ferhunde nasıl bir kadındır?|EVLİ,EVLİYDİ
+Karısının lüks merakı yüzünden bankadan para alan Şevket soluğu nerede alır?|HAPİSHANE,HAPİSTE,HAPİS
+Şevket'in başını yakan, içi para dolu iş yeri neresidir?|BANKA
+Aileden her kopan çocuk, Ali Rıza Bey'e dallarından ayrılan neyi hatırlatır?|YAPRAK
+Emekli Ali Rıza Bey, evden bunalınca nereye gidip çay içer?|KAHVE,KAHVEYE,KAHVEHANE
+Dürüstlüğüyle övünen Ali Rıza Bey'in dilinden düşmeyen değer nedir?|NAMUS
+Evlatlarının acısı Ali Rıza Bey'i yatağa düşürür. Vücudunun bir yanını tutmaz yapan hastalık nedir?|FELÇ
+Fikret, evlendiği gün hazır bulduğu üç çocuğa ne olur? "Üvey ..."|ANNE
+Fikret'e kan kusturan, gelinini evde hizmetçi gibi gören kaynana kimdir?|CEVRİYE
+Leyla ile Necla'nın birbirine küsmesine yol açan duygu nedir?|KISKANÇLIK
+Ali Rıza Bey'in başına dert açan evlatları toplam kaç tanedir?|BEŞ
+Fikret'in Adapazarı'nda, kaynanasının bitmeyen işlerinden kaçamadığı yer evin neresidir?|MUTFAK
+Romanın yazarı Reşat Nuri, "Yaprak Dökümü"nden önce hangi kuş adlı romanla ünlenmiştir?|ÇALIKUŞU
+Çocuklar bir bir giderken Hayriye Hanım'ın elinden düşmeyen şey nedir?|MENDİL
+Dizinin ağlatan müziklerini yapan Toygar'ın, "Aşk-ı Memnu"da da duyduğumuz soyadı nedir?|IŞIKLI
+Ailenin başına gelmedik kalmaz ama soyadları "uğurlu, güvenli" demektir. Nedir?|TEKİN
+Dizideki Erkan, inadını düşündüren hangi hayvanın adıyla anılır?|KATIR
+Nurinisa'ya, yaşına bakmadan takılan cilveli lakap nedir?|NUNİŞ
+Sermet Bey'e, sanki elçilikte çalışırmış gibi hangi lakap takılmıştır?|KONSOLOS
+Neslihan Atagül'ün çocuk denecek yaşta oynadığı, Fikret'in üvey kızı hangi büyük mavilikle adaştır?|DENİZ
 # Çocuklar Duymasın
 Ailenin turuncu saçlarıyla ünlü oğluna hangi sebzenin adı takılmıştır?|HAVUÇ
 Haluk kendini hangi ekmek yapılan yere benzeterek "... erkeği" diye över?|TAŞFIRIN
 Haluk'un alay ettiği yumuşak, anlayışlı erkek tipine hangi İngilizce sözcükle seslenilir?|LİGHT,LAYT
 Haluk ile Meltem tartışmak için evin hangi bölümüne çekilir?|MUTFAK,MUTFAĞA
-Haluk'un kapalı kapılar ardında tartıştığı eşi kimdir?|MELTEM
-Evin büyük çocuğu olan kız kimdir?|DUYGU
-Haluk'un, karısının sözünden çıkmayan yakın arkadaşı kimdir?|SELAMİ
-Selami'nin otoriter, feminist karısı kimdir?|GÖNÜL
-Evin temizliğine gelen, sivri dilli yardımcı kadın kimdir?|EMİNE
-Şirketin çaycısı, Emine'nin kocası kimdir?|HÜSEYİN
-Dizinin senaristi Güven'in adı nedir?|BİROL
-Meltem'i oynayan oyuncunun adı "... Altuğ" nasıl tamamlanır?|PINAR
+Haluk'un "taş fırın" nutuklarına mutfakta son noktayı koyan, adı hafif rüzgâr olan eş kimdir?|MELTEM
+Havuç'un sürekli takıştığı, adı sevinci de öfkeyi de kapsayan abla kimdir?|DUYGU
+Karısı "Otur" deyince oturan, Haluk'un "light" diye dalga geçtiği arkadaşı kimdir?|SELAMİ
+Kocasına söz hakkı vermeyen, adı kalp anlamına gelen otoriter hanım kimdir?|GÖNÜL
+Elinde toz beziyle ev sahibine laf yetiştiren, eve temizliğe gelen kadın kimdir?|EMİNE
+Şirkette herkesin sırrını çay tepsisinin üstünde taşıyan, Emine'nin kocası kimdir?|HÜSEYİN
+"Taş fırın erkeği"ni dilimize sokan senarist Güven'in, içinde bir sayı saklı adı nedir?|BİROL
+Meltem'i oynayan Altuğ'un, dağdan fışkıran suyla aynı olan adı nedir?|PINAR
 Dizinin adı, anne babanın çocuklardan neyi gizlemek istediğini anlatır?|KAVGA,TARTIŞMA
+Haluk ile Meltem'in tartışmaya giderken çocuklara kapattığı şey nedir?|KAPI,KAPIYI
+Çaycı Hüseyin ofiste dolaşırken elinden düşürmediği şey nedir?|TEPSİ
+Selami'nin oğlu Orçun'a, sert kafasına yakışan hangi inşaat malzemesi lakap olmuştur?|BETON
+Gönül'e kocasını parmağında oynattığı için takılan lakap nedir?|DOMİNANT
+Meltem'in babası Kemal, evde hangi yüksek memuriyet unvanıyla anılır?|MÜSTEŞAR
+Haluk'un ofisindeki Tolga'nın lakabı "Dar ..." hangi giysiyle tamamlanır?|GÖMLEK
+Kahveci Yakup, kangalıyla ünlü hangi şehirdendir?|SİVAS,SİVASLI
+Nurten'e 2010 Dünya Kupası'ndan kalma, kulak tırmalayan hangi aletin lakabı takılmıştır?|VUVUZELA
+İsmail'e takılan, sprey sıkınca çıkan sesi andıran lakap nedir?|FISFIS
+Dizideki Mustafa Ali öyle sevildi ki filmi çekildi. Lakabı neydi? "... Filozofu"|MANDIRA
+Dizi, anne babasız kalınca hangi adla sürdü? "Çocuklar Ne ..."|OLACAK
+O sezonda Meltem ile Haluk hangi ülkeye gidip çocukları dedeye bırakır?|AMERİKA
+Haluk'un az bilinen ilk adı, "Gibi"deki yaşlı modelle aynıdır. Nedir?|ABİDİN
+Merve, ayna karşısından ayrılmadığı için hangi lakapla anılır?|SÜSLÜ
+Haluk'a göre taş fırın erkeği hangi ev işinin yanına bile yaklaşmaz?|BULAŞIK
+Dizide Duygu'nun sevgilisini duyunca Haluk'u saran duygu nedir?|KISKANÇLIK
+Emre'nin lakabını aldığı sebze, hangi rengiyle saçına benzer?|TURUNCU
+"Light" Selami'nin, iyi ahlak anlamına gelen soyadı nedir?|ERDEM
+Menderes, lakabını Ege'deki hangi akarsudan alır? "... Menderes"|KÜÇÜK
+Orta yaş bunalımı çekenlerin koltuğuna oturduğu Sinan Bey'in işi nedir?|PSİKOLOG
+Osman'a, bütün aksilikleri üstüne çektiği için hangi yıldırımlık lakap takılmıştır?|PARATONER
+Havuç'un ablası Duygu'yu babasına şikâyet ederken yaptığı şeye ne denir?|İSPİYON
+Futbol delisi Kerem'e hangi Portekizli teknik direktörün adı takılmıştır?|MOURİNHO
+Gülfidan'ın şöhret hayaline yakışan, Tarkan'la özdeşleşmiş lakabı nedir?|MEGASTAR
+Kadriye'nin, aslanlara yaraşan lakabı nedir?|KÜKREK
 # Muhteşem Yüzyıl
 Dizide Hürrem'in saraya gelmeden önceki adı nedir?|ALEKSANDRA,ALEXANDRA
 Sultan Süleyman'ın Hürrem'e taktığı ünlü takının taşı hangisidir?|ZÜMRÜT
 Pargalı İbrahim'in geceleri terasta çaldığı çalgı hangisidir?|KEMAN
-Hürrem'in saraydaki en büyük rakibi, Mustafa'nın annesi kimdir?|MAHİDEVRAN
-Haremin dedikoducu, lokum sever ağası kimdir?|SÜMBÜL
+Hürrem gelene dek gözdeydi, sonra gözyaşı hiç dinmedi. Şehzade Mustafa'nın annesi kimdir?|MAHİDEVRAN
+Hürrem'in fermanıyla koşturan, lokumu ağzından, dedikoduyu dilinden düşürmeyen ağa kimdir?|SÜMBÜL
 Rüstem Paşa, elbisesinde ne bulununca cüzzamlı olmadığına inanılıp damat olur?|BİT,BİTİ
-Boğdurularak öldürülen, izleyiciyi yasa boğan şehzade kimdir?|MUSTAFA
-Hürrem'in tek kızı kimdir?|MİHRİMAH
+Ölüm sahnesinin ertesi günü halkı Bursa'daki türbesine koşturan şehzade kimdir?|MUSTAFA
+Adı "güneş ile ay" demek olan, Hürrem'in tek kızı kimdir?|MİHRİMAH
 İbrahim'in "Pargalı" lakabı, bugün hangi ülkede kalan Parga'dan gelir?|YUNANİSTAN
-İbrahim Paşa'nın evlendiği, Süleyman'ın kız kardeşi kimdir?|HATİCE
-İbrahim'in gizli ilişki yaşadığı kalfa kimdir?|NİGAR
+Ağabeyinin en yakın dostuyla evlenip sonra kocasının ölüm fermanıyla yıkılan sultan kimdir?|HATİCE
+Sarayda Hürrem'in sırdaşıyken İbrahim Paşa'ya gönlünü kaptırıp başını yakan kalfa kimdir?|NİGAR
 Minyatürleriyle tanınan, İbrahim'in dostu Nasuh Efendi'nin lakabı nedir?|MATRAKÇI
 Kılıcıyla ünlü akıncı Bali Bey hangi ailedendir?|MALKOÇOĞLU
 Padişahla cariyenin baş başa kalmasına sarayda ne denir?|HALVET
-Hürrem'in sırtındaki rahatsızlıkla bilinen en küçük oğlu kimdir?|CİHANGİR
+Kambur doğan, İstanbul'da bir semte adını bırakan duygusal şehzade kimdir?|CİHANGİR
 Süleyman'ın annesine sarayda hangi unvanla seslenilir?|VALİDE
+Hürrem, cariyeyken padişahın dikkatini kollarının arasında ne yaparak çeker?|BAYILMA,BAYILMAK
+Harem ağalarından biri lokum tepsisiyle gezer, diğeri mutfakta tencere başındadır. Mutfaktakinin adı nedir?|ŞEKER
+Sümbül'ün yanındaki, çiçekler kraliçesinin adını taşıyan şakacı ağa hangisidir?|GÜL
+Süleyman'ın, tahttan arta kalan vaktinde elinde pense ve taşlarla yaptığı uğraş nedir?|KUYUMCULUK
+Süleyman, Hürrem'e yazdığı şiirlerde hangi mahlası kullanır?|MUHİBBİ
+İbrahim Paşa, sarayının önüne Budin'den getirttiği ne yüzünden halkın diline düşer?|HEYKEL,HEYKELLER
+Mustafa, babasının huzuruna girdiği anda nerede boğdurulur?|ÇADIR,ÇADIRDA,ÇADIRI
+Mustafa'yı yakan sahte mektuba, gizlice kopyalanan hangi eşyası basılır?|MÜHÜR,MÜHRÜ
+Sarayda infazı yapan, sesini hiç çıkaramayan görevliler kimlerdi? "... cellatlar"|DİLSİZ
+Macaristan'ın kaderini iki saatte belirleyen, dizide de izlediğimiz savaş hangisidir?|MOHAÇ
+Süleyman'ın son seferinde, kalesi düşmeden gözlerini kapadığı yer neresidir?|ZİGETVAR
+Hatice Sultan, İbrahim'in ölümünden sonra kendi canına neyle kıyar?|ZEHİR,ZEHİRLE
+Saraya Süleyman'ı öldürmek için sızan Macar casusun gerçek adı nedir?|VİCTORİA
+Acem casusu olduğu ortaya çıkan, adı bir taştan gelen gözde hangisidir?|FİRUZE
+Süleymaniye'yi yapan, dizide de sakin sakin plan çizen usta kimdir?|SİNAN
+Dizinin devamı, hangi güçlü valide sultanın hikâyesiyle geldi?|KÖSEM
+Meryem Uzerli Almanya'ya gidince Hürrem rolü, adı "tek" anlamına gelen hangi oyuncuya kalır?|VAHİDE
+Taht kavgasından canlı çıkıp padişah olan şehzade hangisidir?|SELİM
+İran'a sığınıp kardeşine teslim edilen, bir zamanlar neşeli olan şehzade kimdir?|BAYEZİD,BEYAZIT
+Hürrem'in göz bebeği Mehmed'i elinden alan, yüzde iz bırakan hastalık nedir?|ÇİÇEK
+"Hürrem" adı Farsçada hangi hâli anlatır? Süleyman bu adı onun gülüşünden ötürü verir.|NEŞELİ,NEŞE
+Kapı aralandığında bütün haremin birden eğildiği duyuru nasıl başlar? "... Sultan Süleyman Han Hazretleri!"|DESTUR
 # Diriliş Ertuğrul
 Ertuğrul'un obası hangi boydandır?|KAYI
 Turgut Alp'in elinden düşürmediği silah nedir?|BALTA
-İki kılıçla dövüşen, çocuk ruhlu alp kimdir?|BAMSI
-Ertuğrul'un gönlünü verdiği Selçuklu sultanı kimdir?|HALİME
+Çift kılıçla dalar, çocuk gibi güler, yemeğe hayır demez. Ertuğrul'un bu alpı kimdir?|BAMSI
+Ormanda kaçarken karşısına çıkan alple evlenip obaya gelin gelen Selçuklu kızı kimdir?|HALİME
 Ertuğrul'un annesine obada nasıl seslenilir? "... Ana"|HAYME
 Ertuğrul'un darda kaldığında karşısına çıkan bilge İbnü'l ...?|ARABİ
 Selçuklu sarayının entrikacı emiri Sadettin'in lakabı hangi hayvandır?|KÖPEK
-Ertuğrul'un eline çivi çakan acımasız Moğol komutanı kimdir?|NOYAN
+Ertuğrul'un ellerini çiviletip gülen, ölse de geri dönen Moğol kimdir?|NOYAN
 Kayı obasının göçerken kurup kaldırdığı evler nedir?|ÇADIR,ÇADIRLAR
 İlk sezonda obaya sızan Haçlı şövalyeleri hangi tarikattandır?|TAPINAKÇI,TAPINAKÇILAR
-Ertuğrul'un, sıkça ters düştüğü ağabeyi kimdir?|GÜNDOĞDU
-Gündoğdu'nun önce entrikacı, sonra bilge olan eşi kimdir?|SELCAN
-Obanın hem şifacısı hem de akıl hocası olan bey kimdir?|ARTUK
-Ertuğrul'un babası, Kayı beyi kimdir? "... Şah"|SÜLEYMAN
+Ertuğrul'a hem ağabeylik hem rakiplik eden, adı sabahı müjdeleyen bey kimdir?|GÜNDOĞDU
+Önce obayı entrikayla karıştıran, sonra pişman olup dualarla anılan gelin kimdir?|SELCAN
+Bir yandan yara saran, bir yandan Ertuğrul'a akıl veren gözü pek bey kimdir?|ARTUK
+Obayı kıtlıktan kurtarmak için oğlunu Halep'e yollayan Kayı beyi "... Şah" kimdir?|SÜLEYMAN
 Ertuğrul'un yanındaki savaşçılara verilen unvan nedir?|ALP
-Turgut, Bamsı ve hangi alp Ertuğrul'un ilk üç yoldaşıdır?|DOĞAN
-Ertuğrul'u oynayan Altan Düzyatan'ın ilk adı nedir?|ENGİN
+Turgut ve Bamsı ile üçlüyü tamamlayan, adı yırtıcı bir kuş olan alp kimdir?|DOĞAN
+Ertuğrul'u oynayan Altan Düzyatan'ın, uçsuz bucaksız denizi anlatan ilk adı nedir?|ENGİN
+Bir av gününde Ertuğrul, Halime'yi kimlerin elinden kurtarır? Beyaz pelerinli ...|HAÇLILAR,HAÇLILARIN
+Kahvaltıdan önce bile bileylenen, Ertuğrul'un elinden düşmeyen silah nedir?|KILIÇ
+Obadaki silahları döven, Deli lakaplı koca yürekli usta hangi işi yapar?|DEMİRCİ,DEMİRCİLİK
+Turgut Alp'in ilk büyük aşkı olan, Deli Demir'in kızı kimdir?|AYKIZ
+Ertuğrul'un, ileride imparatorluğa adını verecek en küçük oğlu kimdir?|OSMAN
+Hikâyenin Osman Bey'le süren devamı "... Osman" adını taşır. Boşluğa ne gelir?|KURULUŞ
+Ertuğrul'un obasını götürüp yurt tuttuğu, bugün Bilecik'te olan yer neresidir?|SÖĞÜT
+Yayla ile kışlak arasında Kayıları yollara düşüren hareket nedir?|GÖÇ
+Obada kadınların tezgâh başında dokuyup pazarda sattığı şey nedir?|KİLİM,KİLİMLER
+Noyan'ın ardında bozkırı titreten hangi ordu vardır?|MOĞOL
+Birinci sezonda Süleyman Şah'ın beyliğine göz diken, obanın içinden çıkan hain kimdir?|KURDOĞLU
+Alplerin bey huzurunda eğilirken elini koyduğu yer neresidir?|GÖĞÜS,GÖĞSÜNE
+Bey'in toy topladığı en büyük çadırın adı nedir?|OTAĞ
+Beylerin toplanıp kararı birlikte aldığı, yemekli büyük mecliste ne kurulur?|TOY
+Hayme Ana'nın kardeşi Korkut Bey hangi boyun başındadır?|DODURGA
+Aliyar Bey'in ailesi olan, üçüncü sezonda Kayılarla çekişen boy hangisidir?|ÇAVDAR
+Turgut Alp'in ikinci kez yuva kurduğu Çavdar kızı kimdir?|ASLIHAN
+Süleyman Şah, geçerken sularına kapıldığı hangi nehirde boğulur?|FIRAT
+Halime'nin, tahtı elinden alınmış şehzade babası kimdir?|NUMAN
+Obanın bayrağında, bir yay ile iki ne bulunur?|OK
+Oyuncuların kılıç dersinin yanında almak zorunda kaldığı, düşenin çok olduğu eğitim nedir?|BİNİCİLİK
 # Kızılcık Şerbeti
 Dizinin adı hangi deyimden gelir? "... kusup kızılcık şerbeti içtim demek"|KAN
-Kızının muhafazakâr bir aileye gelin gitmesine karşı çıkan anne kimdir?|KIVILCIM
-Üniversitedeyken hamile kalıp Ünal ailesine gelin giden kız kimdir?|DOĞA
-Doğa'nın evlendiği genç kimdir?|FATİH
+Kızının kocasını beğenmez, konaktakilere laf sokar, sonra oranın amcasına âşık olur. Kimdir?|KIVILCIM
+Annesinin bütün planlarını bir hamilelik haberiyle altüst edip konağa gelin giden kız kimdir?|DOĞA
+Annesi ile karısı arasında kalan, adı İstanbul'u alan padişahın unvanı olan genç koca kimdir?|FATİH
 Zorla evlendirilen Nursema, düğün gecesi nereden aşağı itilir?|PENCERE,PENCEREDEN
-Kıvılcım'ın âşık olduğu, Fatih'in amcası kimdir?|ÖMER
+Bekâr hayatına Kıvılcım'la tartışa tartışa son veren, konağın en yumuşak huylusu kimdir?|ÖMER
 Adı bir renk olan, konağın hanımı kimdir?|PEMBE
-Kıvılcım'ın adı ateşi çağrıştıran kız kardeşi kimdir?|ALEV
-Ünal ailesinin büyüğü, Pembe'nin kocası kimdir?|ABDULLAH
-Doğa'nın adı yeşillikle ilgili olan kız kardeşi kimdir?|ÇİMEN
-Pembe'nin, eşi Nilay'la aynı evde yaşayan büyük oğlu kimdir?|MUSTAFA
-Kıvılcım'ın annesi, Doğa'nın anneannesi kimdir?|SÖNMEZ
-Nursema'nın gönlünü kaptırdığı genç kimdir?|UMUT
-Mustafa'nın, eltisini kıskanan karısı kimdir?|NİLAY
+Kıvılcım'ın, aşkı uğruna Ünal konağını yangın yerine çeviren kız kardeşi kimdir?|ALEV
+Sofranın başında oturan, sözü kanun sayılan ama kendi sırlarıyla sarsılan baba kimdir?|ABDULLAH
+Ablası evlenince evde kavgaların ortasında kalan, adı üstüne basılan bitki olan kız kimdir?|ÇİMEN
+Babasının gözüne girmeye çalışan, karısı Nilay'ın dolduruşuna gelen büyük oğul kimdir?|MUSTAFA
+Kızları Kıvılcım ve Alev alev alev yanarken adı "ateşi hep sürer" diyen anneanne kimdir?|SÖNMEZ
+Nursema'nın kötü evlilikten sonra gönlünü verdiği, adı "ümit" demek olan genç kimdir?|UMUT
+Kapı dinler, eltisinin tabağını sayar, dizinin en komik kıskançlıklarını yapar. Kimdir?|NİLAY
 Konaktaki geniş ailenin soyadı nedir?|ÜNAL
+"Kan kusup ... içtim demek" sözü, dizideki aileler için neyi saklamayı anlatır?|ACI,ACIYI
+Kapalı kapılar ardında her şey yıkılırken iki ailenin de en çok korktuğu soru: "... ne der?"|ELALEM
+Doğa'nın apar topar evlenmesine yol açan, testle öğrendiği haber nedir?|HAMİLELİK,HAMİLE
+Doğa ile Fatih'in, adını havaya, suya ve toprağa düşen sıcaklıktan alan kızı kimdir?|CEMRE
+Nursema'yı düğün gecesi pencereden iten damat kimdir?|İBRAHİM
+Nursema'nın pencereden itildiği sahne yüzünden diziye ceza veren kurumun kısaltması nedir?|RTÜK
+Yıllarca aldatılan Pembe'nin dünyasını, kocası Abdullah'ın kiminle evlenmesi yıkar? Kıvılcım'ın ...|KARDEŞİ,KARDEŞİYLE
+Kıvılcım ile Pembe'yi, istemeseler de birbirine bağlayan akrabalık nedir?|DÜNÜR,DÜNÜRLÜK
+Nilay ile Doğa aynı evdeki kardeşlerin eşidir. Birbirlerinin nesi olurlar?|ELTİ,ELTİSİ
+Abdullah'ı sonradan oynayan Ahmet Mümtaz Taylan, daha önce hangi çöllere düşen gencin babasıydı?|MECNUN
+Doğa'nın, Kıvılcım'dan boşanmış babası kimdir?|KAYHAN
+Ömer'in, Kıvılcım'ı kolay kabullenemeyen oğlu kimdir?|METEHAN
+Dizinin yıllardır ekranda olduğu, tatil öncesi akşam hangisidir?|CUMA
+Nursema'nın saçını örten, dizide iki dünyanın farkını gösteren giysi nedir?|BAŞÖRTÜSÜ
+Fatih, Doğa'dan sonra hangi kadınla yeni bir hayata girer? Adı tarlada biten bir bitkidir.|BAŞAK
+Sönmez Hanım ile torunu Doğa arasındaki, annelerden bile sıcak olan bağ hangi akrabalıktır?|ANNEANNE,ANNEANNELİK
+Kıvılcım, Alev ve Sönmez: Üç adın üçü de hangi şeyle ilgilidir?|ATEŞ,ATEŞLE
+Çimen ile Doğa'nın adları hangi rengi akla getirir?|YEŞİL
+Doğa ile Fatih'in defalarca eşiğinden döndüğü, sonunda imzaladığı ayrılık nedir?|BOŞANMA
+Aileye sonradan katılan, adı üzümün daldaki hâli olan kadın kimdir?|SALKIM
+Dizinin adındaki içeceğin rengi nedir?|KIRMIZI
+Adı "soylu" anlamına gelen, Yıldırım soyadlı karakter kimdir?|ASİL
+Alper'in adının önüne eklenen, sınıf başkanlığını düşündüren sözcük nedir?|LİDER
 # Sihirli Annem
 Dudu, kendisini aldatan kocası Taci'yi hangi hayvana çevirir?|KÖPEK,KÖPEĞE
 Komşu Avni, perileri evinden hangi aletle gözetler?|DÜRBÜN,DÜRBÜNLE
-Ölümlü Sadık'la evlenen iyi kalpli peri kimdir?|BETÜŞ
-Kızını kocasından ayırmak için sihir üstüne sihir yapan kayınvalide kimdir?|DUDU
+Sevdiği adam için şatosunu bırakıp bulaşık yıkayan, sıkışınca sihre başvuran peri kimdir?|BETÜŞ
+"Fani"lere burun kıvıran, damadını kızından ayırmak için sihir üstüne sihir yapan anne kimdir?|DUDU
 Ailenin evlat edindiği yaramaz küçük peri, hangi meyvenin adını taşır?|ÇİLEK
-Kural çiğneyen perilere ceza veren periler hanı kimdir?|PERİHAN
-Betüş'ün ikiz kardeşi kimdir?|EDA
+Kural tanımayan perileri cezalandıran heyet başkanının, adında bile "peri" olan ismi nedir?|PERİHAN
+Betüş'le aynı gün doğan ama annesinin oyunlarına ortak olan kardeş kimdir?|EDA
 Perilerin sıradan insanlara taktığı ad nedir?|FANİ
-Sadık'ın oğlunun adı nedir?|CEM
-Sadık'ın kızının adı nedir?|CEREN
+Üvey annesinin peri olduğunu arkadaşlarından saklamaya çalışan evin oğlu kimdir?|CEM
+Çilek'in sihirlerinden en çok çeken, Sadık'ın kızı kimdir?|CEREN
 Dizi, "Bewitched" adlı Amerikan dizisinden uyarlanmıştır. Onun Türkçe adı "Tatlı ..." nedir?|CADI
-Avni'nin, perilere inanmadığı için onunla hep tartışan karısı kimdir?|SUZAN
+Kocası "Peri gördüm!" dedikçe ona doktor arayan, Avni'nin karısı kimdir?|SUZAN
 Firuze'nin, adı kahvaltılık bir yiyecek olan yaramaz kızı kimdir?|ZEYTİN
-Cem'in uğruna aşk acısı çeken okul arkadaşı kimdir?|TUĞÇE
-Eda'nın evlendiği fani kimdir?|YAVUZ
+Yıllarca Cem'i sevip en sonunda onunla aynı mesleğin peşine düşen kız kimdir?|TUĞÇE
+Eda gibi zor bir periyle ve Dudu gibi bir kayınvalideyle baş eden fani kimdir?|YAVUZ
 Dudu, kızlarını kocalarından ayırıp nerede yaşatmak ister?|ŞATO,ŞATOSUNDA,ŞATODA
+Perilerin sallayınca sihir yaptığı masal eşyası nedir?|DEĞNEK
+Perilerin sihir yaparken savurduğu, parıldayan şey nedir? "Peri ..."|TOZU
+Dudu, şatosunda oturduğu yerden kızının evini nereye bakarak gözetler? "Sihirli ..."|AYNA
+Zamanda yolculuk yapan perilerin kullandığı eşya nedir? "Zaman ..."|KÜRESİ
+Zaman yolculuğu yapmak isteyen peri hangi saati beklemelidir? "Gece ..."|YARISI
+Geri dönüşü olmayan kötü sihirlerin durduğu kitabın kapağı hangi renktir?|KIRMIZI
+Her perinin şatosunda bulunan, peri alfabesiyle yazılmış bilgi kitabı nedir? "Peri ..."|ANSİKLOPEDİSİ
+Betüş'ün periler dünyasındaki görevi nedir? "... Çocuklar Perisi"|KİMSESİZ
+Perilerin en tepesindeki, adı kraliçe ile periyi birleştiren yönetici kimdir?|PERİLİÇE
+Fanilerin yaşlandığı dünyada perilere hiçbir şey olmaz. Çünkü periler nasıldır?|ÖLÜMSÜZ,ÖLÜMSÜZDÜR
+Dudu'yu bütün fanilerden soğutan, Taci'nin de bedelini havlayarak ödediği suç nedir?|ALDATMA,ALDATMAK
+Köpek Taci konuşur ama ağzı oynamaz. Metin Serezli role neyini vermiştir?|SESİNİ,SES
+Avni perileri görür, anlatır, ama karısı ona ne der?|DELİ
+Avni'nin, babası gibi perileri görmeyi miras alan oğlu kimdir?|EFECAN
+Betüş'ün büyüyünce işlettiği, Zeyno'nun da çalıştığı yer nedir?|KAFE
+Çilek, Cem ve Ceren'in kardeşi sayılır ama aileye nasıl katılmıştır? "..." edinilmiştir.|EVLATLIK
+Tuğçe, sırf Cem'in peşinden gitmek için hangi zor fakülteyi kazanır?|TIP
+Dizide büyüyüşünü izlediğimiz, adı ateş, su ve havanın kardeşi olan bebek kimdir?|TOPRAK
+Dudu'nun bile çekindiği, adı Merzuka olan yaşlı peri onun nesidir?|ANNESİ
+Eda'nın annesine yardım edip ikizine kötü sihirler yapmasının nedeni hangi duygudur?|KISKANÇLIK
+Sadık, Betüş'le evlendiğinde iki çocuğuyla nasıl bir babadır? Eşi ölmüş, yani ...|DUL
+Perilerin şatoları ve gezegenleri gerçek değildi. Hangi yöntemle hazırlandı?|ANİMASYON
 # Şahsiyet
 Agâh Bey'in öldürmeye başlamasına yol açan, unutturan hastalık hangisidir?|ALZHEİMER,ALZAYMIR
 Agâh, cinayetleri işlerken hangi hayvanın kostümünü giyer?|KEDİ
-Agâh'ın kurbanlarının üzerine adını yazdığı kadın polis kimdir?|NEVRA
+Her cinayette adı kurbanın alnına yazıldığı için hem ünlü hem şüpheli olan polis kimdir?|NEVRA
 Agâh emekli olmadan önce adliyede hangi işi yapıyordu?|KATİPLİK,KATİP
 Herkesin sakladığı sırrın geçtiği hayalî ilçenin adı nedir?|KAMBURA
-Yıllar önce başına gelenler bütün ilçenin suskunluğuyla örtülen küçük kız kimdir?|REYHAN
+Adı güzel kokulu bir ottan gelen, Kambura'nın yıllarca sustuğu acının sahibi kız kimdir?|REYHAN
 Havuzda bulunan cesede kutlama havası veren süs nedir?|BALON,BALONLAR
 Agâh, kurbanlarına yazdığı notları yüzlerinin neresine yapıştırır?|ALIN,ALNINA,ALINLARINA
 Agâh'ın kızı Zuhal, hangi uzak ülkeden döner?|AVUSTRALYA
 Agâh'ın, adı "ilaç" anlamına gelen torunu kimdir?|DEVA
 Agâh, yalnız yaşadığı büyük apartmanın nesidir?|SAHİBİ,SAHİP
 Agâh rolü Haluk Bilginer'e hangi uluslararası televizyon ödülünü getirdi?|EMMY
-Dizinin senaristi, "Kinyas ve Kayra"nın yazarı Hakan'ın soyadı nedir?|GÜNDAY
+"Kinyas ve Kayra"yı da yazan senarist Hakan'ın, güneşle ayı yan yana koyan soyadı nedir?|GÜNDAY
 Agâh, geçmişini kaybetmeden önce suçluları hangi arşivden seçer? "Eski dava ..."|DOSYALARI,DOSYALARINDAN
+Agâh, ölen kedisinin neden öldüğünü öğrenmek için kime gider?|VETERİNER,VETERİNERE
+Agâh, silah aldığı adliyelerden çıkarken arkasında hangi felaketi bırakır?|YANGIN
+Agâh'ın soyadı, İstanbul'un İstiklal Caddesi'yle ünlü hangi ilçesidir?|BEYOĞLU
+Nevra'nın, en sert değerli taş olan soyadı nedir?|ELMAS
+Nevra, cinayet büroda neden her gün lafla uğraşır? Oradaki tek ...|KADIN,KADINDIR
+Balonlu ceset, Nevra'nın gecelediği evin önünde nereye bırakılır?|HAVUZ,HAVUZA
+Agâh, suçu başkasına yıkmak için kaçırdığı adamın neyini silaha basar? "Parmak ..."|İZİ,İZİNİ
+Nevra'nın sevgilisi Ateş, geceleri DJ'lik yapar. Gündüz hangi meslektedir?|GAZETECİ,GAZETECİLİK
+Zuhal'in, babasının yanına dönerken geride bıraktığı evliliği hangi yoldadır?|BOŞANMA
+Agâh, hastalığını öğrenince kızına söylemez, ondan ne yapar?|SAKLAR
+Agâh'ın kapatıp kimseye duyurmadığı mahkûmu, apartmanın nasıl bir dairesinde tutulur?|BOŞ
+Kambura'da herkes bilir, kimse konuşmaz. İlçenin ortak suçu nedir?|SUSMAK,SUSKUNLUK
+Agâh, mahkemelerin dağıtamadığı neyi kendi elleriyle dağıtmaya kalkar?|ADALET,ADALETİ
+Dizinin dünyada ödüle aday gösterilen, isimlerin aktığı açılış bölümüne ne denir?|JENERİK
+Agâh'ın, dünyanın öbür ucundan gelip huyunu öğrenmeye çalıştığı Deva onun nesidir?|TORUNU,TORUN
+Dizinin adı, silinen neyi sorgular? İnsan anılarını yitirince geriye kalan ...|KİŞİLİK
+İki sezon arasında dizi kaç yıl ara vermiştir?|BEŞ
+Agâh, ölen kedisine cinayet dizilerinden bildiğimiz hangi incelemeyi yaptırır?|OTOPSİ
+Emekli Agâh, altmışından sonra ne tür bir katile dönüşür? "... katil"|SERİ
+Boşanma derdindeki Zuhal, baba evinde neye sarar?|İÇKİ,İÇKİYE
+Agâh, adliye depolarından her suçluya ait hangi eşyayı çalar?|SİLAH,SİLAHI
+Nevra'nın röportajlarını basıp onu katilin gözüne sokan şey nedir?|GAZETE
+Dizinin İstanbul dışındaki bazı sahneleri, iskender kebabıyla ünlü hangi şehirde çekildi?|BURSA
 # Nostalji Dizileri
-"Bizimkiler"de apartmanın kapıcısı kimdir?|CAFER
+Çöpten çok dedikodu toplayan, "Bizimkiler"in uyanık kapıcısı kimdir?|CAFER
 "Bizimkiler"de pencereden bağıran, içkiyi seven komşu kimdir?|CEMİL
-"Bizimkiler"in aidat derdindeki yöneticisi "... Bey" kimdir?|SABRİ
+"Bizimkiler"de aidat ve kural peşinde koşan, adına inat sabrı çabuk taşan yönetici kimdir?|SABRİ
 "Ekmek Teknesi"nde kahvede tarihi bambaşka anlatan Cevdet'in lakabı nedir?|HEREDOT
 "Perihan Abla" ve "Ekmek Teknesi" Boğaz'ın hangi semtinde çekildi?|KUZGUNCUK
 "İkinci Bahar" İstanbul'un hangi semtindeki bir kebapçıda geçer?|SAMATYA
-"Deli Yürek"te Kenan İmirzalıoğlu'nun oynadığı "... Miroğlu" kimdir?|YUSUF
+"Deli Yürek"te Miroğlu soyadıyla mafyaya meydan okuyan, adı kuyuya atılan peygamberinki kimdir?|YUSUF
 "Asmalı Konak" Kapadokya'nın hangi ilçesinde geçer?|ÜRGÜP
-"Asmalı Konak"ta Özcan Deniz'in oynadığı ağa kimdir?|SEYMEN
+"Asmalı Konak"ta New York görmüş ama töresinden kopamamış ağa kimdir?|SEYMEN
 "Ruhsar"da adam, ölen karısını ne olarak görmeye devam eder?|HAYALET
-"Hayat Bilgisi"nde Perran Kutman'ın oynadığı öğretmen "... Hoca" kimdir?|AFET
-"Süper Baba"da Şevket Altuğ'un oynadığı babanın kısaca adı nedir?|FİKO
+"Hayat Bilgisi"nde öğrencilerin, adını duyunca deprem sandığı sert ama şefkatli hoca kimdir?|AFET
+"Süper Baba"da üç çocuğunu tek başına büyüten Fikret'e mahalle nasıl seslenir?|FİKO
 "Kaynanalar"da Tekin Akmansoy'un oynadığı "... Kantar" kimdir?|NURİ
 "Tatlı Hayat"ta Haluk Bilginer'in oynadığı İhsan Bey hangi işle zengin olmuştur? "Kuru ..."|TEMİZLEME,TEMİZLEMECİ
-"Kara Melek"te Sanem Çelik'in oynadığı kötü kadın kimdir?|YASEMİN
-"Bir Demet Tiyatro"da Yılmaz Erdoğan'ın oynadığı mahalle kabadayısı kimdir?|MÜKREMİN
+"Kara Melek"te masum yüzünün ardında tuzak kuran, adı beyaz bir çiçekten gelen kadın kimdir?|YASEMİN
+"Bir Demet Tiyatro"da racon keseyim derken komik duruma düşen Çıtır soyadlı kabadayı kimdir?|MÜKREMİN
+"Bizimkiler"de kapıcı Cafer'in Maşuk adlı, ağzı laf yapan hayvanı hangisidir?|PAPAĞAN,PAPAĞANI
+"Bizimkiler"de pencereden sarhoş sarhoş bağıran Cemil, yardıma kimi çağırır? "... koş!"|SEVİM
+"Bizimkiler"de Yavuz'a hangi ürkütücü lakap takılmıştır?|KATİL
+"Bizimkiler"de Şükrü ailesi hangi ülkeden kesin dönüş yapar?|ALMANYA,ALMANYADAN
+"Bizimkiler"de bölümü yorumlayıp bitiren, ailenin küçük oğlu kimdir?|ALİ
+"Bizimkiler"de Cem, uzun boyu yüzünden babasından hangi kuşun adını işitir?|LEYLEK
+"Bizimkiler"de Yavuz'un, dövüştürdüğü Prens adlı hayvanı nedir?|HOROZ
+"Perihan Abla"da Perihan'ın yıllarca kavuşmasını beklediğimiz sevdiği adam kimdir?|ŞAKİR
+"Mahallenin Muhtarları"nda Erkan Can'ın oynadığı, fıkra gibi Karadenizli kimdir?|TEMEL
+"Yılan Hikâyesi"nde Mehmet Ali Alabora'nın oynadığı komiserin kısa adı nedir?|MEMOLİ
+"Süper Baba" Boğaz'ın hangi çınaraltı kahvesiyle ünlü semtinde geçer?|ÇENGELKÖY
+"Asmalı Konak"ta New York'ta Seymen'e âşık olup konağa gelin gelen kız kimdir?|BAHAR
+"Çiçek Taksi"nin şoförleri müşteri beklerken nerede oturur?|DURAK,DURAKTA
+"İkinci Bahar"da Şener Şen'in oynadığı Ali Haydar'ın dükkânında ne pişer?|KEBAP
+"İkinci Bahar"da Türkan Şoray'ın oynadığı meze ustası kadının adı nedir?|HANIM
+"Deli Yürek"te Yusuf'un akıl danıştığı bilge adama, beslediği hayvanlardan ne ad verilir?|KUŞÇU
+"Bir Demet Tiyatro"da Mükremin'le sahneyi paylaşan, Demet Akbağ'ın oynadığı kadın kimdir?|FERİŞTAH
+"Şehnaz ..." Başında bir makam, sonunda bir dans olan dizi nasıl tamamlanır?|TANGO
+"Tatlı Hayat"ta İhsan'ın sabrını sınayan, evde çalışan lafını esirgemez kadın hangi işi yapar?|HİZMETÇİ
+"Ekmek Teknesi"nde Nusret Baba mahallede hangi dükkânı işletir?|FIRIN
+"Bizimkiler"de Ali, "Kara Kartal oley!" diye hangi takımı tutar?|BEŞİKTAŞ
+"Bizimkiler"de Ayla Hanım'ın kedisinin, tombulluğunu ele veren adı nedir?|TONTOŞ
 
 @ Dünyadan Diziler
 # Breaking Bad
