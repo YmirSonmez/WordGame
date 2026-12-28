@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Harfiyen: baş harfinden kelimeyi bul</title>
-<meta name="description" content="Baş harfi verilen kelimeyi bul. 130'dan fazla konu ve binlerce soruyla sesli Türkçe kelime oyunu.">
+<meta name="description" content="Baş harfi verilen kelimeyi bul. 180 konu, binlerce soru ve bulmaca moduyla sesli Türkçe kelime oyunu.">
 <meta property="og:title" content="Harfiyen">
 <meta property="og:description" content="Baş harfi bizden, kelimesi senden. Sesli Türkçe kelime oyunu.">
 <meta name="theme-color" content="#12265f">
@@ -21,6 +21,7 @@
       <div class="cta">
         <button class="btn primary" data-play="mixed">Karışık oyna</button>
         <button class="btn" data-play="daily" id="dailyBtn">Günün çarkı</button>
+        <button class="btn" data-play="puzzle">Bulmaca çöz</button>
       </div>
       <fieldset class="settings">
         <legend class="sr">Oyun ayarları</legend>
@@ -37,6 +38,11 @@
   <section class="topics" aria-labelledby="topicsTitle">
     <div class="topics-head">
       <div><h2 id="topicsTitle">Konunu seç</h2><p id="bankInfo"></p></div>
+      <fieldset class="play-as">
+        <legend class="sr">Konular nasıl oynansın?</legend>
+        <label><input type="radio" name="playAs" value="wheel"><span>Çark</span></label>
+        <label><input type="radio" name="playAs" value="puzzle"><span>Bulmaca</span></label>
+      </fieldset>
       <input id="search" type="search" placeholder="Konu ara" aria-label="Konu ara" autocomplete="off">
     </div>
     <div id="groups"></div>
@@ -76,6 +82,33 @@
   </section>
 </main>
 
+<main id="puzzle" class="puzzle" hidden>
+  <header class="bar">
+    <button class="icon" id="pzQuit" aria-label="Bulmacadan çık"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <p class="pz-mode" id="pzMode"></p>
+    <output class="clock" id="pzCount" aria-label="Bulunan kelime"></output>
+    <button class="btn" id="pzHelp">Harf al</button>
+    <button class="icon" id="pzReplay" aria-label="Soruyu yeniden oku"><svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6L8 10z"/><path d="M16.5 9a4 4 0 010 6M19 6.5a8 8 0 010 11"/></svg></button>
+  </header>
+  <div class="pz-board"><div class="pz-grid" id="pzGrid"></div></div>
+  <section class="pz-desk">
+    <div class="pz-now">
+      <div class="pz-clue">
+        <button class="icon" id="pzPrev" aria-label="Önceki soru"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <div aria-live="polite"><p class="topic" id="pzTopic"></p><p class="pz-q" id="pzClue"></p></div>
+        <button class="icon" id="pzNext" aria-label="Sonraki soru"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="pz-end">
+      <h1 id="pzDone" tabindex="-1"></h1>
+      <p class="lead" id="pzDoneText"></p>
+      <div class="cta"><button class="btn primary" id="pzAgain">Yeni bulmaca</button><button class="btn" id="pzHome">Konulara dön</button></div>
+    </div>
+    <div class="pz-list" id="pzList"></div>
+    <div class="keyboard" id="pzKeys"></div>
+  </section>
+</main>
+
 <main id="result" class="result" hidden>
   <div class="hero-plate"><div class="plate" id="endPlate" aria-hidden="true"></div></div>
   <section class="end">
@@ -92,8 +125,10 @@
 </main>
 
 <script>window.BANK = [];</script>
+<script src="data/hemsire.js"></script>
 <script src="data/cografya.js"></script>
 <script src="data/ekran.js"></script>
+<script src="data/diziler.js"></script>
 <script src="data/sanat.js"></script>
 <script src="data/muzik.js"></script>
 <script src="data/tarih.js"></script>

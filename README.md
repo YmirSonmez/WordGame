@@ -1,10 +1,11 @@
 # Harfiyen
 
-Baş harfi verilen kelimeyi bulma oyunu. Çark A'dan Z'ye döner, her harfte bir soru sorulur, her cevap tek kelimedir. 136 konu ve 2.956 soru içerir.
+Baş harfi verilen kelimeyi bulma oyunu. Çark A'dan Z'ye döner, her harfte bir soru sorulur, her cevap tek kelimedir. 180 konu ve binlerce soru içerir.
 
 - **Karışık oyun**, **Günün çarkı** (herkese aynı sorular) ve konu ya da grup seçerek oyun
 - Soruyu Türkçe sesli okuma, destekleyen tarayıcılarda mikrofonla cevaplama
 - **Birlikte oyna**: yazmadan, sesli tahmin edip cevabı açarak
+- **Bulmaca**: aynı sorulardan her seferinde yeniden kurulan kare bulmaca, karışık ya da tek konudan
 - Pas, harf alma, süreli ya da süresiz oyun, rekorlar
 
 ## Çalıştırma

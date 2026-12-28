@@ -32,7 +32,7 @@ const store = {
   get(k, d) { try { return { ...d, ...JSON.parse(localStorage.getItem('harfiyen.' + k)) }; } catch { return d; } },
   set(k, v) { try { localStorage.setItem('harfiyen.' + k, JSON.stringify(v)); } catch { /* gizli sekme */ } }
 };
-const settings = store.get('settings', { voice: true, timed: true, party: false, fx: true });
+const settings = store.get('settings', { voice: true, timed: true, party: false, fx: true, puzzle: false });
 const seen = store.get('seen', {}), best = store.get('best', {}), daily = store.get('daily', {});
 
 /* ---------- Ses ---------- */
@@ -110,9 +110,14 @@ const fresh = (list, rand, useSeen) => list.map(q => [useSeen ? seen[q.id] || 0 
 function pick(mode) {
   const today = dayKey();
   if (mode.type === 'topic') {
-    const pool = fresh(questions.filter(q => q.topic === mode.name), Math.random, true), letters = new Set(), first = [], rest = [];
-    for (const q of pool) (letters.has(q.letter) ? rest : (letters.add(q.letter), first)).push(q);
-    return [...first, ...rest].slice(0, TOPIC_SIZE).sort((a, b) => ORDER.indexOf(a.letter) - ORDER.indexOf(b.letter));
+    // Görülmemiş sorular bitmeden eskiler gelmez; eşitlikte farklı harfler öne geçer.
+    const pool = fresh(questions.filter(q => q.topic === mode.name), Math.random, true), letters = new Set(), out = [];
+    while (out.length < TOPIC_SIZE && pool.length) {
+      const level = seen[pool[0].id] || 0, i = pool.findIndex(q => (seen[q.id] || 0) === level && !letters.has(q.letter));
+      const [q] = pool.splice(Math.max(i, 0), 1);
+      letters.add(q.letter); out.push(q);
+    }
+    return out.sort((a, b) => ORDER.indexOf(a.letter) - ORDER.indexOf(b.letter));
   }
   const isDaily = mode.type === 'daily', rand = isDaily ? rng(today) : Math.random;
   const pool = fresh(mode.type === 'group' ? questions.filter(q => q.group === mode.name) : questions, rand, !isDaily);
@@ -131,7 +136,7 @@ const modeName = m => ({ mixed: 'Karışık oyun', daily: 'Günün çarkı', gro
 /* ---------- Oyun ---------- */
 let game = null, ticker = 0, nextTimer = 0;
 function show(id) {
-  for (const s of ['home', 'play', 'result']) $(s).hidden = s !== id;
+  for (const s of ['home', 'play', 'result', 'puzzle']) $(s).hidden = s !== id;
   window.scrollTo(0, 0);
 }
 function start(mode) {
@@ -186,10 +191,12 @@ function advance() {
   draw();
   readQuestion();
 }
+// Tek konu oynanmıyorsa konu da söylenir; soru yalnız dinleyerek anlaşılsın.
+const spoken = (q, mode) => `${mode.type === 'topic' ? '' : q.topic.replace(/ \(.*/, '') + '. '}${q.letter} harfi. ${q.q}`;
 function readQuestion() {
   const q = game.qs[game.at];
   game.frozen = settings.voice && canSpeak();
-  speak(`${q.letter} harfi. ${q.q}`, () => { if (game) game.frozen = false; });
+  speak(spoken(q, game.mode), () => { if (game) game.frozen = false; });
 }
 function drawClock() {
   const s = Math.max(0, Math.ceil(game.left)), low = s <= 20;
@@ -320,15 +327,15 @@ function finish() {
 }
 function goHome() {
   clearInterval(ticker); clearTimeout(nextTimer); hush(); stopListening();
-  game = null;
+  game = null; puz = null;
   renderTopics();
   show('home');
 }
 // Telefonun geri tuşuyla aynı yoldan çık; geçmiş kapalıysa doğrudan dön.
 function leave() {
-  const g = game;
+  const g = game || puz;
   try { history.back(); } catch { /* gömülü çerçeve */ }
-  setTimeout(() => { if (game === g && g) goHome(); }, 250);
+  setTimeout(() => { if (g && (game || puz) === g) goHome(); }, 250);
 }
 async function share() {
   const g = game, sq = { ok: '🟦', no: '🟥' };
@@ -370,6 +377,215 @@ function listen() {
   try { r.start(); } catch { r.onend(); }
 }
 
+/* ---------- Bulmaca ---------- */
+const PZ_COLS = 11, PZ_ROWS = 9;
+let puz = null;
+// Kelimeleri kesiştirerek yerleştirir: her yeni kelime en az bir harfi paylaşır, yan yana değen olmaz.
+function layout(pool, want) {
+  const grid = new Map(), words = [], key = (r, c) => r * 100 + c, at = (r, c) => grid.get(key(r, c));
+  let r0 = 0, r1 = 0, c0 = 0, c1 = 0;
+  const put = (q, r, c, down) => {
+    words.push({ q, r, c, down });
+    [...q.a].forEach((ch, i) => { const k = down ? key(r + i, c) : key(r, c + i), o = grid.get(k) || { ch, dirs: 0 }; o.dirs |= down ? 2 : 1; grid.set(k, o); });
+    const re = r + (down ? q.a.length - 1 : 0), ce = c + (down ? 0 : q.a.length - 1);
+    r0 = Math.min(r0, r); c0 = Math.min(c0, c); r1 = Math.max(r1, re); c1 = Math.max(c1, ce);
+  };
+  const fit = (a, r, c, down) => {
+    const n = a.length, dr = down ? 1 : 0, dc = 1 - dr;
+    const h = Math.max(r1, r + dr * (n - 1)) - Math.min(r0, r) + 1, w = Math.max(c1, c + dc * (n - 1)) - Math.min(c0, c) + 1;
+    if (h > PZ_ROWS || w > PZ_COLS || at(r - dr, c - dc) || at(r + dr * n, c + dc * n)) return -1;
+    let cross = 0;
+    for (let i = 0; i < n; i++) {
+      const y = r + dr * i, x = c + dc * i, o = at(y, x);
+      if (o) { if (o.ch !== a[i] || o.dirs & (down ? 2 : 1)) return -1; cross++; }
+      else if (at(y + dc, x + dr) || at(y - dc, x - dr)) return -1;
+    }
+    return cross ? cross * 12 - (h * w - (r1 - r0 + 1) * (c1 - c0 + 1)) * .35 : -1;
+  };
+  const first = pool.find(q => q.a.length >= 6 && q.a.length <= PZ_COLS) || pool[0];
+  put(first, 50, 40, false); r0 = r1 = 50; c0 = 40; c1 = 40 + first.a.length - 1;
+  const used = new Set([first.a]);
+  while (words.length < want) {
+    let best = null, tried = 0;
+    for (const q of pool) {
+      if (used.has(q.a)) continue;
+      for (const [k, o] of grid) if (o.dirs !== 3) for (let i = 0; i < q.a.length; i++) if (q.a[i] === o.ch) {
+        const down = o.dirs === 1, r = (k / 100 | 0) - (down ? i : 0), c = k % 100 - (down ? 0 : i), s = fit(q.a, r, c, down);
+        if (s > -1 && (!best || s > best.s)) best = { q, r, c, down, s };
+      }
+      if (best && ++tried >= 14) break;
+    }
+    if (!best) break;
+    put(best.q, best.r, best.c, best.down); used.add(best.q.a);
+  }
+  return { words: words.map(w => ({ ...w, r: w.r - r0, c: w.c - c0 })), rows: r1 - r0 + 1, cols: c1 - c0 + 1 };
+}
+function makePuzzle(mode) {
+  let list = questions.filter(q => q.a.length >= 3 && q.a.length <= PZ_ROWS && (mode.type === 'mixed' || q[mode.type] === mode.name));
+  const want = mode.type === 'topic' ? 10 : 12;
+  let best = null;
+  for (let t = 0; t < 14; t++) {
+    let pool = fresh(list, Math.random, true);
+    if (mode.type !== 'topic') { // geniş havuzda her konudan bir kelime
+      const topics = new Set(), many = mode.type === 'mixed';
+      pool = pool.filter(q => !many || !topics.has(q.topic) && topics.add(q.topic)).slice(0, 130);
+    }
+    const l = layout(pool, want), old = l.words.reduce((n, w) => n + (seen[w.q.id] || 0), 0), s = l.words.length * 20 - l.rows * l.cols * .15 - old * 2;
+    if (!best || s > best.s) best = { ...l, s };
+  }
+  return best;
+}
+function startPuzzle(mode) {
+  const l = makePuzzle(mode), cells = new Map();
+  l.words.sort((a, b) => a.r - b.r || a.c - b.c || a.down - b.down);
+  let no = 0, last = '';
+  l.words.forEach(w => {
+    const k = w.r + ',' + w.c;
+    if (k !== last) { no++; last = k; }
+    w.no = no; w.done = false;
+    w.cells = [...w.q.a].map((ch, i) => {
+      const r = w.r + (w.down ? i : 0), c = w.c + (w.down ? 0 : i), id = r + ',' + c;
+      if (!cells.has(id)) cells.set(id, { r, c, ch, val: '', lock: false, words: [], node: el('button', 'cell') });
+      const cell = cells.get(id);
+      cell.words.push(w);
+      if (!i) { cell.no = no; cell.val = ch; cell.lock = true; } // baş harf bizden
+      return cell;
+    });
+    seen[w.q.id] = (seen[w.q.id] || 0) + 1;
+  });
+  store.set('seen', seen);
+  puz = { mode, words: l.words, cells: [...cells.values()], word: null, cell: null, helps: 0, tail: '', tailUntil: 0, begun: Date.now(), over: false };
+  const g = $('pzGrid');
+  g.style.setProperty('--cols', l.cols); g.style.setProperty('--rows', l.rows);
+  g.replaceChildren(...puz.cells.map(c => {
+    c.node.style.gridArea = `${c.r + 1}/${c.c + 1}`;
+    c.node.tabIndex = -1;
+    c.node.onclick = () => pzSelect(c, puz.cell === c ? c.words.find(w => w !== puz.word) || puz.word : c.words.includes(puz.word) ? puz.word : c.words[0], true);
+    return c.node;
+  }));
+  $('pzList').replaceChildren(...[[false, 'Soldan sağa'], [true, 'Yukarıdan aşağıya']].map(([down, name]) => {
+    const box = el('div'), ol = el('ol');
+    puz.words.filter(w => w.down === down).forEach(w => {
+      const li = el('li'), b = w.node = el('button');
+      b.append(el('b', '', w.no), el('span', '', w.q.q));
+      b.onclick = () => pzWord(w);
+      li.append(b); ol.append(li);
+    });
+    box.append(el('h3', '', name), ol);
+    return box;
+  }));
+  $('pzMode').textContent = mode.type === 'mixed' ? 'Karışık bulmaca' : mode.name;
+  $('puzzle').classList.remove('over');
+  $('pzReplay').hidden = !settings.voice || !canSpeak();
+  show('puzzle');
+  try { if (history.state !== 'play') history.pushState('play', ''); } catch { /* gömülü çerçeve */ }
+  pzWord(puz.words[0]);
+}
+const pzWord = w => pzSelect(w.cells[0], w, true);
+function pzSelect(cell, word, read) {
+  if (!puz || puz.over) return;
+  const changed = word !== puz.word;
+  puz.cell = cell; puz.word = word;
+  pzDraw();
+  if (changed && read) pzRead();
+}
+const pzRead = () => speak(spoken(puz.word.q, puz.mode));
+function pzDraw() {
+  for (const c of puz.cells) {
+    const w = puz.word;
+    c.node.className = 'cell' + (c.words.some(x => x.done) ? ' ok' : '') + (!puz.over && w.cells.includes(c) ? ' in' : '') + (!puz.over && c === puz.cell ? ' now' : '') + (c.lock ? ' lock' : '');
+    c.node.replaceChildren(...(c.no ? [el('small', '', c.no)] : []), c.val);
+    c.node.setAttribute('aria-label', `${c.r + 1}. satır ${c.c + 1}. sütun, ${c.val || 'boş'}`);
+  }
+  for (const w of puz.words) { w.node.className = w.done ? 'ok' : w === puz.word && !puz.over ? 'in' : ''; }
+  if (!puz.over) puz.word.node.scrollIntoView?.({ block: 'nearest' });
+  const n = puz.words.filter(w => w.done).length;
+  $('pzCount').textContent = `${n} / ${puz.words.length}`;
+  $('pzHelp').disabled = puz.over;
+  if (puz.over) return;
+  const w = puz.word;
+  $('pzTopic').textContent = `${w.no} ${w.down ? 'aşağı' : 'sağa'}, ${w.q.a.length} harf` + (puz.mode.type === 'topic' ? '' : ` · ${w.q.topic}`);
+  $('pzClue').textContent = w.q.q;
+}
+function pzStep(d) {
+  const open = puz.words.filter(w => !w.done || w === puz.word), i = open.indexOf(puz.word);
+  pzWord(open[(i + d + open.length) % open.length]);
+}
+function pzType(ch) {
+  if (!puz || puz.over) return;
+  const { word } = puz, i = word.cells.indexOf(puz.cell);
+  if (ch === 'Backspace') {
+    const free = c => c.val && !c.lock;
+    const c = free(puz.cell) ? puz.cell : word.cells.slice(0, i).reverse().find(free);
+    if (c) { c.val = ''; puz.cell = c; }
+    return pzDraw();
+  }
+  // Son harfleri kesişmeden dolan kelime erken biter; yazılmakta olan kalanı yut.
+  const extra = Date.now() < puz.tailUntil && puz.tail[0] === fold(ch);
+  puz.tail = extra ? puz.tail.slice(1) : '';
+  if (extra) return;
+  fx.key();
+  if (puz.cell.lock) {
+    // Kelimeyi baştan sona yazan da, yalnız boşlukları yazan da doğru kareye düşer.
+    const next = word.cells.slice(i).find(c => !c.lock);
+    if (fold(ch) === fold(puz.cell.ch) || !next) { puz.cell = word.cells[i + 1] || puz.cell; return pzDraw(); }
+    puz.cell = next;
+  }
+  const cell = puz.cell;
+  // I/İ, S/Ş gibi harflerde doğru olanı kabul et.
+  cell.val = fold(ch) === fold(cell.ch) ? cell.ch : ch;
+  pzCheck(cell);
+}
+function pzCheck(cell) {
+  let won = false, wrong = false;
+  for (const w of cell.words) if (!w.done && w.cells.every(c => c.val)) {
+    if (w.cells.every(c => c.val === c.ch)) { w.done = won = true; w.cells.forEach(c => { c.lock = true; }); }
+    else if (w === puz.word) wrong = true;
+  }
+  if (puz.words.every(w => w.done)) return pzEnd();
+  if (won) fx.ok(); else if (wrong) fx.no();
+  if (puz.word.done) {
+    puz.tail = fold(puz.word.q.a.slice(puz.word.cells.indexOf(cell) + 1)); puz.tailUntil = Date.now() + 1500;
+    pzDraw();
+    return pzStep(1);
+  }
+  const cs = puz.word.cells, i = cs.indexOf(cell);
+  puz.cell = cs[i + 1] || cell;
+  pzDraw();
+  if (wrong) for (const c of cs) { c.node.classList.remove('bad'); void c.node.offsetWidth; c.node.classList.add('bad'); }
+}
+function pzHelp() {
+  if (!puz || puz.over) return;
+  const good = c => c.val === c.ch, cs = puz.word.cells, c = !good(puz.cell) ? puz.cell : cs.find(c => !good(c));
+  if (!c) return;
+  c.val = c.ch; c.lock = true; puz.helps++; puz.cell = c;
+  pzCheck(c);
+}
+function pzEnd() {
+  puz.over = true;
+  hush(); pzDraw(); fx.end();
+  const s = Math.round((Date.now() - puz.begun) / 1000);
+  $('puzzle').classList.add('over');
+  $('pzDone').textContent = 'Bulmaca tamam';
+  $('pzDoneText').textContent = `${puz.words.length} kelimeyi ${s >= 60 ? Math.floor(s / 60) + ' dakika ' : ''}${s % 60} saniyede buldun${puz.helps ? `, ${puz.helps} harf aldın` : ', hiç harf almadan'}.`;
+  $('pzDone').focus({ preventScroll: true });
+}
+$('pzHelp').onclick = pzHelp; $('pzPrev').onclick = () => pzStep(-1); $('pzNext').onclick = () => pzStep(1);
+$('pzReplay').onclick = () => { if (!puz.over) pzRead(); };
+$('pzAgain').onclick = () => startPuzzle(puz.mode); $('pzQuit').onclick = $('pzHome').onclick = leave;
+$('puzzle').addEventListener('click', e => { if (e.detail) document.activeElement?.blur(); });
+document.addEventListener('keydown', e => {
+  if (!puz || puz.over || e.ctrlKey || e.metaKey || e.altKey) return;
+  const move = { ArrowLeft: [0, -1], ArrowRight: [0, 1], ArrowUp: [-1, 0], ArrowDown: [1, 0] }[e.key];
+  if (move) {
+    e.preventDefault();
+    const [dr, dc] = move, c = puz.cells.find(c => c.r === puz.cell.r + dr && c.c === puz.cell.c + dc);
+    if (c) pzSelect(c, c.words.find(w => w.down === !!dr) || c.words[0], true);
+  } else if ((e.key === 'Enter' || e.key === ' ') && !e.target.closest?.('button')) { e.preventDefault(); if (!e.repeat) pzStep(1); }
+  else if (e.key === 'Backspace') { e.preventDefault(); pzType(e.key); }
+  else if (/^\p{L}$/u.test(e.key)) pzType(upper(e.key));
+});
+
 /* ---------- Ana ekran ---------- */
 function renderTopics() {
   const want = fold($('search').value);
@@ -407,8 +623,16 @@ document.querySelectorAll('[data-set]').forEach(i => {
   i.checked = settings[i.dataset.set];
   i.onchange = () => { settings[i.dataset.set] = i.checked; store.set('settings', settings); refreshVoiceNote(); };
 });
+document.querySelectorAll('[name=playAs]').forEach(i => {
+  i.checked = (i.value === 'puzzle') === settings.puzzle;
+  i.onchange = () => { settings.puzzle = i.value === 'puzzle'; store.set('settings', settings); };
+});
 $('search').oninput = renderTopics;
-$('home').addEventListener('click', e => { const b = e.target.closest('[data-play]'); if (b) start({ type: b.dataset.play, name: b.dataset.name }); });
+$('home').addEventListener('click', e => { const b = e.target.closest('[data-play]'); if (!b) return;
+  const m = { type: b.dataset.play, name: b.dataset.name };
+  if (m.type === 'puzzle') startPuzzle({ type: 'mixed' });
+  else if (settings.puzzle && (m.type === 'topic' || m.type === 'group')) startPuzzle(m);
+  else start(m); });
 
 for (const row of ['QWERTYUIOPĞÜ', 'ASDFGHJKLŞİ', 'ZXCVBNMÖÇ']) {
   const d = el('div');
@@ -416,6 +640,8 @@ for (const row of ['QWERTYUIOPĞÜ', 'ASDFGHJKLŞİ', 'ZXCVBNMÖÇ']) {
   if (row[0] === 'Z') { const b = el('button', 'wide', '⌫'); b.dataset.key = 'Backspace'; b.setAttribute('aria-label', 'Sil'); d.append(b); }
   $('keyboard').append(d);
 }
+$('pzKeys').append(...[...$('keyboard').children].map(n => n.cloneNode(true)));
+$('pzKeys').addEventListener('click', e => { const b = e.target.closest('[data-key]'); if (b) pzType(b.dataset.key); });
 $('keyboard').addEventListener('click', e => { const b = e.target.closest('[data-key]'); if (b) type(b.dataset.key); });
 
 $('submit').onclick = answer; $('pass').onclick = $('partyPass').onclick = pass; $('hint').onclick = hint; $('mic').onclick = listen;
@@ -428,7 +654,7 @@ $('reveal').onclick = () => {
 $('partyOk').onclick = () => settle(true, ''); $('partyNo').onclick = () => settle(false, '');
 $('quit').onclick = () => { if (game.state.some(s => s === 'ok' || s === 'no')) finish(); else leave(); };
 $('again').onclick = () => start(game.mode); $('share').onclick = share; $('toHome').onclick = leave;
-window.addEventListener('popstate', () => { if (game) goHome(); });
+window.addEventListener('popstate', () => { if (game || puz) goHome(); });
 
 // Fareyle basılan düğme odağı tutmasın; Enter ve Boşluk oyuna kalsın.
 $('play').addEventListener('click', e => { if (e.detail) document.activeElement?.blur(); });
