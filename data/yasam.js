@@ -771,7 +771,6 @@ Bir malın piyasaya sunulan miktarına ne ad verilir?|ARZ
 Bir mala olan alma isteğine ne ad verilir?|TALEP
 Zor günler için para biriktirmeye ne ad verilir?|TASARRUF
 1630'larda Hollanda'da soğanı ev fiyatına satılan çiçek hangisidir?|LALE
-Tarihte ilk madenî parayı bastığı kabul edilen Anadolu uygarlığı hangisidir?|LİDYALILAR,LİDYA
 İngilizce "maaş" demek olan "salary", hangi sofra maddesinin Latincesinden gelir?|TUZ
 2005'te Türk lirasından kaç sıfır atıldı?|ALTI
 Borsada yükselen piyasa boğayla, düşen piyasa hangi hayvanla anlatılır?|AYI
