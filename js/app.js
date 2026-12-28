@@ -64,10 +64,26 @@ const stopSong = () => { player.pause(); document.body.classList.remove('playing
 player.onended = stopSong;
 player.onplaying = () => document.body.classList.add('playing');
 async function loadSongs(qs) {
-  const ids = qs.map(q => q.song).filter(id => id && !songInfo[id]);
+  const ids = qs.map(q => q.song).filter(id => /^\d+$/.test(id) && !songInfo[id]);
   if (!ids.length) return;
   const r = await fetch(`https://itunes.apple.com/lookup?country=tr&id=${ids}`);
   for (const t of (await r.json()).results) if (t.previewUrl) songInfo[t.trackId] = t;
+}
+// Numarası bilinmeyen şarkı ("Sanatçı>Ad" ya da "Sanatçı>Ad>arama") sırası gelince aranır.
+const plain = s => upper(s || '').normalize('NFD').replace(/[^A-Z0-9]/g, '');
+const bare = s => s.replace(/\s*[([].*?[)\]]|\s+-\s+.*$/g, '');
+const REMAKE = /remix|live|canlı|karaoke|akustik|acoustic|cover|mix|versi|enstr|instrumental|tribute|senfonik|speed|slowed/i;
+const finding = {};
+function findSong(key) {
+  if (/^\d+$/.test(key) || songInfo[key]) return;
+  return finding[key] ||= (async () => {
+    const [artist, title, term] = key.split('>');
+    const r = await fetch('https://itunes.apple.com/search?' + new URLSearchParams({ term: term || `${artist} ${title}`, country: 'tr', media: 'music', entity: 'song', limit: 25 }));
+    const rank = t => (REMAKE.test(t.trackName + t.collectionName) ? 2 : 0) + (plain(t.trackName) === plain(title) ? 0 : 1);
+    const found = (await r.json()).results.filter(t => t.previewUrl && plain(t.artistName).includes(plain(artist))
+      && (term ? plain(t.trackName).includes(plain(title)) : plain(bare(t.trackName)) === plain(bare(title)))).sort((a, b) => rank(a) - rank(b));
+    if (found[0]) songInfo[key] = found[0];
+  })().finally(() => { delete finding[key]; });
 }
 // iPhone, sesi yalnız dokunuşla başlatır; oyuncuyu ilk dokunuşta sessizce açarız.
 function unlockPlayer() {
@@ -225,7 +241,10 @@ async function playSong(q) {
   stopSong();
   g.frozen = true;
   await g.loading;
+  await findSong(q.song)?.catch(() => {});
   if (!mine()) return;
+  const next = g.qs.slice(at + 1).find((_, i) => !g.state[at + 1 + i]);
+  if (next) findSong(next.song)?.catch(() => {}); // sıradaki şarkı beklemesin
   const info = songInfo[q.song];
   try {
     if (!info) throw Error();
@@ -233,7 +252,7 @@ async function playSong(q) {
     await player.play();
     if (!mine() && game?.at !== at) stopSong();
   } catch (e) {
-    if (mine()) $('verdict').textContent = e.name === 'NotAllowedError' ? 'Çalmak için plağa dokun.' : 'Şarkı yüklenemedi. İnternetini denetle ya da pas geç.';
+    if (mine()) $('verdict').textContent = e.name === 'NotAllowedError' ? 'Çalmak için plağa dokun.' : 'Bu şarkı çalınamadı. Plağa dokunup yeniden dene ya da pas geç.';
     if (!info) g.loading = loadSongs(g.qs).catch(() => {});
   }
   if (game === g && g.at === at) g.frozen = false;
