@@ -146,7 +146,7 @@ function start(mode) {
   $('replay').hidden = !settings.voice || !canSpeak();
   document.querySelector('.timebar').style.visibility = settings.timed ? '' : 'hidden';
   show('play');
-  if (history.state !== 'play') history.pushState('play', '');
+  try { if (history.state !== 'play') history.pushState('play', ''); } catch { /* gömülü çerçeve */ }
   let last = performance.now();
   clearInterval(ticker);
   ticker = setInterval(() => {
@@ -324,6 +324,12 @@ function goHome() {
   renderTopics();
   show('home');
 }
+// Telefonun geri tuşuyla aynı yoldan çık; geçmiş kapalıysa doğrudan dön.
+function leave() {
+  const g = game;
+  try { history.back(); } catch { /* gömülü çerçeve */ }
+  setTimeout(() => { if (game === g && g) goHome(); }, 250);
+}
 async function share() {
   const g = game, sq = { ok: '🟦', no: '🟥' };
   const text = `Harfiyen, ${modeName(g.mode)}: ${$('endScore').textContent}\n${g.state.map(s => sq[s] || '🟨').join('')}\n${location.href.split(/[?#]/)[0]}`;
@@ -420,8 +426,8 @@ $('reveal').onclick = () => {
   $('reveal').hidden = $('partyPass').hidden = true; $('partyOk').hidden = $('partyNo').hidden = false;
 };
 $('partyOk').onclick = () => settle(true, ''); $('partyNo').onclick = () => settle(false, '');
-$('quit').onclick = () => { if (game.state.some(s => s === 'ok' || s === 'no')) finish(); else history.back(); };
-$('again').onclick = () => start(game.mode); $('share').onclick = share; $('toHome').onclick = () => history.back();
+$('quit').onclick = () => { if (game.state.some(s => s === 'ok' || s === 'no')) finish(); else leave(); };
+$('again').onclick = () => start(game.mode); $('share').onclick = share; $('toHome').onclick = leave;
 window.addEventListener('popstate', () => { if (game) goHome(); });
 
 // Fareyle basılan düğme odağı tutmasın; Enter ve Boşluk oyuna kalsın.
@@ -441,5 +447,5 @@ document.addEventListener('keydown', e => {
   else if (/^\p{L}$/u.test(e.key)) type(upper(e.key));
 });
 window.addEventListener('pagehide', hush);
-if (history.state === 'play') history.replaceState(null, '');
+try { if (history.state === 'play') history.replaceState(null, ''); } catch { /* gömülü çerçeve */ }
 })();
