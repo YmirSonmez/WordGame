@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Harfiyen: baş harfinden kelimeyi bul</title>
+<meta name="description" content="Baş harfi verilen kelimeyi bul. 130'dan fazla konu ve binlerce soruyla sesli Türkçe kelime oyunu.">
+<meta property="og:title" content="Harfiyen">
+<meta property="og:description" content="Baş harfi bizden, kelimesi senden. Sesli Türkçe kelime oyunu.">
+<meta name="theme-color" content="#12265f">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/yeseva-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="home" class="home">
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Harfiyen</h1>
+      <p class="lead">Baş harfi bizden, kelimesi senden. A’dan Z’ye her harfte bir soru, her cevap tek kelime.</p>
+      <div class="cta">
+        <button class="btn primary" data-play="mixed">Karışık oyna</button>
+        <button class="btn" data-play="daily" id="dailyBtn">Günün çarkı</button>
+      </div>
+      <fieldset class="settings">
+        <legend class="sr">Oyun ayarları</legend>
+        <label class="switch"><input type="checkbox" data-set="voice"><i></i><span>Soruyu sesli oku</span></label>
+        <label class="switch"><input type="checkbox" data-set="timed"><i></i><span>Süreli oyna</span></label>
+        <label class="switch"><input type="checkbox" data-set="party"><i></i><span>Birlikte oyna <small>Yazmak yok: sesli tahmin edin, cevabı açın</small></span></label>
+        <label class="switch"><input type="checkbox" data-set="fx"><i></i><span>Ses efektleri</span></label>
+      </fieldset>
+      <p class="note" id="voiceNote" hidden>Bu cihazda Türkçe okuma sesi bulunamadı. Sorular yalnızca yazılı gösterilecek.</p>
+    </div>
+    <div class="hero-plate"><div class="plate" id="homePlate" aria-hidden="true"></div></div>
+  </section>
+
+  <section class="topics" aria-labelledby="topicsTitle">
+    <div class="topics-head">
+      <div><h2 id="topicsTitle">Konunu seç</h2><p id="bankInfo"></p></div>
+      <input id="search" type="search" placeholder="Konu ara" aria-label="Konu ara" autocomplete="off">
+    </div>
+    <div id="groups"></div>
+    <p id="noTopic" hidden>Bu adla bir konu yok. Başka bir kelime dene.</p>
+  </section>
+</main>
+
+<main id="play" class="play" hidden>
+  <header class="bar">
+    <button class="icon" id="quit" aria-label="Oyunu bitir"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="tally"><span class="ok" id="nOk">0</span><span class="no" id="nNo">0</span><span class="pas" id="nPass">0</span></div>
+    <output id="clock" class="clock"></output>
+    <button class="icon" id="replay" aria-label="Soruyu yeniden oku"><svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6L8 10z"/><path d="M16.5 9a4 4 0 010 6M19 6.5a8 8 0 010 11"/></svg></button>
+  </header>
+  <div class="timebar"><i id="timebar"></i></div>
+  <div class="stage"><div class="plate" id="plate" aria-hidden="true"></div></div>
+  <section class="desk">
+    <p class="topic" id="qTopic"></p>
+    <h2 class="question" id="question"></h2>
+    <div class="slots" id="slots" role="img"></div>
+    <p class="verdict" id="verdict" aria-live="assertive"></p>
+    <div class="actions" id="actions">
+      <button class="btn" id="pass">Pas</button>
+      <button class="btn" id="hint">Harf al</button>
+      <button class="btn mic" id="mic" aria-label="Cevabı sesli söyle" hidden><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0013 0M12 18v3"/></svg></button>
+      <button class="btn primary" id="submit">Cevapla</button>
+    </div>
+    <div class="actions" id="partyActions" hidden>
+      <button class="btn" id="partyPass">Pas</button>
+      <button class="btn primary" id="reveal">Cevabı göster</button>
+      <button class="btn no" id="partyNo" hidden>Bilemedik</button>
+      <button class="btn ok" id="partyOk" hidden>Bildik</button>
+    </div>
+    <button class="btn primary next" id="next" hidden>Devam</button>
+    <p class="keys">Yaz ve <kbd>Enter</kbd> ile cevapla. <kbd>Boşluk</kbd> pas geçer.</p>
+    <div class="keyboard" id="keyboard"></div>
+  </section>
+</main>
+
+<main id="result" class="result" hidden>
+  <div class="hero-plate"><div class="plate" id="endPlate" aria-hidden="true"></div></div>
+  <section class="end">
+    <p class="topic" id="endMode"></p>
+    <h1 id="endScore" tabindex="-1"></h1>
+    <p id="endText" class="lead"></p>
+    <div class="cta">
+      <button class="btn primary" id="again">Yeniden oyna</button>
+      <button class="btn" id="share">Sonucu paylaş</button>
+      <button class="btn" id="toHome">Konulara dön</button>
+    </div>
+    <div id="reviewBox"><h2>Cevaplar</h2><ol id="review"></ol></div>
+  </section>
+</main>
+
+<script>window.BANK = [];</script>
+<script src="data/cografya.js"></script>
+<script src="data/ekran.js"></script>
+<script src="data/sanat.js"></script>
+<script src="data/muzik.js"></script>
+<script src="data/tarih.js"></script>
+<script src="data/bilim.js"></script>
+<script src="data/doga.js"></script>
+<script src="data/spor.js"></script>
+<script src="data/yasam.js"></script>
+<script src="data/dil.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
