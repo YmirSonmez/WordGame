@@ -117,6 +117,21 @@ kbd{font:inherit;font-weight:650;color:var(--china);border:1px solid var(--line)
 .keyboard{display:none}
 .party .keys,.party .keyboard{display:none!important}
 
+/* Şarkı */
+.disc{display:flex;align-items:center;gap:1rem;align-self:start;border:0;background:none;padding:0;border-radius:3rem}
+.disc i{position:relative;width:4.2rem;height:4.2rem;border-radius:50%;background:repeating-radial-gradient(#0a1740 0 2px,#1a2f73 2px 4px)}
+.disc i::before{content:"";position:absolute;inset:32%;border-radius:50%;background:conic-gradient(var(--coral) 50%,var(--saffron) 0)}
+.disc i::after{content:"";position:absolute;inset:46%;border-radius:50%;background:var(--china)}
+.playing .disc i{animation:turn 2.4s linear infinite}
+@keyframes turn{to{rotate:360deg}}
+.bars{display:flex;gap:.3rem;align-items:end;height:2rem}
+.bars b{width:.4rem;height:20%;border-radius:.2rem;background:var(--saffron)}
+.playing .bars b{animation:beat .7s ease-in-out infinite alternate}
+.playing .bars b:nth-child(2n){animation-duration:.5s}.playing .bars b:nth-child(3n){animation-duration:.9s}
+@keyframes beat{to{height:100%}}
+.verdict a,#review a{color:var(--saffron);text-underline-offset:.2em}
+#review a{grid-column:2}
+
 /* Sonuç */
 .result{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.5rem,5vw,5rem);align-items:start}
 .result .hero-plate{position:sticky;top:2rem}
@@ -190,6 +205,9 @@ kbd{font:inherit;font-weight:650;color:var(--china);border:1px solid var(--line)
   .slots{justify-content:center}
   .slots span{font-size:clamp(1.2rem,6.6vw,2rem)}
   .slots.long span{font-size:clamp(.8rem,3.6vw,1.3rem)}
+  .disc{align-self:center}
+  .disc i{width:2.6rem;height:2.6rem}
+  .bars{height:1.5rem}
   .desk .topic,.question,.verdict{text-align:center}
   .actions .btn{padding-inline:1rem}
   .actions .primary{max-width:none}
@@ -213,4 +231,5 @@ kbd{font:inherit;font-weight:650;color:var(--china);border:1px solid var(--line)
   .keyboard button:active{background:var(--china);color:var(--ink)}
   .keyboard .wide{flex-grow:1.7;max-width:6rem;background:var(--line)}
 }
+@media (max-width:820px) and (max-height:640px){.stage{min-height:4.4rem}.desk{gap:.5rem}}
 @media (prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition-duration:.01ms!important}}

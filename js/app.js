@@ -2,7 +2,7 @@
 'use strict';
 const $ = id => document.getElementById(id);
 const ALPHABET = [...'ABCÇDEFGHIİJKLMNOÖPRSŞTUÜVYZ'];
-const TOPIC_SIZE = 12, SECONDS_PER_Q = 11;
+const TOPIC_SIZE = 12, SECONDS_PER_Q = 11, SECONDS_PER_SONG = 25;
 const upper = s => s.toLocaleUpperCase('tr');
 // Türkçe klavyesi olmayanlar için İ/I, Ş/S gibi harfleri eşit sayar.
 const fold = s => upper(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^A-Z]/g, '');
@@ -20,8 +20,8 @@ const questions = [], groups = [];
     if (l[0] === '@') groups.push(group = { name: l.slice(2), topics: [] });
     else if (l[0] === '#') group.topics.push(topic = { name: l.slice(2), n: 0 });
     else {
-      const [q, a] = l.split('|'), all = a.split(',');
-      questions.push({ id: hash(q), q, a: all[0], all, letter: all[0][0], topic: topic.name, group: group.name });
+      const [q, a, song] = l.split('|'), all = a.split(',');
+      questions.push({ song, id: hash(song ? 'song' + song : q), q, a: all[0], all, letter: all[0][0], topic: topic.name, group: group.name });
       topic.n++;
     }
   }
@@ -56,6 +56,24 @@ function speak(text, done) {
   setTimeout(end, 2500 + text.length * 110);
 }
 const hush = () => { speechToken++; synth?.cancel(); };
+
+/* ---------- Şarkılar: Apple'ın herkese açık 30 saniyelik önizlemeleri ---------- */
+const player = new Audio();
+let songInfo = {};
+const stopSong = () => { player.pause(); document.body.classList.remove('playing'); };
+player.onended = stopSong;
+player.onplaying = () => document.body.classList.add('playing');
+async function loadSongs(qs) {
+  const ids = qs.map(q => q.song).filter(id => id && !songInfo[id]);
+  if (!ids.length) return;
+  const r = await fetch(`https://itunes.apple.com/lookup?country=tr&id=${ids}`);
+  for (const t of (await r.json()).results) if (t.previewUrl) songInfo[t.trackId] = t;
+}
+// iPhone, sesi yalnız dokunuşla başlatır; oyuncuyu ilk dokunuşta sessizce açarız.
+function unlockPlayer() {
+  player.src = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA=';
+  player.play().catch(() => {});
+}
 
 let audio;
 function blip(...notes) {
@@ -120,7 +138,7 @@ function pick(mode) {
     return out.sort((a, b) => ORDER.indexOf(a.letter) - ORDER.indexOf(b.letter));
   }
   const isDaily = mode.type === 'daily', rand = isDaily ? rng(today) : Math.random;
-  const pool = fresh(mode.type === 'group' ? questions.filter(q => q.group === mode.name) : questions, rand, !isDaily);
+  const pool = fresh(questions.filter(q => mode.type === 'group' ? q.group === mode.name : !q.song), rand, !isDaily);
   const usedTopics = new Set();
   return ALPHABET.map(l => {
     const c = pool.filter(q => q.letter === l);
@@ -141,14 +159,16 @@ function show(id) {
 }
 function start(mode) {
   const qs = pick(mode);
-  game = { mode, qs, state: qs.map(() => ''), given: qs.map(() => ''), points: qs.map(() => 0), at: -1, typed: '', hints: qs.map(() => 0), phase: 'ask', party: settings.party, total: qs.length * SECONDS_PER_Q, frozen: false };
+  game = { mode, qs, state: qs.map(() => ''), given: qs.map(() => ''), points: qs.map(() => 0), at: -1, typed: '', hints: qs.map(() => 0), phase: 'ask', party: settings.party, songs: !!qs[0].song, total: qs.length * (qs[0].song ? SECONDS_PER_SONG : SECONDS_PER_Q), frozen: false };
+  if (game.songs) { unlockPlayer(); game.loading = loadSongs(qs).catch(() => {}); }
   game.left = settings.timed ? game.total : Infinity;
   buildPlate($('plate'), qs.map(q => q.letter));
   game.angle = 0;
   $('play').classList.toggle('party', game.party);
   $('actions').hidden = game.party; $('partyActions').hidden = !game.party;
   $('mic').hidden = !Recognition;
-  $('replay').hidden = !settings.voice || !canSpeak();
+  $('replay').hidden = !game.songs && (!settings.voice || !canSpeak());
+  $('songBtn').hidden = !game.songs;
   document.querySelector('.timebar').style.visibility = settings.timed ? '' : 'hidden';
   show('play');
   try { if (history.state !== 'play') history.pushState('play', ''); } catch { /* gömülü çerçeve */ }
@@ -165,6 +185,7 @@ function start(mode) {
 }
 function advance() {
   clearTimeout(nextTimer);
+  stopSong();
   if (!game || game.phase === 'over') return;
   const n = game.qs.length, open = s => s === '' || s === 'pas';
   let at = -1;
@@ -195,8 +216,32 @@ function advance() {
 const spoken = (q, mode) => `${mode.type === 'topic' ? '' : q.topic.replace(/ \(.*/, '') + '. '}${q.letter} harfi. ${q.q}`;
 function readQuestion() {
   const q = game.qs[game.at];
+  if (q.song) return playSong(q);
   game.frozen = settings.voice && canSpeak();
   speak(spoken(q, game.mode), () => { if (game) game.frozen = false; });
+}
+async function playSong(q) {
+  const g = game, at = g.at, mine = () => game === g && g.at === at && g.phase === 'ask';
+  stopSong();
+  g.frozen = true;
+  await g.loading;
+  if (!mine()) return;
+  const info = songInfo[q.song];
+  try {
+    if (!info) throw Error();
+    player.src = info.previewUrl;
+    await player.play();
+    if (!mine() && game?.at !== at) stopSong();
+  } catch (e) {
+    if (mine()) $('verdict').textContent = e.name === 'NotAllowedError' ? 'Çalmak için plağa dokun.' : 'Şarkı yüklenemedi. İnternetini denetle ya da pas geç.';
+    if (!info) g.loading = loadSongs(g.qs).catch(() => {});
+  }
+  if (game === g && g.at === at) g.frozen = false;
+}
+function songCredit(q) {
+  const t = songInfo[q.song], a = el('a', '', t ? `${t.artistName}, ${t.trackName}` : '');
+  if (t) { a.href = t.trackViewUrl; a.target = '_blank'; a.rel = 'noopener'; a.title = "Apple Music'te aç"; }
+  return a;
 }
 function drawClock() {
   const s = Math.max(0, Math.ceil(game.left)), low = s <= 20;
@@ -267,12 +312,14 @@ function settle(ok, text) {
   game.points[i] = ok ? 100 - 25 * game.hints[i] : 0;
   draw(game.state[i]);
   $('verdict').textContent = ok ? `Doğru, ${game.points[i]} puan` : text ? `Olmadı. Senin cevabın: ${text}` : 'Bir dahaki sefere';
+  if (q.song) $('verdict').append(' · ', songCredit(q));
   $('actions').hidden = $('partyActions').hidden = true;
   $('next').hidden = false;
   $('keyboard').style.visibility = 'hidden';
   fx[ok ? 'ok' : 'no']();
   const go = ms => { nextTimer = setTimeout(advance, ms); };
-  if (ok || !settings.voice || !canSpeak() || game.party) go(ok ? 1300 : 3200);
+  if (q.song) go(4500); // nakarat biraz daha çalsın
+  else if (ok || !settings.voice || !canSpeak() || game.party) go(ok ? 1300 : 3200);
   else {
     const since = Date.now();
     speak(`Doğru cevap: ${q.a.toLocaleLowerCase('tr')}`, () => go(Math.max(900, 2800 - (Date.now() - since))));
@@ -294,7 +341,7 @@ function hint() {
   draw();
 }
 function finish() {
-  clearInterval(ticker); clearTimeout(nextTimer); hush(); stopListening();
+  clearInterval(ticker); clearTimeout(nextTimer); hush(); stopSong(); stopListening();
   game.phase = 'over';
   const g = game, ok = g.state.filter(s => s === 'ok').length, n = g.qs.length, score = g.points.reduce((a, b) => a + b, 0);
   g.at = -1;
@@ -318,6 +365,7 @@ function finish() {
     const li = el('li', g.state[i] === 'pas' ? '' : g.state[i]), st = el('strong', '', q.a + ' ');
     if (g.state[i] === 'no' && g.given[i]) st.append(el('small', '', `(senin cevabın: ${g.given[i]})`));
     li.append(el('i', '', q.letter), st, el('p', '', q.q));
+    if (q.song) li.append(songCredit(q));
     return li;
   }));
   $('share').textContent = 'Sonucu paylaş';
@@ -326,7 +374,7 @@ function finish() {
   if (ok) fx.end();
 }
 function goHome() {
-  clearInterval(ticker); clearTimeout(nextTimer); hush(); stopListening();
+  clearInterval(ticker); clearTimeout(nextTimer); hush(); stopSong(); stopListening();
   game = null; puz = null;
   renderTopics();
   show('home');
@@ -353,7 +401,7 @@ function stopListening() { if (listener) { const l = listener; listener = null; 
 function listen() {
   if (listener) return stopListening();
   if (game.phase !== 'ask') return;
-  hush(); game.frozen = true;
+  hush(); stopSong(); game.frozen = true;
   const r = listener = new Recognition(), at = game.at;
   const mine = () => listener === r && game?.at === at && game.phase === 'ask';
   r.lang = 'tr-TR'; r.maxAlternatives = 5;
@@ -421,7 +469,7 @@ function layout(pool, want) {
   return { words: words.map(w => ({ ...w, r: w.r - r0, c: w.c - c0 })), rows: r1 - r0 + 1, cols: c1 - c0 + 1 };
 }
 function makePuzzle(mode) {
-  let list = questions.filter(q => q.a.length >= 3 && q.a.length <= PZ_ROWS && (mode.type === 'mixed' || q[mode.type] === mode.name));
+  let list = questions.filter(q => !q.song && q.a.length >= 3 && q.a.length <= PZ_ROWS && (mode.type === 'mixed' || q[mode.type] === mode.name));
   const want = mode.type === 'topic' ? 10 : 12;
   let best = null;
   for (let t = 0; t < 14; t++) {
@@ -592,7 +640,7 @@ function renderTopics() {
   const nodes = groups.map(g => {
     const list = g.topics.filter(t => !want || fold(t.name).includes(want) || fold(g.name).includes(want));
     if (!list.length) return null;
-    const box = el('div', 'group'), head = el('div'), chips = el('div', 'chips'), mix = el('button', 'mix', 'Hepsinden karışık');
+    const box = el('div', g.name === 'Dinle ve Bil' ? 'group songs' : 'group'), head = el('div'), chips = el('div', 'chips'), mix = el('button', 'mix', 'Hepsinden karışık');
     mix.dataset.play = 'group'; mix.dataset.name = g.name; mix.setAttribute('aria-label', g.name + ', hepsinden karışık oyna');
     head.append(el('h3', '', g.name), mix);
     for (const t of list) {
@@ -631,7 +679,7 @@ $('search').oninput = renderTopics;
 $('home').addEventListener('click', e => { const b = e.target.closest('[data-play]'); if (!b) return;
   const m = { type: b.dataset.play, name: b.dataset.name };
   if (m.type === 'puzzle') startPuzzle({ type: 'mixed' });
-  else if (settings.puzzle && (m.type === 'topic' || m.type === 'group')) startPuzzle(m);
+  else if (settings.puzzle && (m.type === 'topic' || m.type === 'group') && !b.closest('.songs')) startPuzzle(m);
   else start(m); });
 
 for (const row of ['QWERTYUIOPĞÜ', 'ASDFGHJKLŞİ', 'ZXCVBNMÖÇ']) {
@@ -646,6 +694,7 @@ $('keyboard').addEventListener('click', e => { const b = e.target.closest('[data
 
 $('submit').onclick = answer; $('pass').onclick = $('partyPass').onclick = pass; $('hint').onclick = hint; $('mic').onclick = listen;
 $('replay').onclick = () => { if (game.phase === 'ask') readQuestion(); };
+$('songBtn').onclick = () => { if (game.phase !== 'ask') return; if (player.paused) readQuestion(); else stopSong(); };
 $('next').onclick = () => { hush(); advance(); };
 $('reveal').onclick = () => {
   hush(); game.frozen = false; game.phase = 'shown'; draw();
@@ -672,6 +721,6 @@ document.addEventListener('keydown', e => {
   } else if (e.key === 'Backspace') { e.preventDefault(); type(e.key); }
   else if (/^\p{L}$/u.test(e.key)) type(upper(e.key));
 });
-window.addEventListener('pagehide', hush);
+window.addEventListener('pagehide', () => { hush(); stopSong(); });
 try { if (history.state === 'play') history.replaceState(null, ''); } catch { /* gömülü çerçeve */ }
 })();
